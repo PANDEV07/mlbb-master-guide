@@ -4,8 +4,18 @@ import { AcademyWorkspaceClient } from "@/features/academy/components/AcademyWor
 import { PageHeader } from "@/components/shared/PageHeader";
 
 export const metadata = buildPageMetadata(
-  "Akademi Ranked",
-  "Kurikulum peningkatan ranked Mobile Legends: Bang Bang untuk Solo, Duo, Trio, dan 5-Man Squad berbasis adaptasi strategi turnamen global."
+  "Akademi Ranked & Peta Rotasi Land of Dawn",
+  "Kurikulum peningkatan ranked Mobile Legends: Bang Bang (Solo, Duo, Trio, 5-Man) lengkap dengan Peta Taktis Interaktif Land of Dawn dan alur rotasi 5 role (Jungler, Roamer, Mid, EXP, Gold) dari Early hingga Late Game.",
+  {
+    canonicalPath: "/academy",
+    keywords: [
+      "Rotasi Mobile Legends",
+      "Peta Land of Dawn MLBB",
+      "Alur Rotasi Jungler Roamer Mid EXP Gold",
+      "Akademi Ranked MLBB",
+      "Panduan Solo Rank Mobile Legends",
+    ],
+  },
 );
 
 export const revalidate = 3600;

@@ -15,6 +15,7 @@ import {
   type GameplayPhaseId,
   type RankedModeId,
 } from "../index";
+import { LandOfDawnRotationPanel } from "./LandOfDawnRotationPanel";
 import { ProToRankedStudiesPanel } from "./ProToRankedStudiesPanel";
 import { SevenDimensionMatrixPanel } from "./SevenDimensionMatrixPanel";
 import { Surface } from "@/components/ui/Surface";
@@ -176,6 +177,12 @@ export function AcademyWorkspaceClient({
           </div>
         </div>
       </Surface>
+
+      {/* Peta Taktis Land of Dawn & Alur Rotasi 5 Role */}
+      <LandOfDawnRotationPanel
+        selectedRankedMode={selectedMode}
+        selectedRankedModeLabel={activeContext.shortLabel}
+      />
 
       {/* Tips & Trik Per Fase */}
       <section aria-labelledby="tips-heading" className="space-y-4">

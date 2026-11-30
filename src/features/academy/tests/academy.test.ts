@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import {
+  LAND_OF_DAWN_LANDMARKS,
   PRO_TO_RANKED_STUDIES,
   RANKED_CONTEXTS,
+  ROLE_ROTATION_GUIDES,
   SEVEN_DIMENSION_MATRIX,
   filterStudiesByModeAndRating,
   filterTipsByPhase,
@@ -74,6 +76,36 @@ test("Filter kelayakan studi bekerja per mode Ranked", () => {
     "RECOMMENDED",
   );
   assert.equal(fiveManRecommended.length, PRO_TO_RANKED_STUDIES.length);
+});
+
+test("Peta Land of Dawn memuat 5 role lengkap × 3 fase dengan koordinat valid & catatan 4 mode Ranked", () => {
+  assert.equal(ROLE_ROTATION_GUIDES.length, 5);
+  assert.ok(LAND_OF_DAWN_LANDMARKS.some((l) => l.id === "turtle-pit"));
+  assert.ok(LAND_OF_DAWN_LANDMARKS.some((l) => l.id === "lord-pit"));
+
+  const phases = ["EARLY", "MID", "LATE"] as const;
+  const modes = ["SOLO", "DUO", "TRIO", "FIVE_MAN"] as const;
+
+  for (const role of ROLE_ROTATION_GUIDES) {
+    for (const phase of phases) {
+      const plan = role.phases[phase];
+      assert.ok(
+        plan.steps.length >= 2,
+        `${role.id} fase ${phase} harus memiliki minimal 2 langkah rotasi`,
+      );
+      plan.steps.forEach((step, idx) => {
+        assert.equal(step.stepNumber, idx + 1);
+        assert.ok(step.point.x >= 0 && step.point.x <= 1000);
+        assert.ok(step.point.y >= 0 && step.point.y <= 544);
+        for (const mode of modes) {
+          assert.ok(
+            step.rankedModeNote[mode].trim().length > 10,
+            `${role.id} ${phase} langkah ${step.stepNumber} wajib punya catatan mode ${mode}`,
+          );
+        }
+      });
+    }
+  }
 });
 
 process.stdout.write("\nSemua pengujian Akademi Ranked selesai.\n");

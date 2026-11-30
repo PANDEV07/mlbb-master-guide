@@ -7,6 +7,7 @@ import type {
   DraftPostBuildPayload,
   VerifiedItemMeta,
 } from "../types/draft-build.types";
+import { resolveItemIconUrl } from "@/features/items/utils/item-icon";
 import heroBuildTemplatesRaw from "@/data/imports/hero-build-templates.json";
 import itemIdentitiesRaw from "@/data/imports/item-identities.json";
 
@@ -60,12 +61,13 @@ function getItemMetaMap(): Map<string, VerifiedItemMeta> {
   const map = new Map<string, VerifiedItemMeta>();
 
   for (const item of dataset.items) {
-    map.set(item.slug.toLowerCase(), {
-      slug: item.slug.toLowerCase(),
+    const slug = item.slug.toLowerCase();
+    map.set(slug, {
+      slug,
       name: item.name,
       category: item.category,
       tier: item.tier,
-      iconUrl: item.iconUrl,
+      iconUrl: resolveItemIconUrl(slug, item.iconUrl),
     });
   }
 

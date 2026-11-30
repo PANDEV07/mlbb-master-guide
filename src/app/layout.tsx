@@ -62,11 +62,6 @@ export default function RootLayout({
         />
         <link
           rel="preconnect"
-          href="https://static.wikia.nocookie.net"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="preconnect"
           href="https://akmweb.youngjoygame.com"
           crossOrigin="anonymous"
         />

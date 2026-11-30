@@ -3,6 +3,7 @@ import { and, asc, eq, sql } from "drizzle-orm";
 
 import { getDb } from "@/lib/db/client";
 import { calculateRecipeCost } from "@/features/items/utils/recipe-cost";
+import { resolveItemIconUrl } from "@/features/items/utils/item-icon";
 import {
   entityEvidences,
   knowledgeEntities,
@@ -141,15 +142,19 @@ function mapCatalogRow(row: {
     };
   });
 
+  const slug = asString(metadata.slug);
+
   return {
     entityId: row.entityId,
     canonicalId: asString(metadata.canonicalId),
     name: asString(metadata.name, "Item tanpa nama"),
-    slug: asString(metadata.slug),
+    slug,
     category: asString(gameplay.category, asString(metadata.category)),
     tier: asString(metadata.tier),
-    iconUrl:
+    iconUrl: resolveItemIconUrl(
+      slug,
       typeof metadata.iconUrl === "string" ? metadata.iconUrl : null,
+    ),
     price: asNumber(gameplay.price),
     attributes,
     passiveEffects,

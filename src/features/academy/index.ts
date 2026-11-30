@@ -1,6 +1,8 @@
 export * from "./types/academy.types";
+export * from "./types/rotation-map.types";
 export * from "./data/ranked-contexts";
 export * from "./data/pro-to-ranked-studies";
+export * from "./data/land-of-dawn-rotations";
 export * from "./utils/academy-guards";
 
 export const ACADEMY_TRACKS = [

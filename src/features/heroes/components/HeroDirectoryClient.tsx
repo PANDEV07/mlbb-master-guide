@@ -15,6 +15,9 @@ import { cn } from "@/lib/cn";
 
 interface HeroDirectoryClientProps {
   heroes: HeroRecord[];
+  hrefPrefix?: string;
+  actionLabel?: string;
+  ariaLabelPrefix?: string;
 }
 
 const ROLES = [
@@ -79,7 +82,12 @@ const MECHANIC_LABELS: Record<string, string> = {
   SPECIAL: "Khusus",
 };
 
-export function HeroDirectoryClient({ heroes }: HeroDirectoryClientProps) {
+export function HeroDirectoryClient({
+  heroes,
+  hrefPrefix = "/heroes",
+  actionLabel = "Detail →",
+  ariaLabelPrefix = "Lihat detail",
+}: HeroDirectoryClientProps) {
   const [search, setSearch] = useState("");
   const deferredSearch = useDeferredValue(search);
   const [selectedRole, setSelectedRole] = useState("All");
@@ -365,13 +373,13 @@ export function HeroDirectoryClient({ heroes }: HeroDirectoryClientProps) {
             return (
               <Link
                 key={hero.entityId}
-                href={`/heroes/${encodeURIComponent(slug)}`}
+                href={`${hrefPrefix}/${encodeURIComponent(slug)}`}
                 style={{
                   contentVisibility: "auto",
                   containIntrinsicSize: "0 140px",
                 }}
                 className="group block h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5B83D]"
-                aria-label={`Lihat detail ${hero.metadata.name}`}
+                aria-label={`${ariaLabelPrefix} ${hero.metadata.name}`}
               >
                 <Surface className="flex h-full flex-col justify-between p-4 transition-all group-hover:-translate-y-0.5 group-hover:border-[#F5B83D]/70 group-hover:bg-[#15203E]">
                   <div className="flex items-start gap-3.5">
@@ -414,7 +422,7 @@ export function HeroDirectoryClient({ heroes }: HeroDirectoryClientProps) {
                       )}
                     </div>
                     <span className="font-display text-xs text-[#22D3EE] group-hover:text-[#F5B83D]">
-                      Detail →
+                      {actionLabel}
                     </span>
                   </div>
                 </Surface>
