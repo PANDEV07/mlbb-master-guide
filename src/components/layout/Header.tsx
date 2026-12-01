@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Search, X } from "lucide-react";
 import { NAV_ITEMS } from "@/components/navigation/navConfig";
+import { PRO_ROUTE_HREFS } from "@/features/subscription/data/plans";
+import { HeaderAuthControls } from "@/features/subscription/components/HeaderAuthControls";
 import { cn } from "@/lib/cn";
 
 interface HeaderProps {
@@ -88,30 +90,36 @@ export function Header({ mobileMenuOpen, onToggleMobileMenu }: HeaderProps) {
           {topLinks.map((item) => {
             const isActive =
               pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const isPro = PRO_ROUTE_HREFS.has(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "font-display px-3 py-2 text-[15px] transition-colors",
+                  "font-display inline-flex items-center gap-1 px-2.5 py-2 text-[15px] transition-colors",
                   isActive
                     ? "border-b-2 border-[#22D3EE] text-[#22D3EE]"
                     : "text-[#E6EAF5] hover:text-[#F5B83D]",
                 )}
               >
-                {item.label}
+                <span>{item.label}</span>
+                {isPro && (
+                  <span className="rounded bg-[#F5B83D]/20 px-1 py-0.5 text-[9px] leading-none font-extrabold text-[#F5B83D]">
+                    PRO
+                  </span>
+                )}
               </Link>
             );
           })}
         </nav>
 
-        {/* Quick Search Action */}
-        <div className="flex items-center gap-2.5">
+        {/* Quick Search & Account/Pro Actions */}
+        <div className="flex items-center gap-2">
           <Link
             href="/search"
             className={cn(
-              "inline-flex items-center gap-2 border px-3.5 py-2 text-xs font-medium transition-all",
+              "inline-flex items-center gap-2 border px-3 py-2 text-xs font-medium transition-all",
               pathname === "/search"
                 ? "border-[#F5B83D] bg-[#F5B83D] font-bold text-[#0A0E1A] shadow-[0_0_14px_rgba(245,184,61,0.45)]"
                 : "border-[#22D3EE]/35 bg-[#101830] text-[#9AA6C4] hover:border-[#F5B83D] hover:text-[#E6EAF5]",
@@ -124,9 +132,9 @@ export function Header({ mobileMenuOpen, onToggleMobileMenu }: HeaderProps) {
               )}
               aria-hidden="true"
             />
-            <span className="hidden sm:inline">Cari hero, build, item…</span>
-            <span className="sm:hidden">Cari</span>
+            <span className="hidden xl:inline">Cari…</span>
           </Link>
+          <HeaderAuthControls />
         </div>
       </div>
     </header>

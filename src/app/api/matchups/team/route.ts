@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getTeamMatchupAnalysis } from "@/features/matchups/server/matchup-analysis.service";
+import { requireProApiAccess } from "@/features/subscription/server/auth-session.service";
 import {
   MATCHUP_LANES,
   type MatchupLane,
@@ -35,6 +36,9 @@ function parseSlotList(input: unknown): TeamSlotInput[] | null {
 }
 
 export async function POST(request: Request) {
+  const denied = await requireProApiAccess();
+  if (denied) return denied;
+
   try {
     const body: unknown = await request.json();
 

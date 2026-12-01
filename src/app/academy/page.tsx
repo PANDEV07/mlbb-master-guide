@@ -2,6 +2,8 @@ import { buildPageMetadata } from "@/lib/metadata";
 import { getCurrentLivePatch } from "@/services/repositories/governanceRepository";
 import { AcademyWorkspaceClient } from "@/features/academy/components/AcademyWorkspaceClient";
 import { PageHeader } from "@/components/shared/PageHeader";
+import { getCurrentViewer } from "@/features/subscription/server/auth-session.service";
+import { ProFeaturePaywall } from "@/features/subscription/components/ProFeaturePaywall";
 
 export const metadata = buildPageMetadata(
   "Akademi Ranked & Peta Rotasi Land of Dawn",
@@ -18,9 +20,25 @@ export const metadata = buildPageMetadata(
   },
 );
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export default async function AcademyPage() {
+  const viewer = await getCurrentViewer();
+
+  if (!viewer.hasProAccess) {
+    return (
+      <div className="space-y-6">
+        <PageHeader
+          title="Akademi Ranked & Peta Land of Dawn"
+          description="Kurikulum Solo, Duo, Trio, dan 5-Man lengkap dengan Peta Asli Land of Dawn dan alur rotasi interaktif 5 role."
+          breadcrumbs={[{ label: "Akademi" }]}
+          phaseBadge="Fitur Pro"
+        />
+        <ProFeaturePaywall moduleKey="academy" viewer={viewer} />
+      </div>
+    );
+  }
+
   const livePatch = await getCurrentLivePatch("ORIGINAL_SERVER").catch(
     () => null,
   );
@@ -29,12 +47,14 @@ export default async function AcademyPage() {
     <div className="space-y-6">
       <PageHeader
         title="Akademi Ranked (Solo · Duo · Trio · 5-Man)"
-        description="Tips, trik, dan adaptasi strategi turnamen global MLBB yang disesuaikan secara realistis dengan tingkat koordinasi party."
+        description="Tips, trik, peta rotasi Land of Dawn, dan adaptasi strategi turnamen global MLBB yang disesuaikan secara realistis dengan tingkat koordinasi party."
         breadcrumbs={[{ label: "Akademi" }]}
         phaseBadge={
           livePatch ? `Patch ${livePatch.versionCode}` : "Original Server"
         }
-        statusLabel="4 Jalur Ranked"
+        statusLabel={
+          viewer.accessSource === "OWNER" ? "Akses Owner" : "PRO Aktif"
+        }
       />
 
       <AcademyWorkspaceClient

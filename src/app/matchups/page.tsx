@@ -3,15 +3,34 @@ import { getHeroDirectory } from "@/features/heroes";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { MatchupAnalyzerClient } from "@/features/matchups/MatchupAnalyzerClient";
 import { Surface } from "@/components/ui/Surface";
+import { getCurrentViewer } from "@/features/subscription/server/auth-session.service";
+import { ProFeaturePaywall } from "@/features/subscription/components/ProFeaturePaywall";
 
 export const metadata = buildPageMetadata(
   "Intelijen Matchup & Draft 5v5",
   "Analisis duel 1v1 head-to-head dan simulasi komposisi tim 5v5 Mobile Legends berbasis mekanik skill, kombo, dan katalog item Original Server.",
+  { canonicalPath: "/matchups" },
 );
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export default async function MatchupsPage() {
+  const viewer = await getCurrentViewer();
+
+  if (!viewer.hasProAccess) {
+    return (
+      <div className="space-y-6">
+        <PageHeader
+          title="Intelijen Matchup & Draft"
+          description="Bandingkan duel hero 1v1 atau simulasikan komposisi tim 5v5 per lane untuk mengaudit kelengkapan peran, interaksi mekanik, kombo, dan rekomendasi item counter."
+          breadcrumbs={[{ label: "Matchup" }]}
+          phaseBadge="Fitur Pro"
+        />
+        <ProFeaturePaywall moduleKey="matchups" viewer={viewer} />
+      </div>
+    );
+  }
+
   const directory = await getHeroDirectory();
 
   return (
@@ -20,6 +39,7 @@ export default async function MatchupsPage() {
         title="Intelijen Matchup & Draft"
         description="Bandingkan duel hero 1v1 atau simulasikan komposisi tim 5v5 per lane untuk mengaudit kelengkapan peran, interaksi mekanik, kombo, dan rekomendasi item counter."
         breadcrumbs={[{ label: "Matchup" }]}
+        phaseBadge={viewer.accessSource === "OWNER" ? "Akses Owner" : "PRO Aktif"}
       />
 
       <MatchupAnalyzerClient

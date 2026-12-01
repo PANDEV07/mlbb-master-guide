@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { analyzeCounterFromCandidateDataset } from "@/features/counters/server/counter-analysis.service";
 import { analyzeCounterWithItems } from "@/features/counters/server/counter-integration.service";
 import { aggregateMultiEnemyCounters } from "@/features/counters/engine/multi-enemy-counter";
+import { requireProApiAccess } from "@/features/subscription/server/auth-session.service";
 
 export const runtime = "nodejs";
 
@@ -41,6 +42,9 @@ function parseRequestedHeroes(body: unknown): string[] | null {
 }
 
 export async function POST(request: NextRequest) {
+  const denied = await requireProApiAccess();
+  if (denied) return denied;
+
   try {
     const body: unknown = await request.json();
     const heroes = parseRequestedHeroes(body);

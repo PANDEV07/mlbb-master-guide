@@ -43,6 +43,13 @@
       "when": 1795592976413,
       "tag": "0005_curly_triton",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796092979547,
+      "tag": "0006_brown_komodo",
+      "breakpoints": true
     }
   ]
 }

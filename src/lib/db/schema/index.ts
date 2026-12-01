@@ -6,3 +6,4 @@ export * from "./patch_versions";
 export * from "./patch_foundation/profile";
 export * from "./hero_builds";
 export * from "./pro_player_builds";
+export * from "./subscriptions";

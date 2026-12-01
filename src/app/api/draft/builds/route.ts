@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { generatePostDraftItemSuggestions } from "@/features/draft/data/draft-build-service";
+import { requireProApiAccess } from "@/features/subscription/server/auth-session.service";
 
 const DraftBuildsRequestSchema = z.object({
   bluePicks: z.array(z.string().min(1)).min(1).max(5),
@@ -8,6 +9,9 @@ const DraftBuildsRequestSchema = z.object({
 });
 
 export async function POST(request: Request) {
+  const denied = await requireProApiAccess();
+  if (denied) return denied;
+
   try {
     const body = await request.json();
     const parsed = DraftBuildsRequestSchema.safeParse(body);

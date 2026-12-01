@@ -54,7 +54,11 @@
 
 ---
 
-## 6. Log Rilis Terbaru (`2026-11-30`)
+## 6. Log Rilis Terbaru (`2026-12-01`)
+- **Sistem Subscription MLBB Master Pro + Midtrans Snap + Owner RBAC:**
+  - Skema & migrasi PostgreSQL baru (`0006_brown_komodo.sql`): `app_users` (scrypt password hash + role `OWNER`/`ADMIN`/`USER`), `user_sessions` (cookie HttpOnly + token SHA-256 + `preview_free_mode`), dan `user_subscriptions`.
+  - Penguncian *server-side* 2 lapis pada 4 modul Pro (`/draft`, `/matchups`, `/counters`, `/academy`) beserta 4 endpoint API-nya (`/api/draft/builds`, `/api/matchups/analyze`, `/api/matchups/team`, `/api/counters/analyze` → `403 PRO_REQUIRED`), sementara menu ensiklopedia & Tier List tetap 100% gratis.
+  - Integrasi resmi **Midtrans Snap** (`POST /api/subscription/checkout`) dan **Webhook SHA-512** (`POST /api/subscription/webhook`) untuk paket **Pro Pass 30 Hari (Rp10.000)** & **Pro Season Pass 90 Hari (Rp25.000)**, lengkap dengan halaman `/login`, `/pricing`, `/account`, ganti kata sandi, serta **Panel Kendali Owner** (akses penuh seumur hidup, pratinjau mode gratis, dan pemberian/pencabutan VIP per email).
 - **Peta Taktis Interaktif Land of Dawn (Sanctum Island) & Alur Rotasi 5 Role di Akademi (`/academy`):**
   - Peta asli in-game *Land of Dawn — Sanctum Island* dioptimasi ke WebP self-hosted (`public/images/land-of-dawn-map.webp`, 95 KB, `priority` LCP preload) dengan overlay SVG interaktif terkalibrasi (`LandOfDawnSvgMap.tsx` & `LandOfDawnRotationPanel.tsx`), landmark klik-interaktif (Base, Pit Turtle 02:00, Pit Lord 08:00, Lithowanderer 00:43, Purple/Orange Buff, EXP/Gold Crab), dan tombol `Label Peta`.
   - Alur rotasi langkah-demi-langkah beranimasi (`Putar Rotasi` / klik titik) untuk seluruh **5 Role** (*Jungler, Roamer, Mid Laner, EXP Laner, Gold Laner*) + mode **Sinergi 5-Man (Semua Role)** di **3 Fase** (*Early, Mid, Late Game*), tersinkronisasi otomatis dengan adaptasi mode Ranked aktif (*Solo, Duo, Trio, 5-Man*).

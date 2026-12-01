@@ -1,9 +1,13 @@
 import { NextResponse } from "next/server";
 import { getEnrichedHeadToHeadAnalysis } from "@/features/matchups/server/matchup-analysis.service";
+import { requireProApiAccess } from "@/features/subscription/server/auth-session.service";
 
 export const runtime = "nodejs";
 
 export async function POST(request: Request) {
+  const denied = await requireProApiAccess();
+  if (denied) return denied;
+
   try {
     const body: unknown = await request.json();
 
