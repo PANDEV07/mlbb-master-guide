@@ -19,6 +19,7 @@ import {
   SUBSCRIPTION_PLANS,
   formatRupiah,
 } from "../data/plans";
+import { notifyAuthChanged } from "./HeaderAuthControls";
 import type { AuthViewer, ProModuleKey } from "../types/subscription.types";
 
 interface ProFeaturePaywallProps {
@@ -43,6 +44,7 @@ export function ProFeaturePaywall({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ enabled: false }),
       });
+      notifyAuthChanged();
       router.refresh();
     } finally {
       setExitingPreview(false);

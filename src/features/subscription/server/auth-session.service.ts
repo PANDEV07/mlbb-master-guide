@@ -35,6 +35,25 @@ import type {
 
 export const SESSION_COOKIE_NAME = "mlbb_master_session";
 const SESSION_TTL_DAYS = 30;
+const VIEWER_CACHE_TTL_MS = 60 * 1000; // 60 detik per token di memori Lambda
+const MAX_VIEWER_CACHE_ENTRIES = 500;
+
+const viewerMemCache = new Map<
+  string,
+  { viewer: AuthViewer; expiresAt: number }
+>();
+
+export function invalidateViewerCacheByTokenHash(tokenHash: string): void {
+  viewerMemCache.delete(tokenHash);
+}
+
+export function invalidateViewerCacheByUserId(userId: string): void {
+  for (const [key, entry] of viewerMemCache.entries()) {
+    if (entry.viewer.user?.id === userId) {
+      viewerMemCache.delete(key);
+    }
+  }
+}
 
 function mapSubscriptionRow(
   row: typeof userSubscriptions.$inferSelect,
@@ -78,8 +97,14 @@ export const getCurrentViewer = cache(async (): Promise<AuthViewer> => {
     }
 
     const tokenHash = hashSessionToken(rawToken);
+    const nowMs = Date.now();
+    const cached = viewerMemCache.get(tokenHash);
+    if (cached && cached.expiresAt > nowMs) {
+      return cached.viewer;
+    }
+
     const db = getDb();
-    const now = new Date();
+    const now = new Date(nowMs);
 
     const sessionRows = await db
       .select({
@@ -142,7 +167,7 @@ export const getCurrentViewer = cache(async (): Promise<AuthViewer> => {
       now,
     });
 
-    return {
+    const viewer: AuthViewer = {
       authenticated: true,
       user: {
         id: session.userId,
@@ -157,6 +182,17 @@ export const getCurrentViewer = cache(async (): Promise<AuthViewer> => {
       activeSubscription,
       recentSubscriptions: mappedSubs,
     };
+
+    if (viewerMemCache.size >= MAX_VIEWER_CACHE_ENTRIES) {
+      const oldestKey = viewerMemCache.keys().next().value;
+      if (oldestKey) viewerMemCache.delete(oldestKey);
+    }
+    viewerMemCache.set(tokenHash, {
+      viewer,
+      expiresAt: nowMs + VIEWER_CACHE_TTL_MS,
+    });
+
+    return viewer;
   } catch (error) {
     console.error("[getCurrentViewer]", error);
     return createGuestViewer();
@@ -333,6 +369,7 @@ export async function logoutCurrentSession(): Promise<void> {
   const rawToken = cookieStore.get(SESSION_COOKIE_NAME)?.value;
   if (rawToken) {
     const tokenHash = hashSessionToken(rawToken);
+    invalidateViewerCacheByTokenHash(tokenHash);
     const db = getDb();
     await db
       .delete(userSessions)
@@ -360,11 +397,13 @@ export async function setOwnerPreviewFreeMode(
     return { success: false, error: "Sesi tidak ditemukan." };
   }
 
+  const tokenHash = hashSessionToken(rawToken);
   const db = getDb();
   await db
     .update(userSessions)
     .set({ previewFreeMode: enabled })
-    .where(eq(userSessions.tokenHash, hashSessionToken(rawToken)));
+    .where(eq(userSessions.tokenHash, tokenHash));
+  invalidateViewerCacheByTokenHash(tokenHash);
 
   return { success: true, previewFreeMode: enabled };
 }
@@ -421,6 +460,7 @@ export async function activateSubscriptionForUser(params: {
     })
     .returning();
 
+  invalidateViewerCacheByUserId(params.userId);
   return mapSubscriptionRow(inserted[0]!);
 }
 
@@ -465,6 +505,7 @@ export async function grantOrRevokeProByOwner(params: {
           eq(userSubscriptions.status, "ACTIVE"),
         ),
       );
+    invalidateViewerCacheByUserId(target.id);
     return {
       success: true,
       message: `Akses Pro untuk ${target.email} telah dinonaktifkan.`,

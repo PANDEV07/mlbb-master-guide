@@ -2,26 +2,60 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Crown, EyeOff, LogIn, User } from "lucide-react";
 import type { AuthViewer } from "../types/subscription.types";
 
+export const AUTH_CHANGED_EVENT = "mlbb:auth-changed";
+
+let cachedClientViewer: AuthViewer | null = null;
+let inflightRequest: Promise<AuthViewer | null> | null = null;
+
+export function notifyAuthChanged(): void {
+  cachedClientViewer = null;
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(AUTH_CHANGED_EVENT));
+  }
+}
+
+async function fetchViewerOnce(force = false): Promise<AuthViewer | null> {
+  if (!force && cachedClientViewer) return cachedClientViewer;
+  if (!force && inflightRequest) return inflightRequest;
+
+  inflightRequest = fetch("/api/auth/me", { cache: "no-store" })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data: { viewer?: AuthViewer } | null) => {
+      cachedClientViewer = data?.viewer ?? null;
+      return cachedClientViewer;
+    })
+    .catch(() => null)
+    .finally(() => {
+      inflightRequest = null;
+    });
+
+  return inflightRequest;
+}
+
 export function HeaderAuthControls() {
-  const pathname = usePathname();
-  const [viewer, setViewer] = useState<AuthViewer | null>(null);
+  const [viewer, setViewer] = useState<AuthViewer | null>(cachedClientViewer);
 
   useEffect(() => {
     let active = true;
-    fetch("/api/auth/me", { cache: "no-store" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { viewer?: AuthViewer } | null) => {
-        if (active && data?.viewer) setViewer(data.viewer);
-      })
-      .catch(() => undefined);
+    fetchViewerOnce(false).then((v) => {
+      if (active && v) setViewer(v);
+    });
+
+    const handleChanged = () => {
+      fetchViewerOnce(true).then((v) => {
+        if (active) setViewer(v);
+      });
+    };
+
+    window.addEventListener(AUTH_CHANGED_EVENT, handleChanged);
     return () => {
       active = false;
+      window.removeEventListener(AUTH_CHANGED_EVENT, handleChanged);
     };
-  }, [pathname]);
+  }, []);
 
   if (!viewer) {
     return (

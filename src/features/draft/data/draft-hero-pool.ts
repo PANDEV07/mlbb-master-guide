@@ -30,18 +30,31 @@ function normalizeLanes(raw: readonly string[]): MatchupLane[] {
   return out.length > 0 ? out : ["EXP Lane"];
 }
 
+const POOL_TTL_MS = 60 * 60 * 1000; // 1 jam
+let cachedPoolResult: {
+  data: {
+    heroPool: DraftHeroEntry[];
+    patchVersion: string;
+    metaUpdatedAt: string;
+  };
+  expiresAt: number;
+} | null = null;
+
 /**
  * Membangun pool 133 hero ringkas di sisi server untuk Live Draft Simulator.
- * Menggabungkan:
- * - Direktori Hero Original Server
- * - Statistik Resmi Moonton GMS (Mythical Glory+: WR, Pick, Ban, Tier S–D, Meta Score)
- * - Ringkasan mekanik nyata (Damage Profile, Hard CC, Mobility, Sustain, Frontline)
+ * Di-cache lintas request (in-memory 1 jam) agar 133 hero mechanic profiles tidak
+ * dihitung ulang di setiap klik menu /draft atau panggilan /api/draft/builds.
  */
 export const getDraftHeroPool = cache(async (): Promise<{
   heroPool: DraftHeroEntry[];
   patchVersion: string;
   metaUpdatedAt: string;
 }> => {
+  const now = Date.now();
+  if (cachedPoolResult && cachedPoolResult.expiresAt > now) {
+    return cachedPoolResult.data;
+  }
+
   const [directory, metaPayload] = await Promise.all([
     getHeroDirectory(),
     Promise.resolve(getMetaDashboardPayload()),
@@ -98,9 +111,11 @@ export const getDraftHeroPool = cache(async (): Promise<{
   // Urutkan default berdasarkan Meta Score tertinggi
   heroPool.sort((a, b) => b.metaScore - a.metaScore || a.name.localeCompare(b.name));
 
-  return {
+  const payload = {
     heroPool,
     patchVersion: directory.patch?.versionCode ?? "2.2.23",
     metaUpdatedAt: metaPayload.fetchedAt,
   };
+  cachedPoolResult = { data: payload, expiresAt: Date.now() + POOL_TTL_MS };
+  return payload;
 });

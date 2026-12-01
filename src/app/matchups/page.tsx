@@ -32,6 +32,11 @@ export default async function MatchupsPage() {
   }
 
   const directory = await getHeroDirectory();
+  // Ringkas payload hero untuk client: hapus field profile berat yang tidak dipakai pemilih hero
+  const leanHeroes = directory.heroes.map((h) => ({
+    ...h,
+    profile: null,
+  }));
 
   return (
     <div className="space-y-6">
@@ -43,7 +48,7 @@ export default async function MatchupsPage() {
       />
 
       <MatchupAnalyzerClient
-        heroes={directory.heroes}
+        heroes={leanHeroes}
         patchVersion={directory.patch?.versionCode ?? ""}
       />
 

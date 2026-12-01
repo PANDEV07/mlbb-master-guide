@@ -68,9 +68,21 @@ export const PROVENANCE_INHERITANCE_MATRIX: readonly ProvenanceInheritanceRule[]
 
 export const DEFAULT_SERVER_ENVIRONMENT: ServerEnvironment = "ORIGINAL_SERVER";
 
+const LIVE_PATCH_TTL_MS = 60 * 60 * 1000;
+const livePatchMemCache = new Map<
+  ServerEnvironment,
+  { value: typeof patchVersions.$inferSelect | null; expiresAt: number }
+>();
+
 export async function getCurrentLivePatch(
   serverType: ServerEnvironment = DEFAULT_SERVER_ENVIRONMENT
 ) {
+  const now = Date.now();
+  const hit = livePatchMemCache.get(serverType);
+  if (hit && hit.expiresAt > now) {
+    return hit.value;
+  }
+
   const db = getDb();
   const rows = await db
     .select()
@@ -82,7 +94,12 @@ export async function getCurrentLivePatch(
       )
     )
     .limit(1);
-  return rows[0] ?? null;
+  const value = rows[0] ?? null;
+  livePatchMemCache.set(serverType, {
+    value,
+    expiresAt: now + LIVE_PATCH_TTL_MS,
+  });
+  return value;
 }
 
 export async function listPatchVersions(

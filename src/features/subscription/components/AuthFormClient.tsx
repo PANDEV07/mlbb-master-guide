@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { KeyRound, Loader2, ShieldCheck, UserPlus } from "lucide-react";
 import { Surface } from "@/components/ui/Surface";
+import { notifyAuthChanged } from "./HeaderAuthControls";
 import { cn } from "@/lib/cn";
 
 interface AuthFormClientProps {
@@ -52,6 +53,7 @@ export function AuthFormClient({ nextPath }: AuthFormClientProps) {
         nextPath.startsWith("/") && !nextPath.startsWith("//")
           ? nextPath
           : "/account";
+      notifyAuthChanged();
       router.push(safeNext);
       router.refresh();
     } catch {

@@ -18,6 +18,7 @@ import {
   SUBSCRIPTION_PLANS,
   formatRupiah,
 } from "../data/plans";
+import { notifyAuthChanged } from "./HeaderAuthControls";
 import type {
   AuthViewer,
   SubscriptionPlanCode,
@@ -124,6 +125,7 @@ export function PricingCheckoutClient({
           : "/draft";
 
       window.setTimeout(() => {
+        notifyAuthChanged();
         router.push(target);
         router.refresh();
       }, 900);

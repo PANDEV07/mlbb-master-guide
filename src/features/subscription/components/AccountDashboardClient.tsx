@@ -18,6 +18,7 @@ import {
 import { Surface } from "@/components/ui/Surface";
 import { Badge } from "@/components/ui/Badge";
 import { PRO_MODULE_SHOWCASES, formatRupiah } from "../data/plans";
+import { notifyAuthChanged } from "./HeaderAuthControls";
 import type { AuthViewer, ProModuleKey } from "../types/subscription.types";
 
 interface AccountDashboardClientProps {
@@ -91,6 +92,7 @@ export function AccountDashboardClient({
   const handleLogout = async () => {
     setBusyAction(true);
     await fetch("/api/auth/logout", { method: "POST" });
+    notifyAuthChanged();
     router.push("/");
     router.refresh();
   };
@@ -103,6 +105,7 @@ export function AccountDashboardClient({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ enabled: !viewer.previewFreeMode }),
       });
+      notifyAuthChanged();
       router.refresh();
     } finally {
       setBusyAction(false);

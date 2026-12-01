@@ -55,6 +55,9 @@
 ---
 
 ## 6. Log Rilis Terbaru (`2026-12-01`)
+- **Optimasi Kecepatan Navigasi & Region Asia (`vercel.json` `sin1` + Multi-Layer Caching):**
+  - Migrasi region Vercel Serverless Functions dari default US (`iad1`) ke **Singapura (`sin1`)** via `vercel.json` agar dekat dengan pengguna Indonesia dan Supabase Tokyo (`ap-northeast-1`).
+  - Penambahan cross-request cache (`unstable_cache` + in-memory 1 jam) pada `getHeroDirectory()`, `getDraftHeroPool()`, dan `getCurrentLivePatch()`, cache sesi 60 detik di `getCurrentViewer()` dengan invalidasi instan, penghapusan refetch `/api/auth/me` di setiap klik navigasi (`HeaderAuthControls`), pemangkasan `profile` hero pada `/matchups` & `/counters`, serta skeleton transisi instan `src/app/loading.tsx`.
 - **Sistem Subscription MLBB Master Pro + Midtrans Snap + Owner RBAC:**
   - Skema & migrasi PostgreSQL baru (`0006_brown_komodo.sql`): `app_users` (scrypt password hash + role `OWNER`/`ADMIN`/`USER`), `user_sessions` (cookie HttpOnly + token SHA-256 + `preview_free_mode`), dan `user_subscriptions`.
   - Penguncian *server-side* 2 lapis pada 4 modul Pro (`/draft`, `/matchups`, `/counters`, `/academy`) beserta 4 endpoint API-nya (`/api/draft/builds`, `/api/matchups/analyze`, `/api/matchups/team`, `/api/counters/analyze` → `403 PRO_REQUIRED`), sementara menu ensiklopedia & Tier List tetap 100% gratis.

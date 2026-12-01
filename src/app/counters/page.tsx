@@ -31,6 +31,10 @@ export default async function CountersPage() {
   }
 
   const directory = await getHeroDirectory();
+  const leanHeroes = directory.heroes.map((h) => ({
+    ...h,
+    profile: null,
+  }));
 
   return (
     <div className="space-y-6">
@@ -49,7 +53,7 @@ export default async function CountersPage() {
       />
 
       <CounterAnalyzerClient
-        heroes={directory.heroes}
+        heroes={leanHeroes}
         patchVersion={directory.patch?.versionCode ?? ""}
       />
     </div>
