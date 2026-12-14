@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T20:45:45.431Z",
-  "sourceUpdatedAt": "2026-12-06T20:41:06.889Z",
+  "fetchedAt": "2026-12-14T08:57:08.723Z",
+  "sourceUpdatedAt": "2026-12-13T19:41:07.360Z",
   "source": {
     "name": "Moonton Official MLBB Hero Rank API (GMS 2669606/2756567)",
     "endpoint": "https://api.gms.moontontech.com/api/gms/source/2669606/2756567",
@@ -20,1065 +20,1065 @@
           "heroId": 88,
           "heroName": "Masha",
           "heroSlug": "masha",
-          "winRate": 0.588974,
-          "pickRate": 0.006049,
-          "banRate": 0.616191
+          "winRate": 0.593088,
+          "pickRate": 0.005965,
+          "banRate": 0.584407
         },
         {
           "heroId": 45,
           "heroName": "Argus",
           "heroSlug": "argus",
-          "winRate": 0.573686,
-          "pickRate": 0.005824,
-          "banRate": 0.008312
+          "winRate": 0.574227,
+          "pickRate": 0.006165,
+          "banRate": 0.009089
         },
         {
           "heroId": 132,
           "heroName": "Marcel",
           "heroSlug": "marcel",
-          "winRate": 0.569002,
-          "pickRate": 0.003381,
-          "banRate": 0.67982
+          "winRate": 0.565429,
+          "pickRate": 0.003262,
+          "banRate": 0.664346
         },
         {
           "heroId": 48,
           "heroName": "Diggie",
           "heroSlug": "diggie",
-          "winRate": 0.560607,
-          "pickRate": 0.002721,
-          "banRate": 0.061639
+          "winRate": 0.561397,
+          "pickRate": 0.002684,
+          "banRate": 0.062719
         },
         {
           "heroId": 78,
           "heroName": "Khufra",
           "heroSlug": "khufra",
-          "winRate": 0.552639,
-          "pickRate": 0.005765,
-          "banRate": 0.047509
+          "winRate": 0.554369,
+          "pickRate": 0.005772,
+          "banRate": 0.051229
         },
         {
           "heroId": 12,
           "heroName": "Bruno",
           "heroSlug": "bruno",
-          "winRate": 0.550702,
-          "pickRate": 0.010725,
-          "banRate": 0.009589
+          "winRate": 0.548948,
+          "pickRate": 0.012435,
+          "banRate": 0.013985
         },
         {
           "heroId": 112,
           "heroName": "Floryn",
           "heroSlug": "floryn",
-          "winRate": 0.540634,
-          "pickRate": 0.012875,
-          "banRate": 0.159173
+          "winRate": 0.543463,
+          "pickRate": 0.012943,
+          "banRate": 0.169613
         },
         {
           "heroId": 19,
           "heroName": "Minotaur",
           "heroSlug": "minotaur",
-          "winRate": 0.538803,
-          "pickRate": 0.012321,
-          "banRate": 0.107169
-        },
-        {
-          "heroId": 14,
-          "heroName": "Rafaela",
-          "heroSlug": "rafaela",
-          "winRate": 0.535035,
-          "pickRate": 0.007338,
-          "banRate": 0.075971
-        },
-        {
-          "heroId": 57,
-          "heroName": "Valir",
-          "heroSlug": "valir",
-          "winRate": 0.534741,
-          "pickRate": 0.013626,
-          "banRate": 0.058341
-        },
-        {
-          "heroId": 3,
-          "heroName": "Saber",
-          "heroSlug": "saber",
-          "winRate": 0.534372,
-          "pickRate": 0.008739,
-          "banRate": 0.175978
+          "winRate": 0.540907,
+          "pickRate": 0.011662,
+          "banRate": 0.104199
         },
         {
           "heroId": 108,
           "heroName": "Aulus",
           "heroSlug": "aulus",
-          "winRate": 0.533785,
-          "pickRate": 0.00519,
-          "banRate": 0.084169
-        },
-        {
-          "heroId": 43,
-          "heroName": "Irithel",
-          "heroSlug": "irithel",
-          "winRate": 0.532636,
-          "pickRate": 0.004964,
-          "banRate": 0.001405
-        },
-        {
-          "heroId": 64,
-          "heroName": "Aldous",
-          "heroSlug": "aldous",
-          "winRate": 0.531271,
-          "pickRate": 0.004624,
-          "banRate": 0.004355
-        },
-        {
-          "heroId": 22,
-          "heroName": "Freya",
-          "heroSlug": "freya",
-          "winRate": 0.527718,
-          "pickRate": 0.015054,
-          "banRate": 0.166697
+          "winRate": 0.5399,
+          "pickRate": 0.005049,
+          "banRate": 0.06137
         },
         {
           "heroId": 20,
           "heroName": "Lolita",
           "heroSlug": "lolita",
-          "winRate": 0.526456,
-          "pickRate": 0.000833,
-          "banRate": 0.001638
+          "winRate": 0.537573,
+          "pickRate": 0.000861,
+          "banRate": 0.001675
         },
         {
-          "heroId": 115,
-          "heroName": "Xavier",
-          "heroSlug": "xavier",
-          "winRate": 0.526169,
-          "pickRate": 0.021562,
-          "banRate": 0.023113
+          "heroId": 3,
+          "heroName": "Saber",
+          "heroSlug": "saber",
+          "winRate": 0.534798,
+          "pickRate": 0.009486,
+          "banRate": 0.207378
         },
         {
-          "heroId": 27,
-          "heroName": "Sun",
-          "heroSlug": "sun",
-          "winRate": 0.525421,
-          "pickRate": 0.014752,
-          "banRate": 0.617018
+          "heroId": 43,
+          "heroName": "Irithel",
+          "heroSlug": "irithel",
+          "winRate": 0.534135,
+          "pickRate": 0.004829,
+          "banRate": 0.001569
         },
         {
-          "heroId": 130,
-          "heroName": "Obsidia",
-          "heroSlug": "obsidia",
-          "winRate": 0.524684,
-          "pickRate": 0.021905,
-          "banRate": 0.668043
+          "heroId": 14,
+          "heroName": "Rafaela",
+          "heroSlug": "rafaela",
+          "winRate": 0.533733,
+          "pickRate": 0.007267,
+          "banRate": 0.072825
+        },
+        {
+          "heroId": 22,
+          "heroName": "Freya",
+          "heroSlug": "freya",
+          "winRate": 0.532822,
+          "pickRate": 0.013959,
+          "banRate": 0.193354
+        },
+        {
+          "heroId": 57,
+          "heroName": "Valir",
+          "heroSlug": "valir",
+          "winRate": 0.531692,
+          "pickRate": 0.013155,
+          "banRate": 0.062644
         },
         {
           "heroId": 128,
           "heroName": "Kalea",
           "heroSlug": "kalea",
-          "winRate": 0.524624,
-          "pickRate": 0.008233,
-          "banRate": 0.145063
+          "winRate": 0.526092,
+          "pickRate": 0.008192,
+          "banRate": 0.144376
         },
         {
-          "heroId": 117,
-          "heroName": "Fredrinn",
-          "heroSlug": "fredrinn",
-          "winRate": 0.524322,
-          "pickRate": 0.006479,
-          "banRate": 0.014396
+          "heroId": 64,
+          "heroName": "Aldous",
+          "heroSlug": "aldous",
+          "winRate": 0.526004,
+          "pickRate": 0.004633,
+          "banRate": 0.004343
+        },
+        {
+          "heroId": 115,
+          "heroName": "Xavier",
+          "heroSlug": "xavier",
+          "winRate": 0.525933,
+          "pickRate": 0.024238,
+          "banRate": 0.03274
         },
         {
           "heroId": 34,
           "heroName": "Estes",
           "heroSlug": "estes",
-          "winRate": 0.52313,
-          "pickRate": 0.005975,
-          "banRate": 0.352735
+          "winRate": 0.525802,
+          "pickRate": 0.005885,
+          "banRate": 0.36462
+        },
+        {
+          "heroId": 130,
+          "heroName": "Obsidia",
+          "heroSlug": "obsidia",
+          "winRate": 0.525153,
+          "pickRate": 0.021107,
+          "banRate": 0.666215
         },
         {
           "heroId": 74,
           "heroName": "Minsitthar",
           "heroSlug": "minsitthar",
-          "winRate": 0.52257,
-          "pickRate": 0.006092,
-          "banRate": 0.029989
+          "winRate": 0.524175,
+          "pickRate": 0.006083,
+          "banRate": 0.03015
         },
         {
-          "heroId": 92,
-          "heroName": "Carmilla",
-          "heroSlug": "carmilla",
-          "winRate": 0.522148,
-          "pickRate": 0.015558,
-          "banRate": 0.361085
+          "heroId": 27,
+          "heroName": "Sun",
+          "heroSlug": "sun",
+          "winRate": 0.523324,
+          "pickRate": 0.015,
+          "banRate": 0.614779
         },
         {
           "heroId": 111,
           "heroName": "Edith",
           "heroSlug": "edith",
-          "winRate": 0.520857,
-          "pickRate": 0.002409,
-          "banRate": 0.000768
-        },
-        {
-          "heroId": 23,
-          "heroName": "Gord",
-          "heroSlug": "gord",
-          "winRate": 0.520216,
-          "pickRate": 0.004372,
-          "banRate": 0.001572
-        },
-        {
-          "heroId": 68,
-          "heroName": "Lunox",
-          "heroSlug": "lunox",
-          "winRate": 0.520031,
-          "pickRate": 0.008708,
-          "banRate": 0.01887
-        },
-        {
-          "heroId": 114,
-          "heroName": "Melissa",
-          "heroSlug": "melissa",
-          "winRate": 0.519709,
-          "pickRate": 0.0039,
-          "banRate": 0.005277
+          "winRate": 0.522305,
+          "pickRate": 0.002371,
+          "banRate": 0.000822
         },
         {
           "heroId": 99,
           "heroName": "Barats",
           "heroSlug": "barats",
-          "winRate": 0.519109,
-          "pickRate": 0.006052,
-          "banRate": 0.022922
+          "winRate": 0.521716,
+          "pickRate": 0.005956,
+          "banRate": 0.020918
+        },
+        {
+          "heroId": 92,
+          "heroName": "Carmilla",
+          "heroSlug": "carmilla",
+          "winRate": 0.52127,
+          "pickRate": 0.015359,
+          "banRate": 0.349303
+        },
+        {
+          "heroId": 114,
+          "heroName": "Melissa",
+          "heroSlug": "melissa",
+          "winRate": 0.521205,
+          "pickRate": 0.003488,
+          "banRate": 0.004428
+        },
+        {
+          "heroId": 117,
+          "heroName": "Fredrinn",
+          "heroSlug": "fredrinn",
+          "winRate": 0.521095,
+          "pickRate": 0.006754,
+          "banRate": 0.014594
         },
         {
           "heroId": 11,
           "heroName": "Bane",
           "heroSlug": "bane",
-          "winRate": 0.517451,
-          "pickRate": 0.004487,
-          "banRate": 0.001515
+          "winRate": 0.520035,
+          "pickRate": 0.004281,
+          "banRate": 0.001584
         },
         {
-          "heroId": 60,
-          "heroName": "Hanabi",
-          "heroSlug": "hanabi",
-          "winRate": 0.516977,
-          "pickRate": 0.016618,
-          "banRate": 0.01902
+          "heroId": 68,
+          "heroName": "Lunox",
+          "heroSlug": "lunox",
+          "winRate": 0.519849,
+          "pickRate": 0.009072,
+          "banRate": 0.022616
+        },
+        {
+          "heroId": 23,
+          "heroName": "Gord",
+          "heroSlug": "gord",
+          "winRate": 0.519032,
+          "pickRate": 0.004344,
+          "banRate": 0.001731
         },
         {
           "heroId": 50,
           "heroName": "Zhask",
           "heroSlug": "zhask",
-          "winRate": 0.516379,
-          "pickRate": 0.002592,
-          "banRate": 0.001434
+          "winRate": 0.51754,
+          "pickRate": 0.002654,
+          "banRate": 0.001682
+        },
+        {
+          "heroId": 60,
+          "heroName": "Hanabi",
+          "heroSlug": "hanabi",
+          "winRate": 0.516219,
+          "pickRate": 0.017169,
+          "banRate": 0.020227
         },
         {
           "heroId": 84,
           "heroName": "Ling",
           "heroSlug": "ling",
-          "winRate": 0.515844,
-          "pickRate": 0.009266,
-          "banRate": 0.00758
-        },
-        {
-          "heroId": 107,
-          "heroName": "Natan",
-          "heroSlug": "natan",
-          "winRate": 0.514533,
-          "pickRate": 0.003976,
-          "banRate": 0.000938
-        },
-        {
-          "heroId": 85,
-          "heroName": "Dyrroth",
-          "heroSlug": "dyrroth",
-          "winRate": 0.513766,
-          "pickRate": 0.010898,
-          "banRate": 0.01056
-        },
-        {
-          "heroId": 101,
-          "heroName": "Yve",
-          "heroSlug": "yve",
-          "winRate": 0.513617,
-          "pickRate": 0.000745,
-          "banRate": 0.000287
-        },
-        {
-          "heroId": 97,
-          "heroName": "Benedetta",
-          "heroSlug": "benedetta",
-          "winRate": 0.512705,
-          "pickRate": 0.005034,
-          "banRate": 0.003332
-        },
-        {
-          "heroId": 80,
-          "heroName": "Guinevere",
-          "heroSlug": "guinevere",
-          "winRate": 0.51103,
-          "pickRate": 0.011698,
-          "banRate": 0.015256
-        },
-        {
-          "heroId": 127,
-          "heroName": "Lukas",
-          "heroSlug": "lukas",
-          "winRate": 0.510977,
-          "pickRate": 0.007618,
-          "banRate": 0.178048
+          "winRate": 0.51436,
+          "pickRate": 0.009426,
+          "banRate": 0.007984
         },
         {
           "heroId": 33,
           "heroName": "Cyclops",
           "heroSlug": "cyclops",
-          "winRate": 0.510777,
-          "pickRate": 0.007435,
-          "banRate": 0.005395
+          "winRate": 0.514255,
+          "pickRate": 0.007222,
+          "banRate": 0.004634
         },
         {
-          "heroId": 46,
-          "heroName": "Odette",
-          "heroSlug": "odette",
-          "winRate": 0.510405,
-          "pickRate": 0.004371,
-          "banRate": 0.000926
+          "heroId": 127,
+          "heroName": "Lukas",
+          "heroSlug": "lukas",
+          "winRate": 0.514082,
+          "pickRate": 0.007071,
+          "banRate": 0.135578
         },
         {
-          "heroId": 75,
-          "heroName": "Kadita",
-          "heroSlug": "kadita",
-          "winRate": 0.510117,
-          "pickRate": 0.009036,
-          "banRate": 0.01915
+          "heroId": 80,
+          "heroName": "Guinevere",
+          "heroSlug": "guinevere",
+          "winRate": 0.513818,
+          "pickRate": 0.013739,
+          "banRate": 0.018867
+        },
+        {
+          "heroId": 97,
+          "heroName": "Benedetta",
+          "heroSlug": "benedetta",
+          "winRate": 0.512407,
+          "pickRate": 0.004937,
+          "banRate": 0.00354
         },
         {
           "heroId": 90,
           "heroName": "Silvanna",
           "heroSlug": "silvanna",
-          "winRate": 0.509448,
-          "pickRate": 0.006646,
-          "banRate": 0.009107
-        },
-        {
-          "heroId": 31,
-          "heroName": "Moskov",
-          "heroSlug": "moskov",
-          "winRate": 0.509382,
-          "pickRate": 0.010826,
-          "banRate": 0.001657
-        },
-        {
-          "heroId": 76,
-          "heroName": "Faramis",
-          "heroSlug": "faramis",
-          "winRate": 0.508582,
-          "pickRate": 0.001188,
-          "banRate": 0.003932
-        },
-        {
-          "heroId": 91,
-          "heroName": "Cecilion",
-          "heroSlug": "cecilion",
-          "winRate": 0.507294,
-          "pickRate": 0.007406,
-          "banRate": 0.001415
-        },
-        {
-          "heroId": 70,
-          "heroName": "Belerick",
-          "heroSlug": "belerick",
-          "winRate": 0.506525,
-          "pickRate": 0.015936,
-          "banRate": 0.576181
-        },
-        {
-          "heroId": 15,
-          "heroName": "Eudora",
-          "heroSlug": "eudora",
-          "winRate": 0.505917,
-          "pickRate": 0.015885,
-          "banRate": 0.313728
-        },
-        {
-          "heroId": 104,
-          "heroName": "Gloo",
-          "heroSlug": "gloo",
-          "winRate": 0.505353,
-          "pickRate": 0.007605,
-          "banRate": 0.329883
-        },
-        {
-          "heroId": 122,
-          "heroName": "Nolan",
-          "heroSlug": "nolan",
-          "winRate": 0.505279,
-          "pickRate": 0.020336,
-          "banRate": 0.463463
-        },
-        {
-          "heroId": 25,
-          "heroName": "Kagura",
-          "heroSlug": "kagura",
-          "winRate": 0.505195,
-          "pickRate": 0.010359,
-          "banRate": 0.014423
+          "winRate": 0.511623,
+          "pickRate": 0.006977,
+          "banRate": 0.010122
         },
         {
           "heroId": 94,
           "heroName": "Popol and Kupa",
           "heroSlug": "popol-and-kupa",
-          "winRate": 0.504673,
-          "pickRate": 0.003967,
-          "banRate": 0.005227
+          "winRate": 0.511547,
+          "pickRate": 0.003058,
+          "banRate": 0.004002
         },
         {
-          "heroId": 67,
-          "heroName": "Leomord",
-          "heroSlug": "leomord",
-          "winRate": 0.504412,
-          "pickRate": 0.002693,
-          "banRate": 0.002004
+          "heroId": 46,
+          "heroName": "Odette",
+          "heroSlug": "odette",
+          "winRate": 0.511516,
+          "pickRate": 0.004491,
+          "banRate": 0.00102
+        },
+        {
+          "heroId": 107,
+          "heroName": "Natan",
+          "heroSlug": "natan",
+          "winRate": 0.51141,
+          "pickRate": 0.003749,
+          "banRate": 0.000931
+        },
+        {
+          "heroId": 85,
+          "heroName": "Dyrroth",
+          "heroSlug": "dyrroth",
+          "winRate": 0.510596,
+          "pickRate": 0.011417,
+          "banRate": 0.011274
+        },
+        {
+          "heroId": 75,
+          "heroName": "Kadita",
+          "heroSlug": "kadita",
+          "winRate": 0.510135,
+          "pickRate": 0.009223,
+          "banRate": 0.020597
+        },
+        {
+          "heroId": 70,
+          "heroName": "Belerick",
+          "heroSlug": "belerick",
+          "winRate": 0.50786,
+          "pickRate": 0.015504,
+          "banRate": 0.572627
+        },
+        {
+          "heroId": 104,
+          "heroName": "Gloo",
+          "heroSlug": "gloo",
+          "winRate": 0.507554,
+          "pickRate": 0.006966,
+          "banRate": 0.313564
+        },
+        {
+          "heroId": 15,
+          "heroName": "Eudora",
+          "heroSlug": "eudora",
+          "winRate": 0.507482,
+          "pickRate": 0.015777,
+          "banRate": 0.304269
+        },
+        {
+          "heroId": 25,
+          "heroName": "Kagura",
+          "heroSlug": "kagura",
+          "winRate": 0.507014,
+          "pickRate": 0.009517,
+          "banRate": 0.014372
+        },
+        {
+          "heroId": 101,
+          "heroName": "Yve",
+          "heroSlug": "yve",
+          "winRate": 0.506897,
+          "pickRate": 0.000707,
+          "banRate": 0.000301
+        },
+        {
+          "heroId": 31,
+          "heroName": "Moskov",
+          "heroSlug": "moskov",
+          "winRate": 0.506817,
+          "pickRate": 0.010192,
+          "banRate": 0.001706
+        },
+        {
+          "heroId": 91,
+          "heroName": "Cecilion",
+          "heroSlug": "cecilion",
+          "winRate": 0.505861,
+          "pickRate": 0.00711,
+          "banRate": 0.001589
         },
         {
           "heroId": 121,
           "heroName": "Ixia",
           "heroSlug": "ixia",
-          "winRate": 0.50438,
-          "pickRate": 0.007617,
-          "banRate": 0.005595
+          "winRate": 0.505594,
+          "pickRate": 0.007615,
+          "banRate": 0.005951
         },
         {
-          "heroId": 1,
-          "heroName": "Miya",
-          "heroSlug": "miya",
-          "winRate": 0.503339,
-          "pickRate": 0.013671,
-          "banRate": 0.017849
+          "heroId": 76,
+          "heroName": "Faramis",
+          "heroSlug": "faramis",
+          "winRate": 0.50514,
+          "pickRate": 0.001079,
+          "banRate": 0.003743
         },
         {
-          "heroId": 24,
-          "heroName": "Natalia",
-          "heroSlug": "natalia",
-          "winRate": 0.50246,
-          "pickRate": 0.002394,
-          "banRate": 0.012939
-        },
-        {
-          "heroId": 13,
-          "heroName": "Clint",
-          "heroSlug": "clint",
-          "winRate": 0.502406,
-          "pickRate": 0.008603,
-          "banRate": 0.004071
-        },
-        {
-          "heroId": 129,
-          "heroName": "Zetian",
-          "heroSlug": "zetian",
-          "winRate": 0.501402,
-          "pickRate": 0.017661,
-          "banRate": 0.033969
-        },
-        {
-          "heroId": 82,
-          "heroName": "Terizla",
-          "heroSlug": "terizla",
-          "winRate": 0.501301,
-          "pickRate": 0.003207,
-          "banRate": 0.00085
-        },
-        {
-          "heroId": 118,
-          "heroName": "Joy",
-          "heroSlug": "joy",
-          "winRate": 0.501067,
-          "pickRate": 0.004118,
-          "banRate": 0.00621
-        },
-        {
-          "heroId": 105,
-          "heroName": "Beatrix",
-          "heroSlug": "beatrix",
-          "winRate": 0.500857,
-          "pickRate": 0.008655,
-          "banRate": 0.004428
+          "heroId": 122,
+          "heroName": "Nolan",
+          "heroSlug": "nolan",
+          "winRate": 0.504577,
+          "pickRate": 0.019368,
+          "banRate": 0.475771
         },
         {
           "heroId": 4,
           "heroName": "Alice",
           "heroSlug": "alice",
-          "winRate": 0.500646,
-          "pickRate": 0.008112,
-          "banRate": 0.07787
+          "winRate": 0.503049,
+          "pickRate": 0.007771,
+          "banRate": 0.076088
         },
         {
           "heroId": 100,
           "heroName": "Brody",
           "heroSlug": "brody",
-          "winRate": 0.500453,
-          "pickRate": 0.009843,
-          "banRate": 0.010186
+          "winRate": 0.5029,
+          "pickRate": 0.009663,
+          "banRate": 0.010678
         },
         {
-          "heroId": 103,
-          "heroName": "Paquito",
-          "heroSlug": "paquito",
-          "winRate": 0.499844,
-          "pickRate": 0.012683,
-          "banRate": 0.085785
+          "heroId": 118,
+          "heroName": "Joy",
+          "heroSlug": "joy",
+          "winRate": 0.502893,
+          "pickRate": 0.003721,
+          "banRate": 0.007819
         },
         {
-          "heroId": 133,
-          "heroName": "Hirara",
-          "heroSlug": "hirara",
-          "winRate": 0.498184,
-          "pickRate": 0.007654,
-          "banRate": 0.830129
+          "heroId": 129,
+          "heroName": "Zetian",
+          "heroSlug": "zetian",
+          "winRate": 0.501675,
+          "pickRate": 0.017378,
+          "banRate": 0.035273
         },
         {
-          "heroId": 77,
-          "heroName": "Badang",
-          "heroSlug": "badang",
-          "winRate": 0.498135,
-          "pickRate": 0.014647,
-          "banRate": 0.057624
-        },
-        {
-          "heroId": 9,
-          "heroName": "Akai",
-          "heroSlug": "akai",
-          "winRate": 0.497405,
-          "pickRate": 0.003255,
-          "banRate": 0.007803
+          "heroId": 1,
+          "heroName": "Miya",
+          "heroSlug": "miya",
+          "winRate": 0.500791,
+          "pickRate": 0.013864,
+          "banRate": 0.017998
         },
         {
           "heroId": 62,
           "heroName": "Kaja",
           "heroSlug": "kaja",
-          "winRate": 0.497379,
-          "pickRate": 0.008081,
-          "banRate": 0.268672
+          "winRate": 0.500648,
+          "pickRate": 0.007959,
+          "banRate": 0.24319
+        },
+        {
+          "heroId": 103,
+          "heroName": "Paquito",
+          "heroSlug": "paquito",
+          "winRate": 0.500359,
+          "pickRate": 0.012467,
+          "banRate": 0.079058
+        },
+        {
+          "heroId": 105,
+          "heroName": "Beatrix",
+          "heroSlug": "beatrix",
+          "winRate": 0.500277,
+          "pickRate": 0.008503,
+          "banRate": 0.004497
+        },
+        {
+          "heroId": 82,
+          "heroName": "Terizla",
+          "heroSlug": "terizla",
+          "winRate": 0.500179,
+          "pickRate": 0.003044,
+          "banRate": 0.00088
+        },
+        {
+          "heroId": 13,
+          "heroName": "Clint",
+          "heroSlug": "clint",
+          "winRate": 0.499756,
+          "pickRate": 0.008645,
+          "banRate": 0.004524
+        },
+        {
+          "heroId": 67,
+          "heroName": "Leomord",
+          "heroSlug": "leomord",
+          "winRate": 0.499698,
+          "pickRate": 0.00252,
+          "banRate": 0.002044
+        },
+        {
+          "heroId": 24,
+          "heroName": "Natalia",
+          "heroSlug": "natalia",
+          "winRate": 0.499506,
+          "pickRate": 0.002588,
+          "banRate": 0.014583
+        },
+        {
+          "heroId": 133,
+          "heroName": "Hirara",
+          "heroSlug": "hirara",
+          "winRate": 0.499081,
+          "pickRate": 0.007655,
+          "banRate": 0.825151
+        },
+        {
+          "heroId": 77,
+          "heroName": "Badang",
+          "heroSlug": "badang",
+          "winRate": 0.498885,
+          "pickRate": 0.014327,
+          "banRate": 0.056836
+        },
+        {
+          "heroId": 9,
+          "heroName": "Akai",
+          "heroSlug": "akai",
+          "winRate": 0.498796,
+          "pickRate": 0.003293,
+          "banRate": 0.008119
         },
         {
           "heroId": 40,
           "heroName": "Karrie",
           "heroSlug": "karrie",
-          "winRate": 0.497055,
-          "pickRate": 0.006452,
-          "banRate": 0.007348
-        },
-        {
-          "heroId": 131,
-          "heroName": "Sora",
-          "heroSlug": "sora",
-          "winRate": 0.496809,
-          "pickRate": 0.008679,
-          "banRate": 0.033867
-        },
-        {
-          "heroId": 98,
-          "heroName": "Khaleed",
-          "heroSlug": "khaleed",
-          "winRate": 0.496293,
-          "pickRate": 0.001413,
-          "banRate": 0.000693
-        },
-        {
-          "heroId": 113,
-          "heroName": "Yin",
-          "heroSlug": "yin",
-          "winRate": 0.496196,
-          "pickRate": 0.003482,
-          "banRate": 0.005551
-        },
-        {
-          "heroId": 69,
-          "heroName": "Hanzo",
-          "heroSlug": "hanzo",
-          "winRate": 0.495396,
-          "pickRate": 0.003704,
-          "banRate": 0.031659
-        },
-        {
-          "heroId": 8,
-          "heroName": "Karina",
-          "heroSlug": "karina",
-          "winRate": 0.495143,
-          "pickRate": 0.009013,
-          "banRate": 0.075114
+          "winRate": 0.498251,
+          "pickRate": 0.006454,
+          "banRate": 0.007833
         },
         {
           "heroId": 125,
           "heroName": "Zhuxin",
           "heroSlug": "zhuxin",
-          "winRate": 0.494933,
-          "pickRate": 0.002795,
-          "banRate": 0.004327
+          "winRate": 0.497872,
+          "pickRate": 0.002426,
+          "banRate": 0.003903
         },
         {
-          "heroId": 55,
-          "heroName": "Angela",
-          "heroSlug": "angela",
-          "winRate": 0.494145,
-          "pickRate": 0.019184,
-          "banRate": 0.114876
+          "heroId": 113,
+          "heroName": "Yin",
+          "heroSlug": "yin",
+          "winRate": 0.497771,
+          "pickRate": 0.003782,
+          "banRate": 0.006333
+        },
+        {
+          "heroId": 131,
+          "heroName": "Sora",
+          "heroSlug": "sora",
+          "winRate": 0.497564,
+          "pickRate": 0.008522,
+          "banRate": 0.035908
+        },
+        {
+          "heroId": 98,
+          "heroName": "Khaleed",
+          "heroSlug": "khaleed",
+          "winRate": 0.496445,
+          "pickRate": 0.001361,
+          "banRate": 0.000734
         },
         {
           "heroId": 7,
           "heroName": "Alucard",
           "heroSlug": "alucard",
-          "winRate": 0.493433,
-          "pickRate": 0.003468,
-          "banRate": 0.001299
+          "winRate": 0.496195,
+          "pickRate": 0.003534,
+          "banRate": 0.001417
         },
         {
-          "heroId": 66,
-          "heroName": "Vale",
-          "heroSlug": "vale",
-          "winRate": 0.492694,
-          "pickRate": 0.00314,
-          "banRate": 0.000639
+          "heroId": 55,
+          "heroName": "Angela",
+          "heroSlug": "angela",
+          "winRate": 0.495011,
+          "pickRate": 0.019342,
+          "banRate": 0.116861
         },
         {
-          "heroId": 35,
-          "heroName": "Hilda",
-          "heroSlug": "hilda",
-          "winRate": 0.49222,
-          "pickRate": 0.004396,
-          "banRate": 0.055315
+          "heroId": 69,
+          "heroName": "Hanzo",
+          "heroSlug": "hanzo",
+          "winRate": 0.494683,
+          "pickRate": 0.003716,
+          "banRate": 0.031957
         },
         {
-          "heroId": 116,
-          "heroName": "Julian",
-          "heroSlug": "julian",
-          "winRate": 0.492099,
-          "pickRate": 0.006003,
-          "banRate": 0.003291
-        },
-        {
-          "heroId": 29,
-          "heroName": "Ruby",
-          "heroSlug": "ruby",
-          "winRate": 0.491733,
-          "pickRate": 0.003767,
-          "banRate": 0.001705
+          "heroId": 8,
+          "heroName": "Karina",
+          "heroSlug": "karina",
+          "winRate": 0.494576,
+          "pickRate": 0.009236,
+          "banRate": 0.091676
         },
         {
           "heroId": 93,
           "heroName": "Atlas",
           "heroSlug": "atlas",
-          "winRate": 0.491675,
-          "pickRate": 0.008882,
-          "banRate": 0.06593
+          "winRate": 0.492629,
+          "pickRate": 0.008222,
+          "banRate": 0.059457
+        },
+        {
+          "heroId": 35,
+          "heroName": "Hilda",
+          "heroSlug": "hilda",
+          "winRate": 0.492535,
+          "pickRate": 0.00449,
+          "banRate": 0.063704
+        },
+        {
+          "heroId": 116,
+          "heroName": "Julian",
+          "heroSlug": "julian",
+          "winRate": 0.492344,
+          "pickRate": 0.006036,
+          "banRate": 0.003537
         },
         {
           "heroId": 109,
           "heroName": "Aamon",
           "heroSlug": "aamon",
-          "winRate": 0.491506,
-          "pickRate": 0.006767,
-          "banRate": 0.013885
+          "winRate": 0.492111,
+          "pickRate": 0.006481,
+          "banRate": 0.014454
         },
         {
-          "heroId": 59,
-          "heroName": "Uranus",
-          "heroSlug": "uranus",
-          "winRate": 0.489922,
-          "pickRate": 0.002798,
-          "banRate": 0.001594
-        },
-        {
-          "heroId": 95,
-          "heroName": "Yu Zhong",
-          "heroSlug": "yu-zhong",
-          "winRate": 0.489119,
-          "pickRate": 0.007976,
-          "banRate": 0.003581
-        },
-        {
-          "heroId": 56,
-          "heroName": "Gusion",
-          "heroSlug": "gusion",
-          "winRate": 0.488115,
-          "pickRate": 0.011819,
-          "banRate": 0.019156
-        },
-        {
-          "heroId": 106,
-          "heroName": "Phoveus",
-          "heroSlug": "phoveus",
-          "winRate": 0.487906,
-          "pickRate": 0.003129,
-          "banRate": 0.005554
-        },
-        {
-          "heroId": 83,
-          "heroName": "X.Borg",
-          "heroSlug": "xborg",
-          "winRate": 0.487797,
-          "pickRate": 0.005099,
-          "banRate": 0.010217
-        },
-        {
-          "heroId": 126,
-          "heroName": "Suyou",
-          "heroSlug": "suyou",
-          "winRate": 0.48779,
-          "pickRate": 0.023788,
-          "banRate": 0.040385
-        },
-        {
-          "heroId": 53,
-          "heroName": "Lesley",
-          "heroSlug": "lesley",
-          "winRate": 0.487603,
-          "pickRate": 0.021049,
-          "banRate": 0.069043
-        },
-        {
-          "heroId": 38,
-          "heroName": "Vexana",
-          "heroSlug": "vexana",
-          "winRate": 0.487159,
-          "pickRate": 0.009783,
-          "banRate": 0.004127
+          "heroId": 66,
+          "heroName": "Vale",
+          "heroSlug": "vale",
+          "winRate": 0.491924,
+          "pickRate": 0.003216,
+          "banRate": 0.000718
         },
         {
           "heroId": 36,
           "heroName": "Aurora",
           "heroSlug": "aurora",
-          "winRate": 0.486307,
-          "pickRate": 0.005279,
-          "banRate": 0.001453
+          "winRate": 0.491531,
+          "pickRate": 0.005603,
+          "banRate": 0.001776
         },
         {
-          "heroId": 42,
-          "heroName": "Harley",
-          "heroSlug": "harley",
-          "winRate": 0.485513,
-          "pickRate": 0.006217,
-          "banRate": 0.009094
+          "heroId": 59,
+          "heroName": "Uranus",
+          "heroSlug": "uranus",
+          "winRate": 0.491258,
+          "pickRate": 0.002811,
+          "banRate": 0.001781
+        },
+        {
+          "heroId": 29,
+          "heroName": "Ruby",
+          "heroSlug": "ruby",
+          "winRate": 0.490445,
+          "pickRate": 0.00371,
+          "banRate": 0.001845
+        },
+        {
+          "heroId": 126,
+          "heroName": "Suyou",
+          "heroSlug": "suyou",
+          "winRate": 0.490081,
+          "pickRate": 0.022347,
+          "banRate": 0.046649
+        },
+        {
+          "heroId": 83,
+          "heroName": "X.Borg",
+          "heroSlug": "xborg",
+          "winRate": 0.48938,
+          "pickRate": 0.004932,
+          "banRate": 0.011119
+        },
+        {
+          "heroId": 106,
+          "heroName": "Phoveus",
+          "heroSlug": "phoveus",
+          "winRate": 0.486913,
+          "pickRate": 0.002944,
+          "banRate": 0.005757
+        },
+        {
+          "heroId": 95,
+          "heroName": "Yu Zhong",
+          "heroSlug": "yu-zhong",
+          "winRate": 0.486427,
+          "pickRate": 0.007725,
+          "banRate": 0.003934
+        },
+        {
+          "heroId": 38,
+          "heroName": "Vexana",
+          "heroSlug": "vexana",
+          "winRate": 0.486118,
+          "pickRate": 0.009571,
+          "banRate": 0.004195
         },
         {
           "heroId": 72,
           "heroName": "Thamuz",
           "heroSlug": "thamuz",
-          "winRate": 0.484697,
-          "pickRate": 0.005457,
-          "banRate": 0.004935
+          "winRate": 0.485362,
+          "pickRate": 0.005374,
+          "banRate": 0.005416
         },
         {
-          "heroId": 18,
-          "heroName": "Layla",
-          "heroSlug": "layla",
-          "winRate": 0.483219,
-          "pickRate": 0.008805,
-          "banRate": 0.005667
+          "heroId": 53,
+          "heroName": "Lesley",
+          "heroSlug": "lesley",
+          "winRate": 0.484971,
+          "pickRate": 0.021819,
+          "banRate": 0.079487
         },
         {
-          "heroId": 30,
-          "heroName": "Yi Sun-shin",
-          "heroSlug": "yi-sun-shin",
-          "winRate": 0.483182,
-          "pickRate": 0.01108,
-          "banRate": 0.014218
+          "heroId": 56,
+          "heroName": "Gusion",
+          "heroSlug": "gusion",
+          "winRate": 0.484758,
+          "pickRate": 0.012498,
+          "banRate": 0.020913
         },
         {
-          "heroId": 63,
-          "heroName": "Selena",
-          "heroSlug": "selena",
-          "winRate": 0.483023,
-          "pickRate": 0.012835,
-          "banRate": 0.027508
-        },
-        {
-          "heroId": 73,
-          "heroName": "Harith",
-          "heroSlug": "harith",
-          "winRate": 0.482462,
-          "pickRate": 0.002603,
-          "banRate": 0.000604
-        },
-        {
-          "heroId": 119,
-          "heroName": "Novaria",
-          "heroSlug": "novaria",
-          "winRate": 0.482375,
-          "pickRate": 0.011693,
-          "banRate": 0.021737
-        },
-        {
-          "heroId": 32,
-          "heroName": "Johnson",
-          "heroSlug": "johnson",
-          "winRate": 0.482186,
-          "pickRate": 0.005456,
-          "banRate": 0.008346
-        },
-        {
-          "heroId": 123,
-          "heroName": "Cici",
-          "heroSlug": "cici",
-          "winRate": 0.481623,
-          "pickRate": 0.006004,
-          "banRate": 0.006677
-        },
-        {
-          "heroId": 28,
-          "heroName": "Alpha",
-          "heroSlug": "alpha",
-          "winRate": 0.48089,
-          "pickRate": 0.007373,
-          "banRate": 0.00224
+          "heroId": 42,
+          "heroName": "Harley",
+          "heroSlug": "harley",
+          "winRate": 0.484404,
+          "pickRate": 0.00646,
+          "banRate": 0.009664
         },
         {
           "heroId": 124,
           "heroName": "Chip",
           "heroSlug": "chip",
-          "winRate": 0.480283,
-          "pickRate": 0.000569,
-          "banRate": 0.002295
+          "winRate": 0.483589,
+          "pickRate": 0.000562,
+          "banRate": 0.002344
         },
         {
-          "heroId": 21,
-          "heroName": "Hayabusa",
-          "heroSlug": "hayabusa",
-          "winRate": 0.479249,
-          "pickRate": 0.007845,
-          "banRate": 0.006295
+          "heroId": 18,
+          "heroName": "Layla",
+          "heroSlug": "layla",
+          "winRate": 0.483463,
+          "pickRate": 0.009003,
+          "banRate": 0.006075
         },
         {
-          "heroId": 71,
-          "heroName": "Kimmy",
-          "heroSlug": "kimmy",
-          "winRate": 0.478539,
-          "pickRate": 0.007836,
-          "banRate": 0.004767
+          "heroId": 30,
+          "heroName": "Yi Sun-shin",
+          "heroSlug": "yi-sun-shin",
+          "winRate": 0.483401,
+          "pickRate": 0.011617,
+          "banRate": 0.014799
         },
         {
-          "heroId": 120,
-          "heroName": "Arlott",
-          "heroSlug": "arlott",
-          "winRate": 0.478299,
-          "pickRate": 0.006671,
-          "banRate": 0.012642
-        },
-        {
-          "heroId": 58,
-          "heroName": "Martis",
-          "heroSlug": "martis",
-          "winRate": 0.478007,
-          "pickRate": 0.004263,
-          "banRate": 0.002113
+          "heroId": 28,
+          "heroName": "Alpha",
+          "heroSlug": "alpha",
+          "winRate": 0.481661,
+          "pickRate": 0.00749,
+          "banRate": 0.002477
         },
         {
           "heroId": 65,
           "heroName": "Claude",
           "heroSlug": "claude",
-          "winRate": 0.477447,
-          "pickRate": 0.009314,
-          "banRate": 0.001464
+          "winRate": 0.481446,
+          "pickRate": 0.009094,
+          "banRate": 0.001551
         },
         {
-          "heroId": 54,
-          "heroName": "Jawhead",
-          "heroSlug": "jawhead",
-          "winRate": 0.477238,
-          "pickRate": 0.002565,
-          "banRate": 0.001628
+          "heroId": 73,
+          "heroName": "Harith",
+          "heroSlug": "harith",
+          "winRate": 0.481037,
+          "pickRate": 0.002377,
+          "banRate": 0.000699
+        },
+        {
+          "heroId": 21,
+          "heroName": "Hayabusa",
+          "heroSlug": "hayabusa",
+          "winRate": 0.481026,
+          "pickRate": 0.00815,
+          "banRate": 0.006936
+        },
+        {
+          "heroId": 63,
+          "heroName": "Selena",
+          "heroSlug": "selena",
+          "winRate": 0.47967,
+          "pickRate": 0.013006,
+          "banRate": 0.026217
+        },
+        {
+          "heroId": 32,
+          "heroName": "Johnson",
+          "heroSlug": "johnson",
+          "winRate": 0.479426,
+          "pickRate": 0.005963,
+          "banRate": 0.009679
+        },
+        {
+          "heroId": 123,
+          "heroName": "Cici",
+          "heroSlug": "cici",
+          "winRate": 0.479344,
+          "pickRate": 0.005451,
+          "banRate": 0.006666
+        },
+        {
+          "heroId": 119,
+          "heroName": "Novaria",
+          "heroSlug": "novaria",
+          "winRate": 0.478224,
+          "pickRate": 0.012094,
+          "banRate": 0.024268
+        },
+        {
+          "heroId": 58,
+          "heroName": "Martis",
+          "heroSlug": "martis",
+          "winRate": 0.477532,
+          "pickRate": 0.004241,
+          "banRate": 0.002187
         },
         {
           "heroId": 86,
           "heroName": "Lylia",
           "heroSlug": "lylia",
-          "winRate": 0.477237,
-          "pickRate": 0.006072,
-          "banRate": 0.002223
+          "winRate": 0.477361,
+          "pickRate": 0.005529,
+          "banRate": 0.002407
+        },
+        {
+          "heroId": 71,
+          "heroName": "Kimmy",
+          "heroSlug": "kimmy",
+          "winRate": 0.476675,
+          "pickRate": 0.00727,
+          "banRate": 0.004624
+        },
+        {
+          "heroId": 120,
+          "heroName": "Arlott",
+          "heroSlug": "arlott",
+          "winRate": 0.475755,
+          "pickRate": 0.006508,
+          "banRate": 0.012856
         },
         {
           "heroId": 49,
           "heroName": "Hylos",
           "heroSlug": "hylos",
-          "winRate": 0.474864,
-          "pickRate": 0.002435,
-          "banRate": 0.001132
+          "winRate": 0.47393,
+          "pickRate": 0.002394,
+          "banRate": 0.001236
         },
         {
-          "heroId": 89,
-          "heroName": "Wanwan",
-          "heroSlug": "wanwan",
-          "winRate": 0.470984,
-          "pickRate": 0.001721,
-          "banRate": 0.000854
+          "heroId": 54,
+          "heroName": "Jawhead",
+          "heroSlug": "jawhead",
+          "winRate": 0.471498,
+          "pickRate": 0.002749,
+          "banRate": 0.001914
         },
         {
           "heroId": 37,
           "heroName": "Lapu-Lapu",
           "heroSlug": "lapu-lapu",
-          "winRate": 0.470816,
-          "pickRate": 0.004031,
-          "banRate": 0.001181
+          "winRate": 0.470778,
+          "pickRate": 0.004134,
+          "banRate": 0.001287
         },
         {
           "heroId": 52,
           "heroName": "Pharsa",
           "heroSlug": "pharsa",
-          "winRate": 0.469499,
-          "pickRate": 0.002285,
-          "banRate": 0.000476
-        },
-        {
-          "heroId": 51,
-          "heroName": "Helcurt",
-          "heroSlug": "helcurt",
-          "winRate": 0.467354,
-          "pickRate": 0.004653,
-          "banRate": 0.028157
+          "winRate": 0.467306,
+          "pickRate": 0.00223,
+          "banRate": 0.000542
         },
         {
           "heroId": 81,
           "heroName": "Esmeralda",
           "heroSlug": "esmeralda",
-          "winRate": 0.466167,
-          "pickRate": 0.008812,
-          "banRate": 0.015135
+          "winRate": 0.466847,
+          "pickRate": 0.008503,
+          "banRate": 0.016087
         },
         {
           "heroId": 39,
           "heroName": "Roger",
           "heroSlug": "roger",
-          "winRate": 0.464263,
-          "pickRate": 0.002131,
-          "banRate": 0.00053
+          "winRate": 0.465767,
+          "pickRate": 0.002206,
+          "banRate": 0.000567
+        },
+        {
+          "heroId": 89,
+          "heroName": "Wanwan",
+          "heroSlug": "wanwan",
+          "winRate": 0.465433,
+          "pickRate": 0.001925,
+          "banRate": 0.001038
+        },
+        {
+          "heroId": 51,
+          "heroName": "Helcurt",
+          "heroSlug": "helcurt",
+          "winRate": 0.464734,
+          "pickRate": 0.005176,
+          "banRate": 0.031581
         },
         {
           "heroId": 61,
           "heroName": "Chang'e",
           "heroSlug": "change",
-          "winRate": 0.460557,
-          "pickRate": 0.003955,
-          "banRate": 0.000979
+          "winRate": 0.462427,
+          "pickRate": 0.004051,
+          "banRate": 0.001106
         },
         {
           "heroId": 96,
           "heroName": "Luo Yi",
           "heroSlug": "luo-yi",
-          "winRate": 0.459845,
-          "pickRate": 0.001343,
-          "banRate": 0.000403
-        },
-        {
-          "heroId": 87,
-          "heroName": "Baxia",
-          "heroSlug": "baxia",
-          "winRate": 0.459574,
-          "pickRate": 0.000561,
-          "banRate": 0.000835
+          "winRate": 0.461208,
+          "pickRate": 0.001336,
+          "banRate": 0.000409
         },
         {
           "heroId": 44,
           "heroName": "Grock",
           "heroSlug": "grock",
-          "winRate": 0.458562,
-          "pickRate": 0.003114,
-          "banRate": 0.005384
+          "winRate": 0.460444,
+          "pickRate": 0.00316,
+          "banRate": 0.005766
         },
         {
           "heroId": 5,
           "heroName": "Nana",
           "heroSlug": "nana",
-          "winRate": 0.454522,
-          "pickRate": 0.009084,
-          "banRate": 0.010211
+          "winRate": 0.456287,
+          "pickRate": 0.009485,
+          "banRate": 0.011453
         },
         {
           "heroId": 2,
           "heroName": "Balmond",
           "heroSlug": "balmond",
-          "winRate": 0.454173,
-          "pickRate": 0.003362,
-          "banRate": 0.00166
+          "winRate": 0.455356,
+          "pickRate": 0.003511,
+          "banRate": 0.001848
+        },
+        {
+          "heroId": 87,
+          "heroName": "Baxia",
+          "heroSlug": "baxia",
+          "winRate": 0.454024,
+          "pickRate": 0.000485,
+          "banRate": 0.000848
         },
         {
           "heroId": 6,
           "heroName": "Tigreal",
           "heroSlug": "tigreal",
-          "winRate": 0.452979,
-          "pickRate": 0.017307,
-          "banRate": 0.05967
+          "winRate": 0.452503,
+          "pickRate": 0.01759,
+          "banRate": 0.065617
         },
         {
           "heroId": 16,
           "heroName": "Zilong",
           "heroSlug": "zilong",
-          "winRate": 0.452267,
-          "pickRate": 0.003685,
-          "banRate": 0.002789
+          "winRate": 0.451587,
+          "pickRate": 0.004051,
+          "banRate": 0.003056
         },
         {
           "heroId": 102,
           "heroName": "Mathilda",
           "heroSlug": "mathilda",
-          "winRate": 0.451104,
-          "pickRate": 0.002922,
-          "banRate": 0.006253
+          "winRate": 0.447561,
+          "pickRate": 0.00301,
+          "banRate": 0.012744
         },
         {
           "heroId": 26,
           "heroName": "Chou",
           "heroSlug": "chou",
-          "winRate": 0.445933,
-          "pickRate": 0.010144,
-          "banRate": 0.021476
-        },
-        {
-          "heroId": 41,
-          "heroName": "Gatotkaca",
-          "heroSlug": "gatotkaca",
-          "winRate": 0.443603,
-          "pickRate": 0.003169,
-          "banRate": 0.001265
-        },
-        {
-          "heroId": 110,
-          "heroName": "Valentina",
-          "heroSlug": "valentina",
-          "winRate": 0.443215,
-          "pickRate": 0.001675,
-          "banRate": 0.001002
+          "winRate": 0.443139,
+          "pickRate": 0.010307,
+          "banRate": 0.022394
         },
         {
           "heroId": 79,
           "heroName": "Granger",
           "heroSlug": "granger",
-          "winRate": 0.440695,
-          "pickRate": 0.014675,
-          "banRate": 0.012029
+          "winRate": 0.442917,
+          "pickRate": 0.015097,
+          "banRate": 0.013768
         },
         {
-          "heroId": 17,
-          "heroName": "Fanny",
-          "heroSlug": "fanny",
-          "winRate": 0.428746,
-          "pickRate": 0.007543,
-          "banRate": 0.017317
+          "heroId": 41,
+          "heroName": "Gatotkaca",
+          "heroSlug": "gatotkaca",
+          "winRate": 0.442031,
+          "pickRate": 0.003231,
+          "banRate": 0.001321
+        },
+        {
+          "heroId": 110,
+          "heroName": "Valentina",
+          "heroSlug": "valentina",
+          "winRate": 0.437447,
+          "pickRate": 0.001621,
+          "banRate": 0.00091
         },
         {
           "heroId": 10,
           "heroName": "Franco",
           "heroSlug": "franco",
-          "winRate": 0.426655,
-          "pickRate": 0.009073,
-          "banRate": 0.025566
+          "winRate": 0.426422,
+          "pickRate": 0.009206,
+          "banRate": 0.027969
+        },
+        {
+          "heroId": 17,
+          "heroName": "Fanny",
+          "heroSlug": "fanny",
+          "winRate": 0.422309,
+          "pickRate": 0.007817,
+          "banRate": 0.017597
         },
         {
           "heroId": 47,
           "heroName": "Lancelot",
           "heroSlug": "lancelot",
-          "winRate": 0.420477,
-          "pickRate": 0.004949,
-          "banRate": 0.001729
+          "winRate": 0.420467,
+          "pickRate": 0.005137,
+          "banRate": 0.001869
         }
       ]
     },
@@ -1091,1065 +1091,1065 @@
           "heroId": 88,
           "heroName": "Masha",
           "heroSlug": "masha",
-          "winRate": 0.587329,
-          "pickRate": 0.003131,
-          "banRate": 0.200391
-        },
-        {
-          "heroId": 45,
-          "heroName": "Argus",
-          "heroSlug": "argus",
-          "winRate": 0.574115,
-          "pickRate": 0.005663,
-          "banRate": 0.011382
+          "winRate": 0.58548,
+          "pickRate": 0.002916,
+          "banRate": 0.162976
         },
         {
           "heroId": 132,
           "heroName": "Marcel",
           "heroSlug": "marcel",
-          "winRate": 0.570157,
-          "pickRate": 0.002284,
-          "banRate": 0.288716
+          "winRate": 0.57517,
+          "pickRate": 0.002162,
+          "banRate": 0.261974
         },
         {
-          "heroId": 14,
-          "heroName": "Rafaela",
-          "heroSlug": "rafaela",
-          "winRate": 0.550174,
-          "pickRate": 0.006756,
-          "banRate": 0.106197
-        },
-        {
-          "heroId": 78,
-          "heroName": "Khufra",
-          "heroSlug": "khufra",
-          "winRate": 0.549321,
-          "pickRate": 0.002543,
-          "banRate": 0.021859
+          "heroId": 45,
+          "heroName": "Argus",
+          "heroSlug": "argus",
+          "winRate": 0.574228,
+          "pickRate": 0.006109,
+          "banRate": 0.013389
         },
         {
           "heroId": 20,
           "heroName": "Lolita",
           "heroSlug": "lolita",
-          "winRate": 0.548476,
-          "pickRate": 0.000758,
-          "banRate": 0.002154
+          "winRate": 0.564374,
+          "pickRate": 0.000779,
+          "banRate": 0.002194
+        },
+        {
+          "heroId": 78,
+          "heroName": "Khufra",
+          "heroSlug": "khufra",
+          "winRate": 0.557535,
+          "pickRate": 0.002349,
+          "banRate": 0.020948
+        },
+        {
+          "heroId": 14,
+          "heroName": "Rafaela",
+          "heroSlug": "rafaela",
+          "winRate": 0.550985,
+          "pickRate": 0.006738,
+          "banRate": 0.098465
         },
         {
           "heroId": 19,
           "heroName": "Minotaur",
           "heroSlug": "minotaur",
-          "winRate": 0.545658,
-          "pickRate": 0.008084,
-          "banRate": 0.091986
-        },
-        {
-          "heroId": 130,
-          "heroName": "Obsidia",
-          "heroSlug": "obsidia",
-          "winRate": 0.541565,
-          "pickRate": 0.018557,
-          "banRate": 0.57733
+          "winRate": 0.548889,
+          "pickRate": 0.007442,
+          "banRate": 0.091389
         },
         {
           "heroId": 112,
           "heroName": "Floryn",
           "heroSlug": "floryn",
-          "winRate": 0.539781,
-          "pickRate": 0.008146,
-          "banRate": 0.17363
+          "winRate": 0.543454,
+          "pickRate": 0.00788,
+          "banRate": 0.174043
         },
         {
           "heroId": 43,
           "heroName": "Irithel",
           "heroSlug": "irithel",
-          "winRate": 0.539764,
-          "pickRate": 0.00443,
-          "banRate": 0.003471
+          "winRate": 0.542412,
+          "pickRate": 0.004302,
+          "banRate": 0.003825
         },
         {
-          "heroId": 57,
-          "heroName": "Valir",
-          "heroSlug": "valir",
-          "winRate": 0.538644,
-          "pickRate": 0.012903,
-          "banRate": 0.074552
+          "heroId": 130,
+          "heroName": "Obsidia",
+          "heroSlug": "obsidia",
+          "winRate": 0.541433,
+          "pickRate": 0.017844,
+          "banRate": 0.570598
         },
         {
           "heroId": 27,
           "heroName": "Sun",
           "heroSlug": "sun",
-          "winRate": 0.538279,
-          "pickRate": 0.018158,
-          "banRate": 0.518362
-        },
-        {
-          "heroId": 48,
-          "heroName": "Diggie",
-          "heroSlug": "diggie",
-          "winRate": 0.53671,
-          "pickRate": 0.001701,
-          "banRate": 0.037367
-        },
-        {
-          "heroId": 92,
-          "heroName": "Carmilla",
-          "heroSlug": "carmilla",
-          "winRate": 0.536327,
-          "pickRate": 0.011765,
-          "banRate": 0.158693
+          "winRate": 0.540829,
+          "pickRate": 0.018263,
+          "banRate": 0.524048
         },
         {
           "heroId": 104,
           "heroName": "Gloo",
           "heroSlug": "gloo",
-          "winRate": 0.534666,
-          "pickRate": 0.00643,
-          "banRate": 0.457816
+          "winRate": 0.539097,
+          "pickRate": 0.006049,
+          "banRate": 0.439342
         },
         {
-          "heroId": 64,
-          "heroName": "Aldous",
-          "heroSlug": "aldous",
-          "winRate": 0.534012,
-          "pickRate": 0.00688,
-          "banRate": 0.010344
-        },
-        {
-          "heroId": 50,
-          "heroName": "Zhask",
-          "heroSlug": "zhask",
-          "winRate": 0.533179,
-          "pickRate": 0.003694,
-          "banRate": 0.004907
-        },
-        {
-          "heroId": 12,
-          "heroName": "Bruno",
-          "heroSlug": "bruno",
-          "winRate": 0.532388,
-          "pickRate": 0.004864,
-          "banRate": 0.003289
+          "heroId": 57,
+          "heroName": "Valir",
+          "heroSlug": "valir",
+          "winRate": 0.538923,
+          "pickRate": 0.012762,
+          "banRate": 0.079328
         },
         {
           "heroId": 111,
           "heroName": "Edith",
           "heroSlug": "edith",
-          "winRate": 0.531203,
-          "pickRate": 0.002655,
-          "banRate": 0.001502
+          "winRate": 0.536895,
+          "pickRate": 0.002644,
+          "banRate": 0.001545
+        },
+        {
+          "heroId": 92,
+          "heroName": "Carmilla",
+          "heroSlug": "carmilla",
+          "winRate": 0.534946,
+          "pickRate": 0.011473,
+          "banRate": 0.147758
+        },
+        {
+          "heroId": 50,
+          "heroName": "Zhask",
+          "heroSlug": "zhask",
+          "winRate": 0.533099,
+          "pickRate": 0.003816,
+          "banRate": 0.005705
+        },
+        {
+          "heroId": 48,
+          "heroName": "Diggie",
+          "heroSlug": "diggie",
+          "winRate": 0.531369,
+          "pickRate": 0.001628,
+          "banRate": 0.033792
         },
         {
           "heroId": 60,
           "heroName": "Hanabi",
           "heroSlug": "hanabi",
-          "winRate": 0.529908,
-          "pickRate": 0.02801,
-          "banRate": 0.052987
-        },
-        {
-          "heroId": 74,
-          "heroName": "Minsitthar",
-          "heroSlug": "minsitthar",
-          "winRate": 0.529068,
-          "pickRate": 0.006229,
-          "banRate": 0.043927
-        },
-        {
-          "heroId": 108,
-          "heroName": "Aulus",
-          "heroSlug": "aulus",
-          "winRate": 0.528513,
-          "pickRate": 0.003382,
-          "banRate": 0.057856
-        },
-        {
-          "heroId": 34,
-          "heroName": "Estes",
-          "heroSlug": "estes",
-          "winRate": 0.526465,
-          "pickRate": 0.005746,
-          "banRate": 0.609771
+          "winRate": 0.531284,
+          "pickRate": 0.029055,
+          "banRate": 0.057091
         },
         {
           "heroId": 70,
           "heroName": "Belerick",
           "heroSlug": "belerick",
-          "winRate": 0.526145,
-          "pickRate": 0.013994,
-          "banRate": 0.627486
+          "winRate": 0.529471,
+          "pickRate": 0.013769,
+          "banRate": 0.618815
         },
         {
-          "heroId": 23,
-          "heroName": "Gord",
-          "heroSlug": "gord",
-          "winRate": 0.524328,
-          "pickRate": 0.006218,
-          "banRate": 0.005572
+          "heroId": 12,
+          "heroName": "Bruno",
+          "heroSlug": "bruno",
+          "winRate": 0.529029,
+          "pickRate": 0.005825,
+          "banRate": 0.004576
         },
         {
           "heroId": 84,
           "heroName": "Ling",
           "heroSlug": "ling",
-          "winRate": 0.524228,
-          "pickRate": 0.006009,
-          "banRate": 0.006981
+          "winRate": 0.528249,
+          "pickRate": 0.005953,
+          "banRate": 0.007112
         },
         {
-          "heroId": 68,
-          "heroName": "Lunox",
-          "heroSlug": "lunox",
-          "winRate": 0.524126,
-          "pickRate": 0.004375,
-          "banRate": 0.01679
-        },
-        {
-          "heroId": 94,
-          "heroName": "Popol and Kupa",
-          "heroSlug": "popol-and-kupa",
-          "winRate": 0.524098,
-          "pickRate": 0.004465,
-          "banRate": 0.007791
-        },
-        {
-          "heroId": 97,
-          "heroName": "Benedetta",
-          "heroSlug": "benedetta",
-          "winRate": 0.523957,
-          "pickRate": 0.004281,
-          "banRate": 0.0066
+          "heroId": 108,
+          "heroName": "Aulus",
+          "heroSlug": "aulus",
+          "winRate": 0.528042,
+          "pickRate": 0.003197,
+          "banRate": 0.041929
         },
         {
           "heroId": 33,
           "heroName": "Cyclops",
           "heroSlug": "cyclops",
-          "winRate": 0.523944,
-          "pickRate": 0.008923,
-          "banRate": 0.010278
+          "winRate": 0.527821,
+          "pickRate": 0.008633,
+          "banRate": 0.008877
         },
         {
-          "heroId": 99,
-          "heroName": "Barats",
-          "heroSlug": "barats",
-          "winRate": 0.522587,
-          "pickRate": 0.004548,
-          "banRate": 0.023054
+          "heroId": 64,
+          "heroName": "Aldous",
+          "heroSlug": "aldous",
+          "winRate": 0.527792,
+          "pickRate": 0.007061,
+          "banRate": 0.011547
         },
         {
-          "heroId": 98,
-          "heroName": "Khaleed",
-          "heroSlug": "khaleed",
-          "winRate": 0.520958,
-          "pickRate": 0.001184,
-          "banRate": 0.001212
+          "heroId": 74,
+          "heroName": "Minsitthar",
+          "heroSlug": "minsitthar",
+          "winRate": 0.527633,
+          "pickRate": 0.006216,
+          "banRate": 0.043207
         },
         {
-          "heroId": 90,
-          "heroName": "Silvanna",
-          "heroSlug": "silvanna",
-          "winRate": 0.518076,
-          "pickRate": 0.012226,
-          "banRate": 0.032831
+          "heroId": 34,
+          "heroName": "Estes",
+          "heroSlug": "estes",
+          "winRate": 0.527356,
+          "pickRate": 0.005648,
+          "banRate": 0.624745
+        },
+        {
+          "heroId": 23,
+          "heroName": "Gord",
+          "heroSlug": "gord",
+          "winRate": 0.526703,
+          "pickRate": 0.006377,
+          "banRate": 0.006509
+        },
+        {
+          "heroId": 97,
+          "heroName": "Benedetta",
+          "heroSlug": "benedetta",
+          "winRate": 0.522801,
+          "pickRate": 0.00405,
+          "banRate": 0.006768
+        },
+        {
+          "heroId": 94,
+          "heroName": "Popol and Kupa",
+          "heroSlug": "popol-and-kupa",
+          "winRate": 0.522454,
+          "pickRate": 0.003827,
+          "banRate": 0.006451
         },
         {
           "heroId": 11,
           "heroName": "Bane",
           "heroSlug": "bane",
-          "winRate": 0.517707,
-          "pickRate": 0.004685,
-          "banRate": 0.003227
+          "winRate": 0.521979,
+          "pickRate": 0.004473,
+          "banRate": 0.003661
         },
         {
-          "heroId": 129,
-          "heroName": "Zetian",
-          "heroSlug": "zetian",
-          "winRate": 0.516957,
-          "pickRate": 0.015368,
-          "banRate": 0.066031
+          "heroId": 68,
+          "heroName": "Lunox",
+          "heroSlug": "lunox",
+          "winRate": 0.521409,
+          "pickRate": 0.004293,
+          "banRate": 0.017877
         },
         {
-          "heroId": 114,
-          "heroName": "Melissa",
-          "heroSlug": "melissa",
-          "winRate": 0.516344,
-          "pickRate": 0.004582,
-          "banRate": 0.012508
+          "heroId": 90,
+          "heroName": "Silvanna",
+          "heroSlug": "silvanna",
+          "winRate": 0.521113,
+          "pickRate": 0.012586,
+          "banRate": 0.036688
         },
         {
-          "heroId": 93,
-          "heroName": "Atlas",
-          "heroSlug": "atlas",
-          "winRate": 0.516331,
-          "pickRate": 0.007805,
-          "banRate": 0.081259
-        },
-        {
-          "heroId": 101,
-          "heroName": "Yve",
-          "heroSlug": "yve",
-          "winRate": 0.515706,
-          "pickRate": 0.000339,
-          "banRate": 0.000443
+          "heroId": 98,
+          "heroName": "Khaleed",
+          "heroSlug": "khaleed",
+          "winRate": 0.520876,
+          "pickRate": 0.001129,
+          "banRate": 0.001175
         },
         {
           "heroId": 35,
           "heroName": "Hilda",
           "heroSlug": "hilda",
-          "winRate": 0.514567,
-          "pickRate": 0.007327,
-          "banRate": 0.215379
+          "winRate": 0.518564,
+          "pickRate": 0.007413,
+          "banRate": 0.246256
         },
         {
-          "heroId": 9,
-          "heroName": "Akai",
-          "heroSlug": "akai",
-          "winRate": 0.513948,
-          "pickRate": 0.003658,
-          "banRate": 0.016322
+          "heroId": 129,
+          "heroName": "Zetian",
+          "heroSlug": "zetian",
+          "winRate": 0.517998,
+          "pickRate": 0.014602,
+          "banRate": 0.064934
         },
         {
-          "heroId": 115,
-          "heroName": "Xavier",
-          "heroSlug": "xavier",
-          "winRate": 0.513854,
-          "pickRate": 0.012655,
-          "banRate": 0.013503
+          "heroId": 99,
+          "heroName": "Barats",
+          "heroSlug": "barats",
+          "winRate": 0.517686,
+          "pickRate": 0.00446,
+          "banRate": 0.019663
         },
         {
-          "heroId": 25,
-          "heroName": "Kagura",
-          "heroSlug": "kagura",
-          "winRate": 0.512822,
-          "pickRate": 0.00674,
-          "banRate": 0.019505
-        },
-        {
-          "heroId": 133,
-          "heroName": "Hirara",
-          "heroSlug": "hirara",
-          "winRate": 0.51266,
-          "pickRate": 0.005544,
-          "banRate": 0.666768
-        },
-        {
-          "heroId": 91,
-          "heroName": "Cecilion",
-          "heroSlug": "cecilion",
-          "winRate": 0.512022,
-          "pickRate": 0.006708,
-          "banRate": 0.002529
-        },
-        {
-          "heroId": 82,
-          "heroName": "Terizla",
-          "heroSlug": "terizla",
-          "winRate": 0.510441,
-          "pickRate": 0.003592,
-          "banRate": 0.002329
-        },
-        {
-          "heroId": 117,
-          "heroName": "Fredrinn",
-          "heroSlug": "fredrinn",
-          "winRate": 0.509733,
-          "pickRate": 0.004365,
-          "banRate": 0.01835
-        },
-        {
-          "heroId": 80,
-          "heroName": "Guinevere",
-          "heroSlug": "guinevere",
-          "winRate": 0.508868,
-          "pickRate": 0.008057,
-          "banRate": 0.02138
+          "heroId": 93,
+          "heroName": "Atlas",
+          "heroSlug": "atlas",
+          "winRate": 0.516919,
+          "pickRate": 0.006988,
+          "banRate": 0.073785
         },
         {
           "heroId": 24,
           "heroName": "Natalia",
           "heroSlug": "natalia",
-          "winRate": 0.508755,
-          "pickRate": 0.003741,
-          "banRate": 0.034689
-        },
-        {
-          "heroId": 3,
-          "heroName": "Saber",
-          "heroSlug": "saber",
-          "winRate": 0.507319,
-          "pickRate": 0.010607,
-          "banRate": 0.379381
-        },
-        {
-          "heroId": 85,
-          "heroName": "Dyrroth",
-          "heroSlug": "dyrroth",
-          "winRate": 0.506828,
-          "pickRate": 0.015695,
-          "banRate": 0.021141
-        },
-        {
-          "heroId": 15,
-          "heroName": "Eudora",
-          "heroSlug": "eudora",
-          "winRate": 0.506454,
-          "pickRate": 0.016838,
-          "banRate": 0.491425
+          "winRate": 0.516134,
+          "pickRate": 0.004036,
+          "banRate": 0.037878
         },
         {
           "heroId": 107,
           "heroName": "Natan",
           "heroSlug": "natan",
-          "winRate": 0.506334,
-          "pickRate": 0.00281,
-          "banRate": 0.001399
+          "winRate": 0.515432,
+          "pickRate": 0.002707,
+          "banRate": 0.001553
         },
         {
-          "heroId": 67,
-          "heroName": "Leomord",
-          "heroSlug": "leomord",
-          "winRate": 0.504899,
-          "pickRate": 0.002209,
-          "banRate": 0.006329
+          "heroId": 25,
+          "heroName": "Kagura",
+          "heroSlug": "kagura",
+          "winRate": 0.515111,
+          "pickRate": 0.00614,
+          "banRate": 0.020091
+        },
+        {
+          "heroId": 82,
+          "heroName": "Terizla",
+          "heroSlug": "terizla",
+          "winRate": 0.514731,
+          "pickRate": 0.003424,
+          "banRate": 0.002358
+        },
+        {
+          "heroId": 91,
+          "heroName": "Cecilion",
+          "heroSlug": "cecilion",
+          "winRate": 0.512915,
+          "pickRate": 0.006479,
+          "banRate": 0.002798
+        },
+        {
+          "heroId": 80,
+          "heroName": "Guinevere",
+          "heroSlug": "guinevere",
+          "winRate": 0.512104,
+          "pickRate": 0.00889,
+          "banRate": 0.024176
+        },
+        {
+          "heroId": 9,
+          "heroName": "Akai",
+          "heroSlug": "akai",
+          "winRate": 0.511553,
+          "pickRate": 0.003648,
+          "banRate": 0.016533
+        },
+        {
+          "heroId": 114,
+          "heroName": "Melissa",
+          "heroSlug": "melissa",
+          "winRate": 0.510198,
+          "pickRate": 0.004331,
+          "banRate": 0.012034
+        },
+        {
+          "heroId": 115,
+          "heroName": "Xavier",
+          "heroSlug": "xavier",
+          "winRate": 0.509801,
+          "pickRate": 0.013764,
+          "banRate": 0.016409
+        },
+        {
+          "heroId": 3,
+          "heroName": "Saber",
+          "heroSlug": "saber",
+          "winRate": 0.509139,
+          "pickRate": 0.011193,
+          "banRate": 0.412834
+        },
+        {
+          "heroId": 133,
+          "heroName": "Hirara",
+          "heroSlug": "hirara",
+          "winRate": 0.508114,
+          "pickRate": 0.005518,
+          "banRate": 0.63872
+        },
+        {
+          "heroId": 15,
+          "heroName": "Eudora",
+          "heroSlug": "eudora",
+          "winRate": 0.506762,
+          "pickRate": 0.017031,
+          "banRate": 0.481368
+        },
+        {
+          "heroId": 85,
+          "heroName": "Dyrroth",
+          "heroSlug": "dyrroth",
+          "winRate": 0.506558,
+          "pickRate": 0.016782,
+          "banRate": 0.023271
+        },
+        {
+          "heroId": 101,
+          "heroName": "Yve",
+          "heroSlug": "yve",
+          "winRate": 0.505421,
+          "pickRate": 0.000299,
+          "banRate": 0.000469
         },
         {
           "heroId": 83,
           "heroName": "X.Borg",
           "heroSlug": "xborg",
-          "winRate": 0.504819,
-          "pickRate": 0.0059,
-          "banRate": 0.030746
+          "winRate": 0.505224,
+          "pickRate": 0.005761,
+          "banRate": 0.03252
         },
         {
           "heroId": 75,
           "heroName": "Kadita",
           "heroSlug": "kadita",
-          "winRate": 0.504638,
-          "pickRate": 0.00754,
-          "banRate": 0.036056
-        },
-        {
-          "heroId": 69,
-          "heroName": "Hanzo",
-          "heroSlug": "hanzo",
-          "winRate": 0.504443,
-          "pickRate": 0.003823,
-          "banRate": 0.061622
-        },
-        {
-          "heroId": 77,
-          "heroName": "Badang",
-          "heroSlug": "badang",
-          "winRate": 0.504132,
-          "pickRate": 0.01284,
-          "banRate": 0.03797
+          "winRate": 0.505092,
+          "pickRate": 0.007686,
+          "banRate": 0.038095
         },
         {
           "heroId": 127,
           "heroName": "Lukas",
           "heroSlug": "lukas",
-          "winRate": 0.503754,
-          "pickRate": 0.005266,
-          "banRate": 0.135576
-        },
-        {
-          "heroId": 66,
-          "heroName": "Vale",
-          "heroSlug": "vale",
-          "winRate": 0.502916,
-          "pickRate": 0.005664,
-          "banRate": 0.001993
-        },
-        {
-          "heroId": 100,
-          "heroName": "Brody",
-          "heroSlug": "brody",
-          "winRate": 0.501938,
-          "pickRate": 0.007248,
-          "banRate": 0.017762
-        },
-        {
-          "heroId": 22,
-          "heroName": "Freya",
-          "heroSlug": "freya",
-          "winRate": 0.501782,
-          "pickRate": 0.010793,
-          "banRate": 0.110826
-        },
-        {
-          "heroId": 29,
-          "heroName": "Ruby",
-          "heroSlug": "ruby",
-          "winRate": 0.500993,
-          "pickRate": 0.002963,
-          "banRate": 0.004873
-        },
-        {
-          "heroId": 122,
-          "heroName": "Nolan",
-          "heroSlug": "nolan",
-          "winRate": 0.500227,
-          "pickRate": 0.016136,
-          "banRate": 0.344555
-        },
-        {
-          "heroId": 1,
-          "heroName": "Miya",
-          "heroSlug": "miya",
-          "winRate": 0.499844,
-          "pickRate": 0.022246,
-          "banRate": 0.043245
-        },
-        {
-          "heroId": 40,
-          "heroName": "Karrie",
-          "heroSlug": "karrie",
-          "winRate": 0.499829,
-          "pickRate": 0.006052,
-          "banRate": 0.011117
-        },
-        {
-          "heroId": 13,
-          "heroName": "Clint",
-          "heroSlug": "clint",
-          "winRate": 0.499601,
-          "pickRate": 0.00671,
-          "banRate": 0.008565
-        },
-        {
-          "heroId": 128,
-          "heroName": "Kalea",
-          "heroSlug": "kalea",
-          "winRate": 0.499235,
-          "pickRate": 0.004868,
-          "banRate": 0.02956
-        },
-        {
-          "heroId": 32,
-          "heroName": "Johnson",
-          "heroSlug": "johnson",
-          "winRate": 0.499009,
-          "pickRate": 0.009311,
-          "banRate": 0.026662
-        },
-        {
-          "heroId": 31,
-          "heroName": "Moskov",
-          "heroSlug": "moskov",
-          "winRate": 0.498719,
-          "pickRate": 0.00806,
-          "banRate": 0.002596
-        },
-        {
-          "heroId": 62,
-          "heroName": "Kaja",
-          "heroSlug": "kaja",
-          "winRate": 0.498443,
-          "pickRate": 0.004681,
-          "banRate": 0.127559
-        },
-        {
-          "heroId": 116,
-          "heroName": "Julian",
-          "heroSlug": "julian",
-          "winRate": 0.498434,
-          "pickRate": 0.008071,
-          "banRate": 0.009983
+          "winRate": 0.504476,
+          "pickRate": 0.004756,
+          "banRate": 0.104161
         },
         {
           "heroId": 59,
           "heroName": "Uranus",
           "heroSlug": "uranus",
-          "winRate": 0.497784,
-          "pickRate": 0.00288,
-          "banRate": 0.003874
+          "winRate": 0.503261,
+          "pickRate": 0.002814,
+          "banRate": 0.004073
+        },
+        {
+          "heroId": 77,
+          "heroName": "Badang",
+          "heroSlug": "badang",
+          "winRate": 0.503134,
+          "pickRate": 0.012509,
+          "banRate": 0.035275
+        },
+        {
+          "heroId": 69,
+          "heroName": "Hanzo",
+          "heroSlug": "hanzo",
+          "winRate": 0.502237,
+          "pickRate": 0.003862,
+          "banRate": 0.061175
+        },
+        {
+          "heroId": 22,
+          "heroName": "Freya",
+          "heroSlug": "freya",
+          "winRate": 0.502118,
+          "pickRate": 0.010273,
+          "banRate": 0.122869
+        },
+        {
+          "heroId": 66,
+          "heroName": "Vale",
+          "heroSlug": "vale",
+          "winRate": 0.501013,
+          "pickRate": 0.005863,
+          "banRate": 0.002366
+        },
+        {
+          "heroId": 62,
+          "heroName": "Kaja",
+          "heroSlug": "kaja",
+          "winRate": 0.500344,
+          "pickRate": 0.004314,
+          "banRate": 0.105619
+        },
+        {
+          "heroId": 100,
+          "heroName": "Brody",
+          "heroSlug": "brody",
+          "winRate": 0.500338,
+          "pickRate": 0.006882,
+          "banRate": 0.017819
+        },
+        {
+          "heroId": 1,
+          "heroName": "Miya",
+          "heroSlug": "miya",
+          "winRate": 0.499562,
+          "pickRate": 0.022823,
+          "banRate": 0.044999
+        },
+        {
+          "heroId": 117,
+          "heroName": "Fredrinn",
+          "heroSlug": "fredrinn",
+          "winRate": 0.499429,
+          "pickRate": 0.004724,
+          "banRate": 0.019955
         },
         {
           "heroId": 55,
           "heroName": "Angela",
           "heroSlug": "angela",
-          "winRate": 0.496937,
-          "pickRate": 0.017463,
-          "banRate": 0.160019
+          "winRate": 0.498905,
+          "pickRate": 0.01726,
+          "banRate": 0.169501
         },
         {
-          "heroId": 103,
-          "heroName": "Paquito",
-          "heroSlug": "paquito",
-          "winRate": 0.496599,
-          "pickRate": 0.010044,
-          "banRate": 0.116018
+          "heroId": 32,
+          "heroName": "Johnson",
+          "heroSlug": "johnson",
+          "winRate": 0.498818,
+          "pickRate": 0.009822,
+          "banRate": 0.031329
         },
         {
-          "heroId": 46,
-          "heroName": "Odette",
-          "heroSlug": "odette",
-          "winRate": 0.496387,
-          "pickRate": 0.005689,
-          "banRate": 0.002338
+          "heroId": 128,
+          "heroName": "Kalea",
+          "heroSlug": "kalea",
+          "winRate": 0.498735,
+          "pickRate": 0.00488,
+          "banRate": 0.0269
         },
         {
-          "heroId": 121,
-          "heroName": "Ixia",
-          "heroSlug": "ixia",
-          "winRate": 0.496264,
-          "pickRate": 0.009127,
-          "banRate": 0.012369
-        },
-        {
-          "heroId": 39,
-          "heroName": "Roger",
-          "heroSlug": "roger",
-          "winRate": 0.49624,
-          "pickRate": 0.002687,
-          "banRate": 0.000982
-        },
-        {
-          "heroId": 76,
-          "heroName": "Faramis",
-          "heroSlug": "faramis",
-          "winRate": 0.495916,
-          "pickRate": 0.000682,
-          "banRate": 0.00425
-        },
-        {
-          "heroId": 8,
-          "heroName": "Karina",
-          "heroSlug": "karina",
-          "winRate": 0.495451,
-          "pickRate": 0.011581,
-          "banRate": 0.112593
-        },
-        {
-          "heroId": 4,
-          "heroName": "Alice",
-          "heroSlug": "alice",
-          "winRate": 0.494783,
-          "pickRate": 0.006884,
-          "banRate": 0.18152
-        },
-        {
-          "heroId": 38,
-          "heroName": "Vexana",
-          "heroSlug": "vexana",
-          "winRate": 0.494706,
-          "pickRate": 0.014588,
-          "banRate": 0.01145
-        },
-        {
-          "heroId": 18,
-          "heroName": "Layla",
-          "heroSlug": "layla",
-          "winRate": 0.494302,
-          "pickRate": 0.016964,
-          "banRate": 0.015872
+          "heroId": 67,
+          "heroName": "Leomord",
+          "heroSlug": "leomord",
+          "winRate": 0.498612,
+          "pickRate": 0.001987,
+          "banRate": 0.00671
         },
         {
           "heroId": 86,
           "heroName": "Lylia",
           "heroSlug": "lylia",
-          "winRate": 0.49357,
-          "pickRate": 0.005448,
-          "banRate": 0.005548
+          "winRate": 0.498432,
+          "pickRate": 0.005057,
+          "banRate": 0.006075
         },
         {
-          "heroId": 126,
-          "heroName": "Suyou",
-          "heroSlug": "suyou",
-          "winRate": 0.492501,
-          "pickRate": 0.016639,
-          "banRate": 0.037525
+          "heroId": 13,
+          "heroName": "Clint",
+          "heroSlug": "clint",
+          "winRate": 0.49821,
+          "pickRate": 0.006564,
+          "banRate": 0.009262
         },
         {
-          "heroId": 113,
-          "heroName": "Yin",
-          "heroSlug": "yin",
-          "winRate": 0.49245,
-          "pickRate": 0.006165,
-          "banRate": 0.017648
+          "heroId": 122,
+          "heroName": "Nolan",
+          "heroSlug": "nolan",
+          "winRate": 0.49816,
+          "pickRate": 0.015645,
+          "banRate": 0.350176
         },
         {
-          "heroId": 7,
-          "heroName": "Alucard",
-          "heroSlug": "alucard",
-          "winRate": 0.492086,
-          "pickRate": 0.004909,
-          "banRate": 0.00292
+          "heroId": 46,
+          "heroName": "Odette",
+          "heroSlug": "odette",
+          "winRate": 0.497048,
+          "pickRate": 0.005817,
+          "banRate": 0.002709
+        },
+        {
+          "heroId": 121,
+          "heroName": "Ixia",
+          "heroSlug": "ixia",
+          "winRate": 0.496958,
+          "pickRate": 0.009172,
+          "banRate": 0.013427
+        },
+        {
+          "heroId": 103,
+          "heroName": "Paquito",
+          "heroSlug": "paquito",
+          "winRate": 0.496906,
+          "pickRate": 0.009803,
+          "banRate": 0.103683
+        },
+        {
+          "heroId": 40,
+          "heroName": "Karrie",
+          "heroSlug": "karrie",
+          "winRate": 0.49656,
+          "pickRate": 0.00614,
+          "banRate": 0.011964
+        },
+        {
+          "heroId": 4,
+          "heroName": "Alice",
+          "heroSlug": "alice",
+          "winRate": 0.496301,
+          "pickRate": 0.006512,
+          "banRate": 0.18658
         },
         {
           "heroId": 49,
           "heroName": "Hylos",
           "heroSlug": "hylos",
-          "winRate": 0.491717,
-          "pickRate": 0.003123,
-          "banRate": 0.002807
+          "winRate": 0.496053,
+          "pickRate": 0.003009,
+          "banRate": 0.002805
         },
         {
-          "heroId": 118,
-          "heroName": "Joy",
-          "heroSlug": "joy",
-          "winRate": 0.491608,
-          "pickRate": 0.002102,
-          "banRate": 0.005416
+          "heroId": 29,
+          "heroName": "Ruby",
+          "heroSlug": "ruby",
+          "winRate": 0.495899,
+          "pickRate": 0.002888,
+          "banRate": 0.005545
         },
         {
-          "heroId": 105,
-          "heroName": "Beatrix",
-          "heroSlug": "beatrix",
-          "winRate": 0.491212,
-          "pickRate": 0.006087,
-          "banRate": 0.00424
+          "heroId": 8,
+          "heroName": "Karina",
+          "heroSlug": "karina",
+          "winRate": 0.495577,
+          "pickRate": 0.011267,
+          "banRate": 0.119261
+        },
+        {
+          "heroId": 116,
+          "heroName": "Julian",
+          "heroSlug": "julian",
+          "winRate": 0.495448,
+          "pickRate": 0.008117,
+          "banRate": 0.010728
+        },
+        {
+          "heroId": 113,
+          "heroName": "Yin",
+          "heroSlug": "yin",
+          "winRate": 0.494375,
+          "pickRate": 0.006682,
+          "banRate": 0.020579
+        },
+        {
+          "heroId": 38,
+          "heroName": "Vexana",
+          "heroSlug": "vexana",
+          "winRate": 0.493887,
+          "pickRate": 0.0145,
+          "banRate": 0.012236
+        },
+        {
+          "heroId": 18,
+          "heroName": "Layla",
+          "heroSlug": "layla",
+          "winRate": 0.493649,
+          "pickRate": 0.017239,
+          "banRate": 0.016856
+        },
+        {
+          "heroId": 31,
+          "heroName": "Moskov",
+          "heroSlug": "moskov",
+          "winRate": 0.493616,
+          "pickRate": 0.007652,
+          "banRate": 0.002829
+        },
+        {
+          "heroId": 39,
+          "heroName": "Roger",
+          "heroSlug": "roger",
+          "winRate": 0.493586,
+          "pickRate": 0.002709,
+          "banRate": 0.001039
         },
         {
           "heroId": 131,
           "heroName": "Sora",
           "heroSlug": "sora",
-          "winRate": 0.490823,
-          "pickRate": 0.006152,
-          "banRate": 0.069395
-        },
-        {
-          "heroId": 72,
-          "heroName": "Thamuz",
-          "heroSlug": "thamuz",
-          "winRate": 0.490818,
-          "pickRate": 0.008748,
-          "banRate": 0.016592
-        },
-        {
-          "heroId": 63,
-          "heroName": "Selena",
-          "heroSlug": "selena",
-          "winRate": 0.49062,
-          "pickRate": 0.011426,
-          "banRate": 0.043848
-        },
-        {
-          "heroId": 119,
-          "heroName": "Novaria",
-          "heroSlug": "novaria",
-          "winRate": 0.490605,
-          "pickRate": 0.013901,
-          "banRate": 0.058231
-        },
-        {
-          "heroId": 28,
-          "heroName": "Alpha",
-          "heroSlug": "alpha",
-          "winRate": 0.490487,
-          "pickRate": 0.013581,
-          "banRate": 0.008029
-        },
-        {
-          "heroId": 95,
-          "heroName": "Yu Zhong",
-          "heroSlug": "yu-zhong",
-          "winRate": 0.490438,
-          "pickRate": 0.00633,
-          "banRate": 0.009363
+          "winRate": 0.493569,
+          "pickRate": 0.005992,
+          "banRate": 0.074676
         },
         {
           "heroId": 123,
           "heroName": "Cici",
           "heroSlug": "cici",
-          "winRate": 0.48761,
-          "pickRate": 0.005539,
-          "banRate": 0.016546
+          "winRate": 0.493459,
+          "pickRate": 0.005287,
+          "banRate": 0.017298
         },
         {
-          "heroId": 125,
-          "heroName": "Zhuxin",
-          "heroSlug": "zhuxin",
-          "winRate": 0.487486,
-          "pickRate": 0.001072,
-          "banRate": 0.00302
+          "heroId": 126,
+          "heroName": "Suyou",
+          "heroSlug": "suyou",
+          "winRate": 0.492611,
+          "pickRate": 0.015649,
+          "banRate": 0.039674
+        },
+        {
+          "heroId": 28,
+          "heroName": "Alpha",
+          "heroSlug": "alpha",
+          "winRate": 0.49257,
+          "pickRate": 0.014196,
+          "banRate": 0.00928
         },
         {
           "heroId": 109,
           "heroName": "Aamon",
           "heroSlug": "aamon",
-          "winRate": 0.487218,
-          "pickRate": 0.009982,
-          "banRate": 0.043892
+          "winRate": 0.492316,
+          "pickRate": 0.009678,
+          "banRate": 0.046319
         },
         {
-          "heroId": 56,
-          "heroName": "Gusion",
-          "heroSlug": "gusion",
-          "winRate": 0.485799,
-          "pickRate": 0.0143,
-          "banRate": 0.044026
-        },
-        {
-          "heroId": 30,
-          "heroName": "Yi Sun-shin",
-          "heroSlug": "yi-sun-shin",
-          "winRate": 0.485159,
-          "pickRate": 0.008304,
-          "banRate": 0.021461
+          "heroId": 7,
+          "heroName": "Alucard",
+          "heroSlug": "alucard",
+          "winRate": 0.491946,
+          "pickRate": 0.004914,
+          "banRate": 0.003238
         },
         {
           "heroId": 36,
           "heroName": "Aurora",
           "heroSlug": "aurora",
-          "winRate": 0.484679,
-          "pickRate": 0.006942,
-          "banRate": 0.004091
+          "winRate": 0.491203,
+          "pickRate": 0.007406,
+          "banRate": 0.005011
         },
         {
-          "heroId": 53,
-          "heroName": "Lesley",
-          "heroSlug": "lesley",
-          "winRate": 0.483317,
-          "pickRate": 0.022591,
-          "banRate": 0.145318
+          "heroId": 76,
+          "heroName": "Faramis",
+          "heroSlug": "faramis",
+          "winRate": 0.491041,
+          "pickRate": 0.000636,
+          "banRate": 0.003888
         },
         {
-          "heroId": 37,
-          "heroName": "Lapu-Lapu",
-          "heroSlug": "lapu-lapu",
-          "winRate": 0.483138,
-          "pickRate": 0.003404,
-          "banRate": 0.003346
+          "heroId": 105,
+          "heroName": "Beatrix",
+          "heroSlug": "beatrix",
+          "winRate": 0.490794,
+          "pickRate": 0.006,
+          "banRate": 0.004814
         },
         {
-          "heroId": 106,
-          "heroName": "Phoveus",
-          "heroSlug": "phoveus",
-          "winRate": 0.482903,
-          "pickRate": 0.002664,
-          "banRate": 0.014854
+          "heroId": 119,
+          "heroName": "Novaria",
+          "heroSlug": "novaria",
+          "winRate": 0.489329,
+          "pickRate": 0.014276,
+          "banRate": 0.063312
+        },
+        {
+          "heroId": 63,
+          "heroName": "Selena",
+          "heroSlug": "selena",
+          "winRate": 0.489317,
+          "pickRate": 0.011339,
+          "banRate": 0.040711
+        },
+        {
+          "heroId": 72,
+          "heroName": "Thamuz",
+          "heroSlug": "thamuz",
+          "winRate": 0.488279,
+          "pickRate": 0.008682,
+          "banRate": 0.018127
         },
         {
           "heroId": 65,
           "heroName": "Claude",
           "heroSlug": "claude",
-          "winRate": 0.48289,
-          "pickRate": 0.007156,
-          "banRate": 0.002744
+          "winRate": 0.488258,
+          "pickRate": 0.006954,
+          "banRate": 0.002943
         },
         {
-          "heroId": 51,
-          "heroName": "Helcurt",
-          "heroSlug": "helcurt",
-          "winRate": 0.481609,
-          "pickRate": 0.007465,
-          "banRate": 0.068016
+          "heroId": 118,
+          "heroName": "Joy",
+          "heroSlug": "joy",
+          "winRate": 0.487964,
+          "pickRate": 0.001831,
+          "banRate": 0.006118
+        },
+        {
+          "heroId": 30,
+          "heroName": "Yi Sun-shin",
+          "heroSlug": "yi-sun-shin",
+          "winRate": 0.487523,
+          "pickRate": 0.008534,
+          "banRate": 0.022067
+        },
+        {
+          "heroId": 95,
+          "heroName": "Yu Zhong",
+          "heroSlug": "yu-zhong",
+          "winRate": 0.487378,
+          "pickRate": 0.006076,
+          "banRate": 0.010092
+        },
+        {
+          "heroId": 56,
+          "heroName": "Gusion",
+          "heroSlug": "gusion",
+          "winRate": 0.484842,
+          "pickRate": 0.014537,
+          "banRate": 0.047526
+        },
+        {
+          "heroId": 106,
+          "heroName": "Phoveus",
+          "heroSlug": "phoveus",
+          "winRate": 0.483378,
+          "pickRate": 0.002484,
+          "banRate": 0.015773
         },
         {
           "heroId": 61,
           "heroName": "Chang'e",
           "heroSlug": "change",
-          "winRate": 0.480355,
-          "pickRate": 0.006603,
-          "banRate": 0.003047
+          "winRate": 0.482922,
+          "pickRate": 0.006853,
+          "banRate": 0.003533
         },
         {
-          "heroId": 42,
-          "heroName": "Harley",
-          "heroSlug": "harley",
-          "winRate": 0.480276,
-          "pickRate": 0.009051,
-          "banRate": 0.031037
-        },
-        {
-          "heroId": 21,
-          "heroName": "Hayabusa",
-          "heroSlug": "hayabusa",
-          "winRate": 0.478663,
-          "pickRate": 0.007912,
-          "banRate": 0.016049
-        },
-        {
-          "heroId": 124,
-          "heroName": "Chip",
-          "heroSlug": "chip",
-          "winRate": 0.478066,
-          "pickRate": 0.000376,
-          "banRate": 0.002139
+          "heroId": 37,
+          "heroName": "Lapu-Lapu",
+          "heroSlug": "lapu-lapu",
+          "winRate": 0.482768,
+          "pickRate": 0.003344,
+          "banRate": 0.003746
         },
         {
           "heroId": 54,
           "heroName": "Jawhead",
           "heroSlug": "jawhead",
-          "winRate": 0.4776,
-          "pickRate": 0.004092,
-          "banRate": 0.004942
+          "winRate": 0.48233,
+          "pickRate": 0.004344,
+          "banRate": 0.005679
+        },
+        {
+          "heroId": 53,
+          "heroName": "Lesley",
+          "heroSlug": "lesley",
+          "winRate": 0.482015,
+          "pickRate": 0.02303,
+          "banRate": 0.159968
+        },
+        {
+          "heroId": 125,
+          "heroName": "Zhuxin",
+          "heroSlug": "zhuxin",
+          "winRate": 0.480768,
+          "pickRate": 0.000922,
+          "banRate": 0.002938
+        },
+        {
+          "heroId": 42,
+          "heroName": "Harley",
+          "heroSlug": "harley",
+          "winRate": 0.480291,
+          "pickRate": 0.009374,
+          "banRate": 0.033143
+        },
+        {
+          "heroId": 21,
+          "heroName": "Hayabusa",
+          "heroSlug": "hayabusa",
+          "winRate": 0.479769,
+          "pickRate": 0.008192,
+          "banRate": 0.017298
         },
         {
           "heroId": 81,
           "heroName": "Esmeralda",
           "heroSlug": "esmeralda",
-          "winRate": 0.476867,
-          "pickRate": 0.008236,
-          "banRate": 0.031832
+          "winRate": 0.479452,
+          "pickRate": 0.007919,
+          "banRate": 0.033264
         },
         {
-          "heroId": 58,
-          "heroName": "Martis",
-          "heroSlug": "martis",
-          "winRate": 0.476033,
-          "pickRate": 0.005628,
-          "banRate": 0.005258
+          "heroId": 51,
+          "heroName": "Helcurt",
+          "heroSlug": "helcurt",
+          "winRate": 0.478679,
+          "pickRate": 0.008148,
+          "banRate": 0.073529
         },
         {
           "heroId": 89,
           "heroName": "Wanwan",
           "heroSlug": "wanwan",
-          "winRate": 0.475895,
-          "pickRate": 0.001521,
-          "banRate": 0.001839
+          "winRate": 0.478175,
+          "pickRate": 0.001632,
+          "banRate": 0.00212
         },
         {
           "heroId": 71,
           "heroName": "Kimmy",
           "heroSlug": "kimmy",
-          "winRate": 0.474473,
-          "pickRate": 0.007189,
-          "banRate": 0.007131
+          "winRate": 0.475609,
+          "pickRate": 0.006886,
+          "banRate": 0.006909
         },
         {
-          "heroId": 96,
-          "heroName": "Luo Yi",
-          "heroSlug": "luo-yi",
-          "winRate": 0.473402,
-          "pickRate": 0.001552,
-          "banRate": 0.000846
+          "heroId": 124,
+          "heroName": "Chip",
+          "heroSlug": "chip",
+          "winRate": 0.473947,
+          "pickRate": 0.000351,
+          "banRate": 0.00219
         },
         {
-          "heroId": 52,
-          "heroName": "Pharsa",
-          "heroSlug": "pharsa",
-          "winRate": 0.471328,
-          "pickRate": 0.002876,
-          "banRate": 0.001448
+          "heroId": 58,
+          "heroName": "Martis",
+          "heroSlug": "martis",
+          "winRate": 0.472264,
+          "pickRate": 0.005591,
+          "banRate": 0.005558
         },
         {
           "heroId": 44,
           "heroName": "Grock",
           "heroSlug": "grock",
-          "winRate": 0.470509,
-          "pickRate": 0.004,
-          "banRate": 0.011079
+          "winRate": 0.470033,
+          "pickRate": 0.004021,
+          "banRate": 0.011711
         },
         {
           "heroId": 120,
           "heroName": "Arlott",
           "heroSlug": "arlott",
-          "winRate": 0.468487,
-          "pickRate": 0.005182,
-          "banRate": 0.012279
+          "winRate": 0.469429,
+          "pickRate": 0.00495,
+          "banRate": 0.01193
         },
         {
           "heroId": 5,
           "heroName": "Nana",
           "heroSlug": "nana",
-          "winRate": 0.466923,
-          "pickRate": 0.016949,
-          "banRate": 0.032356
-        },
-        {
-          "heroId": 73,
-          "heroName": "Harith",
-          "heroSlug": "harith",
-          "winRate": 0.46608,
-          "pickRate": 0.001435,
-          "banRate": 0.000653
-        },
-        {
-          "heroId": 102,
-          "heroName": "Mathilda",
-          "heroSlug": "mathilda",
-          "winRate": 0.464175,
-          "pickRate": 0.001599,
-          "banRate": 0.004239
+          "winRate": 0.468585,
+          "pickRate": 0.017578,
+          "banRate": 0.036924
         },
         {
           "heroId": 2,
           "heroName": "Balmond",
           "heroSlug": "balmond",
-          "winRate": 0.4632,
-          "pickRate": 0.006292,
-          "banRate": 0.003372
+          "winRate": 0.468108,
+          "pickRate": 0.006654,
+          "banRate": 0.003797
         },
         {
-          "heroId": 87,
-          "heroName": "Baxia",
-          "heroSlug": "baxia",
-          "winRate": 0.462428,
-          "pickRate": 0.000481,
-          "banRate": 0.001087
+          "heroId": 52,
+          "heroName": "Pharsa",
+          "heroSlug": "pharsa",
+          "winRate": 0.467109,
+          "pickRate": 0.002819,
+          "banRate": 0.001613
+        },
+        {
+          "heroId": 96,
+          "heroName": "Luo Yi",
+          "heroSlug": "luo-yi",
+          "winRate": 0.466987,
+          "pickRate": 0.00153,
+          "banRate": 0.000929
+        },
+        {
+          "heroId": 73,
+          "heroName": "Harith",
+          "heroSlug": "harith",
+          "winRate": 0.463557,
+          "pickRate": 0.001267,
+          "banRate": 0.000765
         },
         {
           "heroId": 16,
           "heroName": "Zilong",
           "heroSlug": "zilong",
-          "winRate": 0.462022,
-          "pickRate": 0.007257,
-          "banRate": 0.004388
+          "winRate": 0.461401,
+          "pickRate": 0.007908,
+          "banRate": 0.004881
+        },
+        {
+          "heroId": 102,
+          "heroName": "Mathilda",
+          "heroSlug": "mathilda",
+          "winRate": 0.458791,
+          "pickRate": 0.001717,
+          "banRate": 0.007422
         },
         {
           "heroId": 6,
           "heroName": "Tigreal",
           "heroSlug": "tigreal",
-          "winRate": 0.456919,
-          "pickRate": 0.024943,
-          "banRate": 0.133865
+          "winRate": 0.45691,
+          "pickRate": 0.024731,
+          "banRate": 0.143859
+        },
+        {
+          "heroId": 87,
+          "heroName": "Baxia",
+          "heroSlug": "baxia",
+          "winRate": 0.453157,
+          "pickRate": 0.000425,
+          "banRate": 0.001069
         },
         {
           "heroId": 26,
           "heroName": "Chou",
           "heroSlug": "chou",
-          "winRate": 0.45008,
-          "pickRate": 0.01102,
-          "banRate": 0.041398
+          "winRate": 0.44845,
+          "pickRate": 0.011232,
+          "banRate": 0.042096
         },
         {
           "heroId": 41,
           "heroName": "Gatotkaca",
           "heroSlug": "gatotkaca",
-          "winRate": 0.443284,
-          "pickRate": 0.005607,
-          "banRate": 0.003037
+          "winRate": 0.443574,
+          "pickRate": 0.00584,
+          "banRate": 0.003363
         },
         {
           "heroId": 10,
           "heroName": "Franco",
           "heroSlug": "franco",
-          "winRate": 0.440755,
-          "pickRate": 0.011876,
-          "banRate": 0.044802
+          "winRate": 0.436269,
+          "pickRate": 0.012974,
+          "banRate": 0.051511
         },
         {
           "heroId": 47,
           "heroName": "Lancelot",
           "heroSlug": "lancelot",
-          "winRate": 0.43014,
-          "pickRate": 0.004917,
-          "banRate": 0.004155
+          "winRate": 0.431804,
+          "pickRate": 0.004929,
+          "banRate": 0.004468
         },
         {
           "heroId": 110,
           "heroName": "Valentina",
           "heroSlug": "valentina",
-          "winRate": 0.428979,
-          "pickRate": 0.000789,
-          "banRate": 0.00092
+          "winRate": 0.427215,
+          "pickRate": 0.00078,
+          "banRate": 0.000892
         },
         {
           "heroId": 17,
           "heroName": "Fanny",
           "heroSlug": "fanny",
-          "winRate": 0.423431,
-          "pickRate": 0.006298,
-          "banRate": 0.019321
+          "winRate": 0.416842,
+          "pickRate": 0.006346,
+          "banRate": 0.020312
         },
         {
           "heroId": 79,
           "heroName": "Granger",
           "heroSlug": "granger",
-          "winRate": 0.414097,
-          "pickRate": 0.013207,
-          "banRate": 0.01827
+          "winRate": 0.413594,
+          "pickRate": 0.013302,
+          "banRate": 0.021464
         }
       ]
     },
@@ -2162,1065 +2162,1065 @@
           "heroId": 45,
           "heroName": "Argus",
           "heroSlug": "argus",
-          "winRate": 0.575496,
-          "pickRate": 0.005868,
-          "banRate": 0.015453
+          "winRate": 0.580654,
+          "pickRate": 0.006312,
+          "banRate": 0.01782
         },
         {
           "heroId": 88,
           "heroName": "Masha",
           "heroSlug": "masha",
-          "winRate": 0.574533,
-          "pickRate": 0.002008,
-          "banRate": 0.082879
+          "winRate": 0.576287,
+          "pickRate": 0.001918,
+          "banRate": 0.068312
         },
         {
           "heroId": 132,
           "heroName": "Marcel",
           "heroSlug": "marcel",
-          "winRate": 0.568765,
-          "pickRate": 0.001587,
-          "banRate": 0.136007
-        },
-        {
-          "heroId": 27,
-          "heroName": "Sun",
-          "heroSlug": "sun",
-          "winRate": 0.553485,
-          "pickRate": 0.019749,
-          "banRate": 0.484303
-        },
-        {
-          "heroId": 19,
-          "heroName": "Minotaur",
-          "heroSlug": "minotaur",
-          "winRate": 0.553065,
-          "pickRate": 0.005923,
-          "banRate": 0.097068
-        },
-        {
-          "heroId": 78,
-          "heroName": "Khufra",
-          "heroSlug": "khufra",
-          "winRate": 0.54951,
-          "pickRate": 0.001631,
-          "banRate": 0.006283
-        },
-        {
-          "heroId": 14,
-          "heroName": "Rafaela",
-          "heroSlug": "rafaela",
-          "winRate": 0.548235,
-          "pickRate": 0.006426,
-          "banRate": 0.104016
+          "winRate": 0.570415,
+          "pickRate": 0.001519,
+          "banRate": 0.124338
         },
         {
           "heroId": 20,
           "heroName": "Lolita",
           "heroSlug": "lolita",
-          "winRate": 0.546454,
-          "pickRate": 0.000685,
-          "banRate": 0.00242
+          "winRate": 0.562573,
+          "pickRate": 0.000674,
+          "banRate": 0.002556
+        },
+        {
+          "heroId": 27,
+          "heroName": "Sun",
+          "heroSlug": "sun",
+          "winRate": 0.555844,
+          "pickRate": 0.019334,
+          "banRate": 0.485953
+        },
+        {
+          "heroId": 78,
+          "heroName": "Khufra",
+          "heroSlug": "khufra",
+          "winRate": 0.552405,
+          "pickRate": 0.001568,
+          "banRate": 0.006272
+        },
+        {
+          "heroId": 19,
+          "heroName": "Minotaur",
+          "heroSlug": "minotaur",
+          "winRate": 0.550796,
+          "pickRate": 0.005519,
+          "banRate": 0.09731
+        },
+        {
+          "heroId": 14,
+          "heroName": "Rafaela",
+          "heroSlug": "rafaela",
+          "winRate": 0.549766,
+          "pickRate": 0.006409,
+          "banRate": 0.097748
         },
         {
           "heroId": 104,
           "heroName": "Gloo",
           "heroSlug": "gloo",
-          "winRate": 0.545357,
-          "pickRate": 0.005803,
-          "banRate": 0.448334
-        },
-        {
-          "heroId": 60,
-          "heroName": "Hanabi",
-          "heroSlug": "hanabi",
-          "winRate": 0.544201,
-          "pickRate": 0.033369,
-          "banRate": 0.077964
-        },
-        {
-          "heroId": 57,
-          "heroName": "Valir",
-          "heroSlug": "valir",
-          "winRate": 0.544175,
-          "pickRate": 0.01364,
-          "banRate": 0.082117
+          "winRate": 0.548073,
+          "pickRate": 0.00546,
+          "banRate": 0.423478
         },
         {
           "heroId": 70,
           "heroName": "Belerick",
           "heroSlug": "belerick",
-          "winRate": 0.542315,
-          "pickRate": 0.013768,
-          "banRate": 0.612697
+          "winRate": 0.544496,
+          "pickRate": 0.013671,
+          "banRate": 0.597679
         },
         {
-          "heroId": 50,
-          "heroName": "Zhask",
-          "heroSlug": "zhask",
-          "winRate": 0.541437,
-          "pickRate": 0.004171,
-          "banRate": 0.007465
-        },
-        {
-          "heroId": 112,
-          "heroName": "Floryn",
-          "heroSlug": "floryn",
-          "winRate": 0.539566,
-          "pickRate": 0.006774,
-          "banRate": 0.177604
-        },
-        {
-          "heroId": 92,
-          "heroName": "Carmilla",
-          "heroSlug": "carmilla",
-          "winRate": 0.538739,
-          "pickRate": 0.008815,
-          "banRate": 0.088854
-        },
-        {
-          "heroId": 64,
-          "heroName": "Aldous",
-          "heroSlug": "aldous",
-          "winRate": 0.537294,
-          "pickRate": 0.00816,
-          "banRate": 0.015123
-        },
-        {
-          "heroId": 111,
-          "heroName": "Edith",
-          "heroSlug": "edith",
-          "winRate": 0.536915,
-          "pickRate": 0.002608,
-          "banRate": 0.001904
-        },
-        {
-          "heroId": 130,
-          "heroName": "Obsidia",
-          "heroSlug": "obsidia",
-          "winRate": 0.535753,
-          "pickRate": 0.015955,
-          "banRate": 0.494776
+          "heroId": 60,
+          "heroName": "Hanabi",
+          "heroSlug": "hanabi",
+          "winRate": 0.544329,
+          "pickRate": 0.034139,
+          "banRate": 0.082891
         },
         {
           "heroId": 35,
           "heroName": "Hilda",
           "heroSlug": "hilda",
-          "winRate": 0.535216,
-          "pickRate": 0.007465,
-          "banRate": 0.36493
+          "winRate": 0.543933,
+          "pickRate": 0.007364,
+          "banRate": 0.388546
         },
         {
-          "heroId": 98,
-          "heroName": "Khaleed",
-          "heroSlug": "khaleed",
-          "winRate": 0.534681,
-          "pickRate": 0.000999,
-          "banRate": 0.00134
+          "heroId": 92,
+          "heroName": "Carmilla",
+          "heroSlug": "carmilla",
+          "winRate": 0.541589,
+          "pickRate": 0.00859,
+          "banRate": 0.0821
         },
         {
-          "heroId": 34,
-          "heroName": "Estes",
-          "heroSlug": "estes",
-          "winRate": 0.532986,
-          "pickRate": 0.005128,
-          "banRate": 0.696142
+          "heroId": 57,
+          "heroName": "Valir",
+          "heroSlug": "valir",
+          "winRate": 0.540064,
+          "pickRate": 0.013667,
+          "banRate": 0.085285
+        },
+        {
+          "heroId": 111,
+          "heroName": "Edith",
+          "heroSlug": "edith",
+          "winRate": 0.538432,
+          "pickRate": 0.002545,
+          "banRate": 0.001903
+        },
+        {
+          "heroId": 112,
+          "heroName": "Floryn",
+          "heroSlug": "floryn",
+          "winRate": 0.536689,
+          "pickRate": 0.006712,
+          "banRate": 0.175589
+        },
+        {
+          "heroId": 64,
+          "heroName": "Aldous",
+          "heroSlug": "aldous",
+          "winRate": 0.536446,
+          "pickRate": 0.008044,
+          "banRate": 0.015923
+        },
+        {
+          "heroId": 130,
+          "heroName": "Obsidia",
+          "heroSlug": "obsidia",
+          "winRate": 0.535241,
+          "pickRate": 0.01536,
+          "banRate": 0.482793
         },
         {
           "heroId": 43,
           "heroName": "Irithel",
           "heroSlug": "irithel",
-          "winRate": 0.531868,
-          "pickRate": 0.003954,
-          "banRate": 0.005184
+          "winRate": 0.5345,
+          "pickRate": 0.003865,
+          "banRate": 0.005603
+        },
+        {
+          "heroId": 50,
+          "heroName": "Zhask",
+          "heroSlug": "zhask",
+          "winRate": 0.533979,
+          "pickRate": 0.004295,
+          "banRate": 0.008573
         },
         {
           "heroId": 74,
           "heroName": "Minsitthar",
           "heroSlug": "minsitthar",
-          "winRate": 0.530628,
-          "pickRate": 0.006071,
-          "banRate": 0.042579
+          "winRate": 0.53335,
+          "pickRate": 0.006076,
+          "banRate": 0.040185
         },
         {
-          "heroId": 93,
-          "heroName": "Atlas",
-          "heroSlug": "atlas",
-          "winRate": 0.528803,
-          "pickRate": 0.00589,
-          "banRate": 0.072041
+          "heroId": 34,
+          "heroName": "Estes",
+          "heroSlug": "estes",
+          "winRate": 0.533039,
+          "pickRate": 0.005083,
+          "banRate": 0.699307
         },
         {
           "heroId": 90,
           "heroName": "Silvanna",
           "heroSlug": "silvanna",
-          "winRate": 0.528165,
-          "pickRate": 0.01541,
-          "banRate": 0.05651
-        },
-        {
-          "heroId": 84,
-          "heroName": "Ling",
-          "heroSlug": "ling",
-          "winRate": 0.525934,
-          "pickRate": 0.004634,
-          "banRate": 0.006679
-        },
-        {
-          "heroId": 94,
-          "heroName": "Popol and Kupa",
-          "heroSlug": "popol-and-kupa",
-          "winRate": 0.525314,
-          "pickRate": 0.004548,
-          "banRate": 0.008231
-        },
-        {
-          "heroId": 12,
-          "heroName": "Bruno",
-          "heroSlug": "bruno",
-          "winRate": 0.524537,
-          "pickRate": 0.003901,
-          "banRate": 0.003358
+          "winRate": 0.531504,
+          "pickRate": 0.015577,
+          "banRate": 0.059488
         },
         {
           "heroId": 33,
           "heroName": "Cyclops",
           "heroSlug": "cyclops",
-          "winRate": 0.524506,
-          "pickRate": 0.009158,
-          "banRate": 0.012703
+          "winRate": 0.530218,
+          "pickRate": 0.008939,
+          "banRate": 0.011838
+        },
+        {
+          "heroId": 94,
+          "heroName": "Popol and Kupa",
+          "heroSlug": "popol-and-kupa",
+          "winRate": 0.529646,
+          "pickRate": 0.004121,
+          "banRate": 0.007736
+        },
+        {
+          "heroId": 93,
+          "heroName": "Atlas",
+          "heroSlug": "atlas",
+          "winRate": 0.528736,
+          "pickRate": 0.005256,
+          "banRate": 0.065863
         },
         {
           "heroId": 23,
           "heroName": "Gord",
           "heroSlug": "gord",
-          "winRate": 0.523948,
-          "pickRate": 0.006967,
-          "banRate": 0.009701
+          "winRate": 0.527955,
+          "pickRate": 0.007298,
+          "banRate": 0.011058
         },
         {
-          "heroId": 108,
-          "heroName": "Aulus",
-          "heroSlug": "aulus",
-          "winRate": 0.521168,
-          "pickRate": 0.002731,
-          "banRate": 0.037906
-        },
-        {
-          "heroId": 97,
-          "heroName": "Benedetta",
-          "heroSlug": "benedetta",
-          "winRate": 0.521094,
-          "pickRate": 0.003479,
-          "banRate": 0.006356
+          "heroId": 11,
+          "heroName": "Bane",
+          "heroSlug": "bane",
+          "winRate": 0.527297,
+          "pickRate": 0.004446,
+          "banRate": 0.00617
         },
         {
           "heroId": 48,
           "heroName": "Diggie",
           "heroSlug": "diggie",
-          "winRate": 0.520543,
-          "pickRate": 0.00143,
-          "banRate": 0.025666
+          "winRate": 0.526707,
+          "pickRate": 0.001409,
+          "banRate": 0.02332
+        },
+        {
+          "heroId": 12,
+          "heroName": "Bruno",
+          "heroSlug": "bruno",
+          "winRate": 0.524877,
+          "pickRate": 0.004672,
+          "banRate": 0.004394
+        },
+        {
+          "heroId": 84,
+          "heroName": "Ling",
+          "heroSlug": "ling",
+          "winRate": 0.524615,
+          "pickRate": 0.004517,
+          "banRate": 0.007076
+        },
+        {
+          "heroId": 98,
+          "heroName": "Khaleed",
+          "heroSlug": "khaleed",
+          "winRate": 0.523604,
+          "pickRate": 0.00099,
+          "banRate": 0.001413
+        },
+        {
+          "heroId": 108,
+          "heroName": "Aulus",
+          "heroSlug": "aulus",
+          "winRate": 0.521788,
+          "pickRate": 0.002708,
+          "banRate": 0.029518
+        },
+        {
+          "heroId": 68,
+          "heroName": "Lunox",
+          "heroSlug": "lunox",
+          "winRate": 0.521348,
+          "pickRate": 0.002998,
+          "banRate": 0.018922
         },
         {
           "heroId": 129,
           "heroName": "Zetian",
           "heroSlug": "zetian",
           "winRate": 0.520015,
-          "pickRate": 0.01252,
-          "banRate": 0.075175
-        },
-        {
-          "heroId": 24,
-          "heroName": "Natalia",
-          "heroSlug": "natalia",
-          "winRate": 0.519955,
-          "pickRate": 0.004254,
-          "banRate": 0.04656
-        },
-        {
-          "heroId": 99,
-          "heroName": "Barats",
-          "heroSlug": "barats",
-          "winRate": 0.519694,
-          "pickRate": 0.003985,
-          "banRate": 0.016186
-        },
-        {
-          "heroId": 9,
-          "heroName": "Akai",
-          "heroSlug": "akai",
-          "winRate": 0.51564,
-          "pickRate": 0.003542,
-          "banRate": 0.016827
-        },
-        {
-          "heroId": 11,
-          "heroName": "Bane",
-          "heroSlug": "bane",
-          "winRate": 0.514955,
-          "pickRate": 0.004608,
-          "banRate": 0.004962
-        },
-        {
-          "heroId": 32,
-          "heroName": "Johnson",
-          "heroSlug": "johnson",
-          "winRate": 0.514712,
-          "pickRate": 0.01061,
-          "banRate": 0.033905
-        },
-        {
-          "heroId": 66,
-          "heroName": "Vale",
-          "heroSlug": "vale",
-          "winRate": 0.514539,
-          "pickRate": 0.007007,
-          "banRate": 0.00336
+          "pickRate": 0.012017,
+          "banRate": 0.074681
         },
         {
           "heroId": 82,
           "heroName": "Terizla",
           "heroSlug": "terizla",
-          "winRate": 0.512007,
-          "pickRate": 0.003506,
-          "banRate": 0.003273
+          "winRate": 0.519292,
+          "pickRate": 0.003302,
+          "banRate": 0.003266
         },
         {
-          "heroId": 15,
-          "heroName": "Eudora",
-          "heroSlug": "eudora",
-          "winRate": 0.511537,
-          "pickRate": 0.017561,
-          "banRate": 0.502117
+          "heroId": 99,
+          "heroName": "Barats",
+          "heroSlug": "barats",
+          "winRate": 0.518849,
+          "pickRate": 0.003993,
+          "banRate": 0.014546
         },
         {
-          "heroId": 25,
-          "heroName": "Kagura",
-          "heroSlug": "kagura",
-          "winRate": 0.511069,
-          "pickRate": 0.005179,
-          "banRate": 0.013761
+          "heroId": 24,
+          "heroName": "Natalia",
+          "heroSlug": "natalia",
+          "winRate": 0.518096,
+          "pickRate": 0.00438,
+          "banRate": 0.048038
         },
         {
-          "heroId": 68,
-          "heroName": "Lunox",
-          "heroSlug": "lunox",
-          "winRate": 0.510203,
-          "pickRate": 0.003175,
-          "banRate": 0.01769
-        },
-        {
-          "heroId": 3,
-          "heroName": "Saber",
-          "heroSlug": "saber",
-          "winRate": 0.50992,
-          "pickRate": 0.012363,
-          "banRate": 0.477423
-        },
-        {
-          "heroId": 107,
-          "heroName": "Natan",
-          "heroSlug": "natan",
-          "winRate": 0.506178,
-          "pickRate": 0.002344,
-          "banRate": 0.00198
-        },
-        {
-          "heroId": 83,
-          "heroName": "X.Borg",
-          "heroSlug": "xborg",
-          "winRate": 0.505922,
-          "pickRate": 0.005885,
-          "banRate": 0.036359
-        },
-        {
-          "heroId": 69,
-          "heroName": "Hanzo",
-          "heroSlug": "hanzo",
-          "winRate": 0.505567,
-          "pickRate": 0.003604,
-          "banRate": 0.066093
-        },
-        {
-          "heroId": 55,
-          "heroName": "Angela",
-          "heroSlug": "angela",
-          "winRate": 0.504094,
-          "pickRate": 0.015417,
-          "banRate": 0.187404
-        },
-        {
-          "heroId": 77,
-          "heroName": "Badang",
-          "heroSlug": "badang",
-          "winRate": 0.503883,
-          "pickRate": 0.012503,
-          "banRate": 0.027012
+          "heroId": 97,
+          "heroName": "Benedetta",
+          "heroSlug": "benedetta",
+          "winRate": 0.515839,
+          "pickRate": 0.003232,
+          "banRate": 0.006607
         },
         {
           "heroId": 59,
           "heroName": "Uranus",
           "heroSlug": "uranus",
-          "winRate": 0.503354,
-          "pickRate": 0.002761,
-          "banRate": 0.005371
+          "winRate": 0.513354,
+          "pickRate": 0.002694,
+          "banRate": 0.005653
         },
         {
-          "heroId": 101,
-          "heroName": "Yve",
-          "heroSlug": "yve",
-          "winRate": 0.503045,
-          "pickRate": 0.000238,
-          "banRate": 0.00061
+          "heroId": 32,
+          "heroName": "Johnson",
+          "heroSlug": "johnson",
+          "winRate": 0.513169,
+          "pickRate": 0.010898,
+          "banRate": 0.037986
         },
         {
-          "heroId": 116,
-          "heroName": "Julian",
-          "heroSlug": "julian",
-          "winRate": 0.502557,
-          "pickRate": 0.008842,
-          "banRate": 0.014739
+          "heroId": 9,
+          "heroName": "Akai",
+          "heroSlug": "akai",
+          "winRate": 0.513112,
+          "pickRate": 0.003475,
+          "banRate": 0.016371
         },
         {
-          "heroId": 18,
-          "heroName": "Layla",
-          "heroSlug": "layla",
-          "winRate": 0.50185,
-          "pickRate": 0.021784,
-          "banRate": 0.027598
+          "heroId": 25,
+          "heroName": "Kagura",
+          "heroSlug": "kagura",
+          "winRate": 0.513105,
+          "pickRate": 0.004755,
+          "banRate": 0.014066
         },
         {
-          "heroId": 127,
-          "heroName": "Lukas",
-          "heroSlug": "lukas",
-          "winRate": 0.501782,
-          "pickRate": 0.004311,
-          "banRate": 0.094851
-        },
-        {
-          "heroId": 86,
-          "heroName": "Lylia",
-          "heroSlug": "lylia",
-          "winRate": 0.501754,
-          "pickRate": 0.005129,
-          "banRate": 0.007989
-        },
-        {
-          "heroId": 80,
-          "heroName": "Guinevere",
-          "heroSlug": "guinevere",
-          "winRate": 0.501523,
-          "pickRate": 0.006716,
-          "banRate": 0.025623
+          "heroId": 15,
+          "heroName": "Eudora",
+          "heroSlug": "eudora",
+          "winRate": 0.511934,
+          "pickRate": 0.017736,
+          "banRate": 0.485168
         },
         {
           "heroId": 49,
           "heroName": "Hylos",
           "heroSlug": "hylos",
-          "winRate": 0.50139,
-          "pickRate": 0.00304,
-          "banRate": 0.003999
+          "winRate": 0.509604,
+          "pickRate": 0.002959,
+          "banRate": 0.004187
+        },
+        {
+          "heroId": 66,
+          "heroName": "Vale",
+          "heroSlug": "vale",
+          "winRate": 0.509477,
+          "pickRate": 0.007254,
+          "banRate": 0.003713
+        },
+        {
+          "heroId": 107,
+          "heroName": "Natan",
+          "heroSlug": "natan",
+          "winRate": 0.508725,
+          "pickRate": 0.002271,
+          "banRate": 0.002092
+        },
+        {
+          "heroId": 3,
+          "heroName": "Saber",
+          "heroSlug": "saber",
+          "winRate": 0.508363,
+          "pickRate": 0.012706,
+          "banRate": 0.492212
+        },
+        {
+          "heroId": 83,
+          "heroName": "X.Borg",
+          "heroSlug": "xborg",
+          "winRate": 0.507057,
+          "pickRate": 0.005714,
+          "banRate": 0.038009
+        },
+        {
+          "heroId": 80,
+          "heroName": "Guinevere",
+          "heroSlug": "guinevere",
+          "winRate": 0.506935,
+          "pickRate": 0.007304,
+          "banRate": 0.027947
+        },
+        {
+          "heroId": 55,
+          "heroName": "Angela",
+          "heroSlug": "angela",
+          "winRate": 0.504587,
+          "pickRate": 0.015062,
+          "banRate": 0.194303
+        },
+        {
+          "heroId": 18,
+          "heroName": "Layla",
+          "heroSlug": "layla",
+          "winRate": 0.504479,
+          "pickRate": 0.021822,
+          "banRate": 0.028657
         },
         {
           "heroId": 113,
           "heroName": "Yin",
           "heroSlug": "yin",
-          "winRate": 0.501186,
-          "pickRate": 0.007957,
-          "banRate": 0.028759
+          "winRate": 0.504129,
+          "pickRate": 0.008461,
+          "banRate": 0.032844
         },
         {
-          "heroId": 29,
-          "heroName": "Ruby",
-          "heroSlug": "ruby",
-          "winRate": 0.500954,
-          "pickRate": 0.002576,
-          "banRate": 0.007604
-        },
-        {
-          "heroId": 8,
-          "heroName": "Karina",
-          "heroSlug": "karina",
-          "winRate": 0.500539,
-          "pickRate": 0.011894,
-          "banRate": 0.11382
-        },
-        {
-          "heroId": 1,
-          "heroName": "Miya",
-          "heroSlug": "miya",
-          "winRate": 0.499942,
-          "pickRate": 0.027222,
-          "banRate": 0.061448
-        },
-        {
-          "heroId": 121,
-          "heroName": "Ixia",
-          "heroSlug": "ixia",
-          "winRate": 0.499914,
-          "pickRate": 0.009195,
-          "banRate": 0.017958
-        },
-        {
-          "heroId": 123,
-          "heroName": "Cici",
-          "heroSlug": "cici",
-          "winRate": 0.498849,
-          "pickRate": 0.005377,
-          "banRate": 0.022696
-        },
-        {
-          "heroId": 4,
-          "heroName": "Alice",
-          "heroSlug": "alice",
-          "winRate": 0.498086,
-          "pickRate": 0.006055,
-          "banRate": 0.232274
-        },
-        {
-          "heroId": 46,
-          "heroName": "Odette",
-          "heroSlug": "odette",
-          "winRate": 0.49807,
-          "pickRate": 0.006368,
-          "banRate": 0.003932
-        },
-        {
-          "heroId": 75,
-          "heroName": "Kadita",
-          "heroSlug": "kadita",
-          "winRate": 0.497865,
-          "pickRate": 0.006827,
-          "banRate": 0.040675
-        },
-        {
-          "heroId": 117,
-          "heroName": "Fredrinn",
-          "heroSlug": "fredrinn",
-          "winRate": 0.497767,
-          "pickRate": 0.003459,
-          "banRate": 0.026074
-        },
-        {
-          "heroId": 72,
-          "heroName": "Thamuz",
-          "heroSlug": "thamuz",
-          "winRate": 0.497705,
-          "pickRate": 0.011072,
-          "banRate": 0.030113
-        },
-        {
-          "heroId": 133,
-          "heroName": "Hirara",
-          "heroSlug": "hirara",
-          "winRate": 0.49737,
-          "pickRate": 0.00444,
-          "banRate": 0.497801
-        },
-        {
-          "heroId": 38,
-          "heroName": "Vexana",
-          "heroSlug": "vexana",
-          "winRate": 0.497315,
-          "pickRate": 0.017196,
-          "banRate": 0.018881
-        },
-        {
-          "heroId": 22,
-          "heroName": "Freya",
-          "heroSlug": "freya",
-          "winRate": 0.496928,
-          "pickRate": 0.010532,
-          "banRate": 0.120945
+          "heroId": 69,
+          "heroName": "Hanzo",
+          "heroSlug": "hanzo",
+          "winRate": 0.50301,
+          "pickRate": 0.003563,
+          "banRate": 0.064109
         },
         {
           "heroId": 39,
           "heroName": "Roger",
           "heroSlug": "roger",
-          "winRate": 0.496609,
-          "pickRate": 0.00264,
-          "banRate": 0.001388
+          "winRate": 0.502915,
+          "pickRate": 0.002628,
+          "banRate": 0.001596
         },
         {
-          "heroId": 115,
-          "heroName": "Xavier",
-          "heroSlug": "xavier",
-          "winRate": 0.496471,
-          "pickRate": 0.010312,
-          "banRate": 0.01055
+          "heroId": 101,
+          "heroName": "Yve",
+          "heroSlug": "yve",
+          "winRate": 0.502819,
+          "pickRate": 0.000232,
+          "banRate": 0.000613
         },
         {
-          "heroId": 7,
-          "heroName": "Alucard",
-          "heroSlug": "alucard",
-          "winRate": 0.49647,
-          "pickRate": 0.005607,
-          "banRate": 0.00457
+          "heroId": 77,
+          "heroName": "Badang",
+          "heroSlug": "badang",
+          "winRate": 0.501676,
+          "pickRate": 0.012062,
+          "banRate": 0.025176
         },
         {
-          "heroId": 67,
-          "heroName": "Leomord",
-          "heroSlug": "leomord",
-          "winRate": 0.496075,
-          "pickRate": 0.001812,
-          "banRate": 0.012147
+          "heroId": 116,
+          "heroName": "Julian",
+          "heroSlug": "julian",
+          "winRate": 0.5013,
+          "pickRate": 0.008781,
+          "banRate": 0.015736
+        },
+        {
+          "heroId": 127,
+          "heroName": "Lukas",
+          "heroSlug": "lukas",
+          "winRate": 0.500236,
+          "pickRate": 0.003986,
+          "banRate": 0.075646
+        },
+        {
+          "heroId": 121,
+          "heroName": "Ixia",
+          "heroSlug": "ixia",
+          "winRate": 0.499705,
+          "pickRate": 0.009396,
+          "banRate": 0.019523
         },
         {
           "heroId": 128,
           "heroName": "Kalea",
           "heroSlug": "kalea",
-          "winRate": 0.49576,
-          "pickRate": 0.004162,
-          "banRate": 0.018043
+          "winRate": 0.499559,
+          "pickRate": 0.004257,
+          "banRate": 0.017174
         },
         {
-          "heroId": 91,
-          "heroName": "Cecilion",
-          "heroSlug": "cecilion",
-          "winRate": 0.495119,
-          "pickRate": 0.005882,
-          "banRate": 0.002555
+          "heroId": 46,
+          "heroName": "Odette",
+          "heroSlug": "odette",
+          "winRate": 0.499097,
+          "pickRate": 0.00651,
+          "banRate": 0.004279
+        },
+        {
+          "heroId": 1,
+          "heroName": "Miya",
+          "heroSlug": "miya",
+          "winRate": 0.499092,
+          "pickRate": 0.027767,
+          "banRate": 0.063813
         },
         {
           "heroId": 100,
           "heroName": "Brody",
           "heroSlug": "brody",
-          "winRate": 0.494267,
-          "pickRate": 0.005628,
-          "banRate": 0.018696
+          "winRate": 0.49854,
+          "pickRate": 0.005279,
+          "banRate": 0.018457
         },
         {
-          "heroId": 109,
-          "heroName": "Aamon",
-          "heroSlug": "aamon",
-          "winRate": 0.494212,
-          "pickRate": 0.01111,
-          "banRate": 0.068174
+          "heroId": 86,
+          "heroName": "Lylia",
+          "heroSlug": "lylia",
+          "winRate": 0.498497,
+          "pickRate": 0.004866,
+          "banRate": 0.008833
         },
         {
-          "heroId": 62,
-          "heroName": "Kaja",
-          "heroSlug": "kaja",
-          "winRate": 0.493317,
-          "pickRate": 0.003389,
-          "banRate": 0.071211
+          "heroId": 38,
+          "heroName": "Vexana",
+          "heroSlug": "vexana",
+          "winRate": 0.498473,
+          "pickRate": 0.017245,
+          "banRate": 0.02004
+        },
+        {
+          "heroId": 133,
+          "heroName": "Hirara",
+          "heroSlug": "hirara",
+          "winRate": 0.497657,
+          "pickRate": 0.004366,
+          "banRate": 0.4671
+        },
+        {
+          "heroId": 8,
+          "heroName": "Karina",
+          "heroSlug": "karina",
+          "winRate": 0.497415,
+          "pickRate": 0.011871,
+          "banRate": 0.120492
+        },
+        {
+          "heroId": 117,
+          "heroName": "Fredrinn",
+          "heroSlug": "fredrinn",
+          "winRate": 0.497069,
+          "pickRate": 0.003844,
+          "banRate": 0.027538
+        },
+        {
+          "heroId": 75,
+          "heroName": "Kadita",
+          "heroSlug": "kadita",
+          "winRate": 0.497055,
+          "pickRate": 0.00693,
+          "banRate": 0.042867
+        },
+        {
+          "heroId": 4,
+          "heroName": "Alice",
+          "heroSlug": "alice",
+          "winRate": 0.497044,
+          "pickRate": 0.005751,
+          "banRate": 0.236472
+        },
+        {
+          "heroId": 7,
+          "heroName": "Alucard",
+          "heroSlug": "alucard",
+          "winRate": 0.496964,
+          "pickRate": 0.005388,
+          "banRate": 0.004788
         },
         {
           "heroId": 61,
           "heroName": "Chang'e",
           "heroSlug": "change",
-          "winRate": 0.492354,
-          "pickRate": 0.007773,
-          "banRate": 0.005254
+          "winRate": 0.496836,
+          "pickRate": 0.00795,
+          "banRate": 0.006078
         },
         {
-          "heroId": 13,
-          "heroName": "Clint",
-          "heroSlug": "clint",
-          "winRate": 0.492207,
-          "pickRate": 0.005548,
-          "banRate": 0.009395
+          "heroId": 67,
+          "heroName": "Leomord",
+          "heroSlug": "leomord",
+          "winRate": 0.496221,
+          "pickRate": 0.001628,
+          "banRate": 0.013076
         },
         {
-          "heroId": 126,
-          "heroName": "Suyou",
-          "heroSlug": "suyou",
-          "winRate": 0.492018,
-          "pickRate": 0.013604,
-          "banRate": 0.030911
+          "heroId": 123,
+          "heroName": "Cici",
+          "heroSlug": "cici",
+          "winRate": 0.496018,
+          "pickRate": 0.005201,
+          "banRate": 0.023535
         },
         {
-          "heroId": 40,
-          "heroName": "Karrie",
-          "heroSlug": "karrie",
-          "winRate": 0.491617,
-          "pickRate": 0.005613,
-          "banRate": 0.012992
+          "heroId": 29,
+          "heroName": "Ruby",
+          "heroSlug": "ruby",
+          "winRate": 0.495876,
+          "pickRate": 0.002528,
+          "banRate": 0.00854
         },
         {
-          "heroId": 119,
-          "heroName": "Novaria",
-          "heroSlug": "novaria",
-          "winRate": 0.49073,
-          "pickRate": 0.013552,
-          "banRate": 0.078306
+          "heroId": 109,
+          "heroName": "Aamon",
+          "heroSlug": "aamon",
+          "winRate": 0.495525,
+          "pickRate": 0.010546,
+          "banRate": 0.071025
         },
         {
-          "heroId": 131,
-          "heroName": "Sora",
-          "heroSlug": "sora",
-          "winRate": 0.490092,
-          "pickRate": 0.004957,
-          "banRate": 0.081887
+          "heroId": 22,
+          "heroName": "Freya",
+          "heroSlug": "freya",
+          "winRate": 0.495137,
+          "pickRate": 0.010305,
+          "banRate": 0.135656
+        },
+        {
+          "heroId": 91,
+          "heroName": "Cecilion",
+          "heroSlug": "cecilion",
+          "winRate": 0.494787,
+          "pickRate": 0.005821,
+          "banRate": 0.002832
+        },
+        {
+          "heroId": 115,
+          "heroName": "Xavier",
+          "heroSlug": "xavier",
+          "winRate": 0.494126,
+          "pickRate": 0.010954,
+          "banRate": 0.011951
         },
         {
           "heroId": 36,
           "heroName": "Aurora",
           "heroSlug": "aurora",
-          "winRate": 0.489774,
-          "pickRate": 0.007632,
-          "banRate": 0.006428
+          "winRate": 0.493951,
+          "pickRate": 0.00821,
+          "banRate": 0.007668
         },
         {
-          "heroId": 103,
-          "heroName": "Paquito",
-          "heroSlug": "paquito",
-          "winRate": 0.489759,
-          "pickRate": 0.009194,
-          "banRate": 0.107702
+          "heroId": 72,
+          "heroName": "Thamuz",
+          "heroSlug": "thamuz",
+          "winRate": 0.493056,
+          "pickRate": 0.011081,
+          "banRate": 0.033508
         },
         {
-          "heroId": 76,
-          "heroName": "Faramis",
-          "heroSlug": "faramis",
-          "winRate": 0.489756,
-          "pickRate": 0.000476,
-          "banRate": 0.003339
+          "heroId": 126,
+          "heroName": "Suyou",
+          "heroSlug": "suyou",
+          "winRate": 0.492208,
+          "pickRate": 0.012887,
+          "banRate": 0.033051
+        },
+        {
+          "heroId": 131,
+          "heroName": "Sora",
+          "heroSlug": "sora",
+          "winRate": 0.489946,
+          "pickRate": 0.004837,
+          "banRate": 0.087239
+        },
+        {
+          "heroId": 119,
+          "heroName": "Novaria",
+          "heroSlug": "novaria",
+          "winRate": 0.489369,
+          "pickRate": 0.013527,
+          "banRate": 0.082009
         },
         {
           "heroId": 122,
           "heroName": "Nolan",
           "heroSlug": "nolan",
-          "winRate": 0.489112,
-          "pickRate": 0.014832,
-          "banRate": 0.291164
+          "winRate": 0.489319,
+          "pickRate": 0.014468,
+          "banRate": 0.292967
         },
         {
-          "heroId": 95,
-          "heroName": "Yu Zhong",
-          "heroSlug": "yu-zhong",
-          "winRate": 0.487452,
-          "pickRate": 0.005349,
-          "banRate": 0.013586
-        },
-        {
-          "heroId": 114,
-          "heroName": "Melissa",
-          "heroSlug": "melissa",
-          "winRate": 0.48722,
-          "pickRate": 0.0043,
-          "banRate": 0.014866
-        },
-        {
-          "heroId": 28,
-          "heroName": "Alpha",
-          "heroSlug": "alpha",
-          "winRate": 0.487039,
-          "pickRate": 0.01611,
-          "banRate": 0.010599
-        },
-        {
-          "heroId": 63,
-          "heroName": "Selena",
-          "heroSlug": "selena",
-          "winRate": 0.486778,
-          "pickRate": 0.010059,
-          "banRate": 0.046718
-        },
-        {
-          "heroId": 31,
-          "heroName": "Moskov",
-          "heroSlug": "moskov",
-          "winRate": 0.485082,
-          "pickRate": 0.007347,
-          "banRate": 0.003568
-        },
-        {
-          "heroId": 106,
-          "heroName": "Phoveus",
-          "heroSlug": "phoveus",
-          "winRate": 0.485082,
-          "pickRate": 0.002401,
-          "banRate": 0.022322
-        },
-        {
-          "heroId": 51,
-          "heroName": "Helcurt",
-          "heroSlug": "helcurt",
-          "winRate": 0.484613,
-          "pickRate": 0.008963,
-          "banRate": 0.09051
-        },
-        {
-          "heroId": 105,
-          "heroName": "Beatrix",
-          "heroSlug": "beatrix",
-          "winRate": 0.484595,
-          "pickRate": 0.00481,
-          "banRate": 0.005344
-        },
-        {
-          "heroId": 54,
-          "heroName": "Jawhead",
-          "heroSlug": "jawhead",
-          "winRate": 0.483598,
-          "pickRate": 0.005018,
-          "banRate": 0.008127
-        },
-        {
-          "heroId": 85,
-          "heroName": "Dyrroth",
-          "heroSlug": "dyrroth",
-          "winRate": 0.483408,
-          "pickRate": 0.017555,
-          "banRate": 0.021894
-        },
-        {
-          "heroId": 81,
-          "heroName": "Esmeralda",
-          "heroSlug": "esmeralda",
-          "winRate": 0.482748,
-          "pickRate": 0.007198,
-          "banRate": 0.038152
-        },
-        {
-          "heroId": 96,
-          "heroName": "Luo Yi",
-          "heroSlug": "luo-yi",
-          "winRate": 0.481498,
-          "pickRate": 0.001535,
-          "banRate": 0.001091
-        },
-        {
-          "heroId": 30,
-          "heroName": "Yi Sun-shin",
-          "heroSlug": "yi-sun-shin",
-          "winRate": 0.481007,
-          "pickRate": 0.007236,
-          "banRate": 0.024528
-        },
-        {
-          "heroId": 5,
-          "heroName": "Nana",
-          "heroSlug": "nana",
-          "winRate": 0.480629,
-          "pickRate": 0.021306,
-          "banRate": 0.056103
-        },
-        {
-          "heroId": 125,
-          "heroName": "Zhuxin",
-          "heroSlug": "zhuxin",
-          "winRate": 0.480194,
-          "pickRate": 0.000714,
-          "banRate": 0.003056
-        },
-        {
-          "heroId": 56,
-          "heroName": "Gusion",
-          "heroSlug": "gusion",
-          "winRate": 0.480094,
-          "pickRate": 0.014403,
-          "banRate": 0.046538
-        },
-        {
-          "heroId": 124,
-          "heroName": "Chip",
-          "heroSlug": "chip",
-          "winRate": 0.480013,
-          "pickRate": 0.00028,
-          "banRate": 0.002426
-        },
-        {
-          "heroId": 53,
-          "heroName": "Lesley",
-          "heroSlug": "lesley",
-          "winRate": 0.479621,
-          "pickRate": 0.02199,
-          "banRate": 0.181626
-        },
-        {
-          "heroId": 65,
-          "heroName": "Claude",
-          "heroSlug": "claude",
-          "winRate": 0.479414,
-          "pickRate": 0.006015,
-          "banRate": 0.003785
-        },
-        {
-          "heroId": 42,
-          "heroName": "Harley",
-          "heroSlug": "harley",
-          "winRate": 0.478896,
-          "pickRate": 0.010751,
-          "banRate": 0.052883
+          "heroId": 62,
+          "heroName": "Kaja",
+          "heroSlug": "kaja",
+          "winRate": 0.488924,
+          "pickRate": 0.003103,
+          "banRate": 0.059531
         },
         {
           "heroId": 37,
           "heroName": "Lapu-Lapu",
           "heroSlug": "lapu-lapu",
-          "winRate": 0.477308,
-          "pickRate": 0.002883,
-          "banRate": 0.005565
+          "winRate": 0.488869,
+          "pickRate": 0.002861,
+          "banRate": 0.006322
         },
         {
-          "heroId": 44,
-          "heroName": "Grock",
-          "heroSlug": "grock",
-          "winRate": 0.476733,
-          "pickRate": 0.004108,
-          "banRate": 0.011895
+          "heroId": 105,
+          "heroName": "Beatrix",
+          "heroSlug": "beatrix",
+          "winRate": 0.488501,
+          "pickRate": 0.004797,
+          "banRate": 0.006011
         },
         {
-          "heroId": 58,
-          "heroName": "Martis",
-          "heroSlug": "martis",
-          "winRate": 0.474837,
-          "pickRate": 0.005988,
-          "banRate": 0.006044
+          "heroId": 103,
+          "heroName": "Paquito",
+          "heroSlug": "paquito",
+          "winRate": 0.488335,
+          "pickRate": 0.009011,
+          "banRate": 0.09687
         },
         {
-          "heroId": 52,
-          "heroName": "Pharsa",
-          "heroSlug": "pharsa",
-          "winRate": 0.474648,
-          "pickRate": 0.003404,
-          "banRate": 0.002614
+          "heroId": 54,
+          "heroName": "Jawhead",
+          "heroSlug": "jawhead",
+          "winRate": 0.488145,
+          "pickRate": 0.005232,
+          "banRate": 0.00878
         },
         {
-          "heroId": 89,
-          "heroName": "Wanwan",
-          "heroSlug": "wanwan",
-          "winRate": 0.473571,
-          "pickRate": 0.001181,
-          "banRate": 0.002367
+          "heroId": 40,
+          "heroName": "Karrie",
+          "heroSlug": "karrie",
+          "winRate": 0.488048,
+          "pickRate": 0.005822,
+          "banRate": 0.014705
         },
         {
-          "heroId": 2,
-          "heroName": "Balmond",
-          "heroSlug": "balmond",
-          "winRate": 0.473137,
-          "pickRate": 0.008289,
-          "banRate": 0.005555
+          "heroId": 28,
+          "heroName": "Alpha",
+          "heroSlug": "alpha",
+          "winRate": 0.488002,
+          "pickRate": 0.016768,
+          "banRate": 0.012173
         },
         {
-          "heroId": 21,
-          "heroName": "Hayabusa",
-          "heroSlug": "hayabusa",
-          "winRate": 0.47266,
-          "pickRate": 0.007563,
-          "banRate": 0.022783
+          "heroId": 114,
+          "heroName": "Melissa",
+          "heroSlug": "melissa",
+          "winRate": 0.487799,
+          "pickRate": 0.003917,
+          "banRate": 0.013116
         },
         {
-          "heroId": 16,
-          "heroName": "Zilong",
-          "heroSlug": "zilong",
-          "winRate": 0.472008,
-          "pickRate": 0.010429,
-          "banRate": 0.006762
+          "heroId": 63,
+          "heroName": "Selena",
+          "heroSlug": "selena",
+          "winRate": 0.486657,
+          "pickRate": 0.009926,
+          "banRate": 0.044165
         },
         {
-          "heroId": 118,
-          "heroName": "Joy",
-          "heroSlug": "joy",
-          "winRate": 0.470718,
-          "pickRate": 0.001435,
-          "banRate": 0.004573
+          "heroId": 13,
+          "heroName": "Clint",
+          "heroSlug": "clint",
+          "winRate": 0.486641,
+          "pickRate": 0.005534,
+          "banRate": 0.010181
         },
         {
-          "heroId": 71,
-          "heroName": "Kimmy",
-          "heroSlug": "kimmy",
-          "winRate": 0.469019,
-          "pickRate": 0.006873,
-          "banRate": 0.008551
+          "heroId": 51,
+          "heroName": "Helcurt",
+          "heroSlug": "helcurt",
+          "winRate": 0.48654,
+          "pickRate": 0.009469,
+          "banRate": 0.09317
+        },
+        {
+          "heroId": 125,
+          "heroName": "Zhuxin",
+          "heroSlug": "zhuxin",
+          "winRate": 0.482249,
+          "pickRate": 0.000646,
+          "banRate": 0.003019
+        },
+        {
+          "heroId": 81,
+          "heroName": "Esmeralda",
+          "heroSlug": "esmeralda",
+          "winRate": 0.481811,
+          "pickRate": 0.006934,
+          "banRate": 0.03869
+        },
+        {
+          "heroId": 56,
+          "heroName": "Gusion",
+          "heroSlug": "gusion",
+          "winRate": 0.4816,
+          "pickRate": 0.014429,
+          "banRate": 0.049119
         },
         {
           "heroId": 87,
           "heroName": "Baxia",
           "heroSlug": "baxia",
-          "winRate": 0.467138,
-          "pickRate": 0.00046,
-          "banRate": 0.00122
+          "winRate": 0.481059,
+          "pickRate": 0.000431,
+          "banRate": 0.001195
+        },
+        {
+          "heroId": 85,
+          "heroName": "Dyrroth",
+          "heroSlug": "dyrroth",
+          "winRate": 0.480801,
+          "pickRate": 0.018924,
+          "banRate": 0.024223
+        },
+        {
+          "heroId": 65,
+          "heroName": "Claude",
+          "heroSlug": "claude",
+          "winRate": 0.480517,
+          "pickRate": 0.005824,
+          "banRate": 0.004028
+        },
+        {
+          "heroId": 106,
+          "heroName": "Phoveus",
+          "heroSlug": "phoveus",
+          "winRate": 0.479951,
+          "pickRate": 0.002246,
+          "banRate": 0.023892
+        },
+        {
+          "heroId": 30,
+          "heroName": "Yi Sun-shin",
+          "heroSlug": "yi-sun-shin",
+          "winRate": 0.479851,
+          "pickRate": 0.007356,
+          "banRate": 0.025263
+        },
+        {
+          "heroId": 44,
+          "heroName": "Grock",
+          "heroSlug": "grock",
+          "winRate": 0.479592,
+          "pickRate": 0.004126,
+          "banRate": 0.012148
+        },
+        {
+          "heroId": 5,
+          "heroName": "Nana",
+          "heroSlug": "nana",
+          "winRate": 0.478764,
+          "pickRate": 0.021752,
+          "banRate": 0.061831
+        },
+        {
+          "heroId": 42,
+          "heroName": "Harley",
+          "heroSlug": "harley",
+          "winRate": 0.478556,
+          "pickRate": 0.010864,
+          "banRate": 0.056487
+        },
+        {
+          "heroId": 2,
+          "heroName": "Balmond",
+          "heroSlug": "balmond",
+          "winRate": 0.478386,
+          "pickRate": 0.008572,
+          "banRate": 0.006116
+        },
+        {
+          "heroId": 31,
+          "heroName": "Moskov",
+          "heroSlug": "moskov",
+          "winRate": 0.477727,
+          "pickRate": 0.007022,
+          "banRate": 0.00394
+        },
+        {
+          "heroId": 96,
+          "heroName": "Luo Yi",
+          "heroSlug": "luo-yi",
+          "winRate": 0.476286,
+          "pickRate": 0.00153,
+          "banRate": 0.001227
+        },
+        {
+          "heroId": 89,
+          "heroName": "Wanwan",
+          "heroSlug": "wanwan",
+          "winRate": 0.476172,
+          "pickRate": 0.001259,
+          "banRate": 0.002576
+        },
+        {
+          "heroId": 53,
+          "heroName": "Lesley",
+          "heroSlug": "lesley",
+          "winRate": 0.475976,
+          "pickRate": 0.022319,
+          "banRate": 0.196725
+        },
+        {
+          "heroId": 95,
+          "heroName": "Yu Zhong",
+          "heroSlug": "yu-zhong",
+          "winRate": 0.475551,
+          "pickRate": 0.005258,
+          "banRate": 0.014942
+        },
+        {
+          "heroId": 76,
+          "heroName": "Faramis",
+          "heroSlug": "faramis",
+          "winRate": 0.474569,
+          "pickRate": 0.000459,
+          "banRate": 0.003132
+        },
+        {
+          "heroId": 21,
+          "heroName": "Hayabusa",
+          "heroSlug": "hayabusa",
+          "winRate": 0.474147,
+          "pickRate": 0.007583,
+          "banRate": 0.023758
+        },
+        {
+          "heroId": 58,
+          "heroName": "Martis",
+          "heroSlug": "martis",
+          "winRate": 0.473653,
+          "pickRate": 0.006089,
+          "banRate": 0.006549
+        },
+        {
+          "heroId": 16,
+          "heroName": "Zilong",
+          "heroSlug": "zilong",
+          "winRate": 0.472386,
+          "pickRate": 0.011223,
+          "banRate": 0.007669
+        },
+        {
+          "heroId": 118,
+          "heroName": "Joy",
+          "heroSlug": "joy",
+          "winRate": 0.470832,
+          "pickRate": 0.001262,
+          "banRate": 0.005017
+        },
+        {
+          "heroId": 52,
+          "heroName": "Pharsa",
+          "heroSlug": "pharsa",
+          "winRate": 0.470218,
+          "pickRate": 0.003466,
+          "banRate": 0.002983
+        },
+        {
+          "heroId": 71,
+          "heroName": "Kimmy",
+          "heroSlug": "kimmy",
+          "winRate": 0.470044,
+          "pickRate": 0.006673,
+          "banRate": 0.008494
+        },
+        {
+          "heroId": 124,
+          "heroName": "Chip",
+          "heroSlug": "chip",
+          "winRate": 0.460664,
+          "pickRate": 0.000289,
+          "banRate": 0.002418
         },
         {
           "heroId": 120,
           "heroName": "Arlott",
           "heroSlug": "arlott",
-          "winRate": 0.465719,
-          "pickRate": 0.004435,
-          "banRate": 0.01048
+          "winRate": 0.458682,
+          "pickRate": 0.004166,
+          "banRate": 0.01008
         },
         {
           "heroId": 102,
           "heroName": "Mathilda",
           "heroSlug": "mathilda",
-          "winRate": 0.462715,
-          "pickRate": 0.001228,
-          "banRate": 0.003147
-        },
-        {
-          "heroId": 41,
-          "heroName": "Gatotkaca",
-          "heroSlug": "gatotkaca",
-          "winRate": 0.45364,
-          "pickRate": 0.007706,
-          "banRate": 0.005166
-        },
-        {
-          "heroId": 6,
-          "heroName": "Tigreal",
-          "heroSlug": "tigreal",
-          "winRate": 0.452013,
-          "pickRate": 0.025335,
-          "banRate": 0.138318
-        },
-        {
-          "heroId": 26,
-          "heroName": "Chou",
-          "heroSlug": "chou",
-          "winRate": 0.4475,
-          "pickRate": 0.012171,
-          "banRate": 0.050804
+          "winRate": 0.456656,
+          "pickRate": 0.001348,
+          "banRate": 0.005042
         },
         {
           "heroId": 73,
           "heroName": "Harith",
           "heroSlug": "harith",
-          "winRate": 0.443275,
-          "pickRate": 0.001035,
-          "banRate": 0.000808
+          "winRate": 0.455334,
+          "pickRate": 0.000971,
+          "banRate": 0.000822
+        },
+        {
+          "heroId": 6,
+          "heroName": "Tigreal",
+          "heroSlug": "tigreal",
+          "winRate": 0.453408,
+          "pickRate": 0.024802,
+          "banRate": 0.142184
+        },
+        {
+          "heroId": 41,
+          "heroName": "Gatotkaca",
+          "heroSlug": "gatotkaca",
+          "winRate": 0.453295,
+          "pickRate": 0.00794,
+          "banRate": 0.005815
+        },
+        {
+          "heroId": 26,
+          "heroName": "Chou",
+          "heroSlug": "chou",
+          "winRate": 0.448054,
+          "pickRate": 0.012141,
+          "banRate": 0.048271
         },
         {
           "heroId": 10,
           "heroName": "Franco",
           "heroSlug": "franco",
-          "winRate": 0.441345,
-          "pickRate": 0.014026,
-          "banRate": 0.05095
+          "winRate": 0.438327,
+          "pickRate": 0.015197,
+          "banRate": 0.057743
         },
         {
           "heroId": 47,
           "heroName": "Lancelot",
           "heroSlug": "lancelot",
-          "winRate": 0.427668,
-          "pickRate": 0.004788,
-          "banRate": 0.006624
-        },
-        {
-          "heroId": 17,
-          "heroName": "Fanny",
-          "heroSlug": "fanny",
-          "winRate": 0.420131,
-          "pickRate": 0.005862,
-          "banRate": 0.023847
+          "winRate": 0.427412,
+          "pickRate": 0.004666,
+          "banRate": 0.006898
         },
         {
           "heroId": 110,
           "heroName": "Valentina",
           "heroSlug": "valentina",
-          "winRate": 0.416858,
-          "pickRate": 0.000536,
-          "banRate": 0.000924
+          "winRate": 0.416942,
+          "pickRate": 0.000546,
+          "banRate": 0.000975
+        },
+        {
+          "heroId": 17,
+          "heroName": "Fanny",
+          "heroSlug": "fanny",
+          "winRate": 0.416204,
+          "pickRate": 0.005911,
+          "banRate": 0.025037
         },
         {
           "heroId": 79,
           "heroName": "Granger",
           "heroSlug": "granger",
-          "winRate": 0.407882,
-          "pickRate": 0.01345,
-          "banRate": 0.029774
+          "winRate": 0.41236,
+          "pickRate": 0.013577,
+          "banRate": 0.034303
         }
       ]
     },
@@ -3233,1065 +3233,1065 @@
           "heroId": 88,
           "heroName": "Masha",
           "heroSlug": "masha",
-          "winRate": 0.585949,
-          "pickRate": 0.004353,
-          "banRate": 0.392173
+          "winRate": 0.589424,
+          "pickRate": 0.004387,
+          "banRate": 0.382395
         },
         {
           "heroId": 45,
           "heroName": "Argus",
           "heroSlug": "argus",
-          "winRate": 0.571579,
-          "pickRate": 0.005945,
-          "banRate": 0.012256
+          "winRate": 0.572587,
+          "pickRate": 0.006327,
+          "banRate": 0.013515
         },
         {
           "heroId": 132,
           "heroName": "Marcel",
           "heroSlug": "marcel",
-          "winRate": 0.568516,
-          "pickRate": 0.002611,
-          "banRate": 0.451573
+          "winRate": 0.566633,
+          "pickRate": 0.002572,
+          "banRate": 0.454114
         },
         {
           "heroId": 78,
           "heroName": "Khufra",
           "heroSlug": "khufra",
-          "winRate": 0.552057,
-          "pickRate": 0.003993,
-          "banRate": 0.031728
+          "winRate": 0.554821,
+          "pickRate": 0.00409,
+          "banRate": 0.035021
         },
         {
           "heroId": 48,
           "heroName": "Diggie",
           "heroSlug": "diggie",
-          "winRate": 0.551328,
+          "winRate": 0.551874,
           "pickRate": 0.002124,
-          "banRate": 0.045297
-        },
-        {
-          "heroId": 12,
-          "heroName": "Bruno",
-          "heroSlug": "bruno",
-          "winRate": 0.545533,
-          "pickRate": 0.007739,
-          "banRate": 0.007248
-        },
-        {
-          "heroId": 19,
-          "heroName": "Minotaur",
-          "heroSlug": "minotaur",
-          "winRate": 0.541359,
-          "pickRate": 0.009569,
-          "banRate": 0.096521
-        },
-        {
-          "heroId": 112,
-          "heroName": "Floryn",
-          "heroSlug": "floryn",
-          "winRate": 0.541016,
-          "pickRate": 0.010197,
-          "banRate": 0.151954
-        },
-        {
-          "heroId": 14,
-          "heroName": "Rafaela",
-          "heroSlug": "rafaela",
-          "winRate": 0.539161,
-          "pickRate": 0.006878,
-          "banRate": 0.080543
-        },
-        {
-          "heroId": 57,
-          "heroName": "Valir",
-          "heroSlug": "valir",
-          "winRate": 0.537353,
-          "pickRate": 0.013327,
-          "banRate": 0.063258
-        },
-        {
-          "heroId": 27,
-          "heroName": "Sun",
-          "heroSlug": "sun",
-          "winRate": 0.537251,
-          "pickRate": 0.016439,
-          "banRate": 0.542329
+          "banRate": 0.046276
         },
         {
           "heroId": 20,
           "heroName": "Lolita",
           "heroSlug": "lolita",
-          "winRate": 0.534473,
-          "pickRate": 0.00075,
-          "banRate": 0.002103
+          "winRate": 0.546834,
+          "pickRate": 0.000776,
+          "banRate": 0.002163
         },
         {
-          "heroId": 64,
-          "heroName": "Aldous",
-          "heroSlug": "aldous",
-          "winRate": 0.533254,
-          "pickRate": 0.005722,
-          "banRate": 0.008319
+          "heroId": 12,
+          "heroName": "Bruno",
+          "heroSlug": "bruno",
+          "winRate": 0.543986,
+          "pickRate": 0.009281,
+          "banRate": 0.010519
         },
         {
-          "heroId": 60,
-          "heroName": "Hanabi",
-          "heroSlug": "hanabi",
-          "winRate": 0.531598,
-          "pickRate": 0.024226,
-          "banRate": 0.042215
+          "heroId": 112,
+          "heroName": "Floryn",
+          "heroSlug": "floryn",
+          "winRate": 0.543435,
+          "pickRate": 0.010374,
+          "banRate": 0.158035
         },
         {
-          "heroId": 43,
-          "heroName": "Irithel",
-          "heroSlug": "irithel",
-          "winRate": 0.531045,
-          "pickRate": 0.004578,
-          "banRate": 0.003035
+          "heroId": 19,
+          "heroName": "Minotaur",
+          "heroSlug": "minotaur",
+          "winRate": 0.542753,
+          "pickRate": 0.009224,
+          "banRate": 0.095288
+        },
+        {
+          "heroId": 14,
+          "heroName": "Rafaela",
+          "heroSlug": "rafaela",
+          "winRate": 0.538743,
+          "pickRate": 0.006871,
+          "banRate": 0.075857
+        },
+        {
+          "heroId": 27,
+          "heroName": "Sun",
+          "heroSlug": "sun",
+          "winRate": 0.536029,
+          "pickRate": 0.016316,
+          "banRate": 0.547155
+        },
+        {
+          "heroId": 57,
+          "heroName": "Valir",
+          "heroSlug": "valir",
+          "winRate": 0.534866,
+          "pickRate": 0.012999,
+          "banRate": 0.066524
         },
         {
           "heroId": 108,
           "heroName": "Aulus",
           "heroSlug": "aulus",
-          "winRate": 0.530189,
-          "pickRate": 0.004153,
-          "banRate": 0.064104
+          "winRate": 0.534262,
+          "pickRate": 0.004142,
+          "banRate": 0.048612
         },
         {
-          "heroId": 130,
-          "heroName": "Obsidia",
-          "heroSlug": "obsidia",
-          "winRate": 0.528566,
-          "pickRate": 0.01925,
-          "banRate": 0.572451
+          "heroId": 43,
+          "heroName": "Irithel",
+          "heroSlug": "irithel",
+          "winRate": 0.533316,
+          "pickRate": 0.00451,
+          "banRate": 0.003154
+        },
+        {
+          "heroId": 60,
+          "heroName": "Hanabi",
+          "heroSlug": "hanabi",
+          "winRate": 0.530694,
+          "pickRate": 0.024237,
+          "banRate": 0.042397
         },
         {
           "heroId": 111,
           "heroName": "Edith",
           "heroSlug": "edith",
-          "winRate": 0.528204,
-          "pickRate": 0.002425,
-          "banRate": 0.001141
+          "winRate": 0.529128,
+          "pickRate": 0.002392,
+          "banRate": 0.001148
         },
         {
-          "heroId": 92,
-          "heroName": "Carmilla",
-          "heroSlug": "carmilla",
-          "winRate": 0.527103,
-          "pickRate": 0.012566,
-          "banRate": 0.243321
+          "heroId": 130,
+          "heroName": "Obsidia",
+          "heroSlug": "obsidia",
+          "winRate": 0.528461,
+          "pickRate": 0.018769,
+          "banRate": 0.576571
         },
         {
-          "heroId": 74,
-          "heroName": "Minsitthar",
-          "heroSlug": "minsitthar",
-          "winRate": 0.527032,
-          "pickRate": 0.006002,
-          "banRate": 0.033077
-        },
-        {
-          "heroId": 50,
-          "heroName": "Zhask",
-          "heroSlug": "zhask",
-          "winRate": 0.526664,
-          "pickRate": 0.003243,
-          "banRate": 0.004417
+          "heroId": 64,
+          "heroName": "Aldous",
+          "heroSlug": "aldous",
+          "winRate": 0.528027,
+          "pickRate": 0.005647,
+          "banRate": 0.008338
         },
         {
           "heroId": 34,
           "heroName": "Estes",
           "heroSlug": "estes",
-          "winRate": 0.526188,
-          "pickRate": 0.005791,
-          "banRate": 0.480769
+          "winRate": 0.527659,
+          "pickRate": 0.005724,
+          "banRate": 0.479941
+        },
+        {
+          "heroId": 74,
+          "heroName": "Minsitthar",
+          "heroSlug": "minsitthar",
+          "winRate": 0.527576,
+          "pickRate": 0.005971,
+          "banRate": 0.032372
+        },
+        {
+          "heroId": 92,
+          "heroName": "Carmilla",
+          "heroSlug": "carmilla",
+          "winRate": 0.525977,
+          "pickRate": 0.012582,
+          "banRate": 0.242839
+        },
+        {
+          "heroId": 50,
+          "heroName": "Zhask",
+          "heroSlug": "zhask",
+          "winRate": 0.525256,
+          "pickRate": 0.003267,
+          "banRate": 0.004652
         },
         {
           "heroId": 23,
           "heroName": "Gord",
           "heroSlug": "gord",
-          "winRate": 0.522242,
-          "pickRate": 0.005527,
-          "banRate": 0.005711
-        },
-        {
-          "heroId": 70,
-          "heroName": "Belerick",
-          "heroSlug": "belerick",
-          "winRate": 0.521198,
-          "pickRate": 0.015456,
-          "banRate": 0.563049
-        },
-        {
-          "heroId": 115,
-          "heroName": "Xavier",
-          "heroSlug": "xavier",
-          "winRate": 0.520182,
-          "pickRate": 0.016533,
-          "banRate": 0.017469
-        },
-        {
-          "heroId": 68,
-          "heroName": "Lunox",
-          "heroSlug": "lunox",
-          "winRate": 0.519869,
-          "pickRate": 0.006264,
-          "banRate": 0.017302
-        },
-        {
-          "heroId": 84,
-          "heroName": "Ling",
-          "heroSlug": "ling",
-          "winRate": 0.51975,
-          "pickRate": 0.007184,
-          "banRate": 0.007137
-        },
-        {
-          "heroId": 117,
-          "heroName": "Fredrinn",
-          "heroSlug": "fredrinn",
-          "winRate": 0.519056,
-          "pickRate": 0.005121,
-          "banRate": 0.018244
-        },
-        {
-          "heroId": 99,
-          "heroName": "Barats",
-          "heroSlug": "barats",
-          "winRate": 0.518994,
-          "pickRate": 0.005155,
-          "banRate": 0.019616
-        },
-        {
-          "heroId": 104,
-          "heroName": "Gloo",
-          "heroSlug": "gloo",
-          "winRate": 0.518342,
-          "pickRate": 0.006732,
-          "banRate": 0.354258
-        },
-        {
-          "heroId": 90,
-          "heroName": "Silvanna",
-          "heroSlug": "silvanna",
-          "winRate": 0.517648,
-          "pickRate": 0.010168,
-          "banRate": 0.025745
+          "winRate": 0.522783,
+          "pickRate": 0.005507,
+          "banRate": 0.005989
         },
         {
           "heroId": 11,
           "heroName": "Bane",
           "heroSlug": "bane",
-          "winRate": 0.517437,
-          "pickRate": 0.004428,
-          "banRate": 0.003484
+          "winRate": 0.522059,
+          "pickRate": 0.004229,
+          "banRate": 0.003843
         },
         {
-          "heroId": 97,
-          "heroName": "Benedetta",
-          "heroSlug": "benedetta",
-          "winRate": 0.517331,
-          "pickRate": 0.004282,
-          "banRate": 0.004421
+          "heroId": 70,
+          "heroName": "Belerick",
+          "heroSlug": "belerick",
+          "winRate": 0.521819,
+          "pickRate": 0.015165,
+          "banRate": 0.556983
         },
         {
-          "heroId": 128,
-          "heroName": "Kalea",
-          "heroSlug": "kalea",
-          "winRate": 0.517243,
-          "pickRate": 0.00645,
-          "banRate": 0.089682
+          "heroId": 115,
+          "heroName": "Xavier",
+          "heroSlug": "xavier",
+          "winRate": 0.520098,
+          "pickRate": 0.018761,
+          "banRate": 0.024273
+        },
+        {
+          "heroId": 68,
+          "heroName": "Lunox",
+          "heroSlug": "lunox",
+          "winRate": 0.52004,
+          "pickRate": 0.006619,
+          "banRate": 0.019974
         },
         {
           "heroId": 33,
           "heroName": "Cyclops",
           "heroSlug": "cyclops",
-          "winRate": 0.516359,
-          "pickRate": 0.007986,
-          "banRate": 0.008321
+          "winRate": 0.520037,
+          "pickRate": 0.007723,
+          "banRate": 0.007261
         },
         {
-          "heroId": 3,
-          "heroName": "Saber",
-          "heroSlug": "saber",
-          "winRate": 0.515841,
-          "pickRate": 0.010646,
-          "banRate": 0.282006
-        },
-        {
-          "heroId": 94,
-          "heroName": "Popol and Kupa",
-          "heroSlug": "popol-and-kupa",
-          "winRate": 0.51549,
-          "pickRate": 0.004141,
-          "banRate": 0.006257
+          "heroId": 104,
+          "heroName": "Gloo",
+          "heroSlug": "gloo",
+          "winRate": 0.520013,
+          "pickRate": 0.006286,
+          "banRate": 0.335289
         },
         {
           "heroId": 22,
           "heroName": "Freya",
           "heroSlug": "freya",
-          "winRate": 0.515423,
-          "pickRate": 0.013443,
-          "banRate": 0.143709
+          "winRate": 0.519618,
+          "pickRate": 0.012825,
+          "banRate": 0.166823
         },
         {
-          "heroId": 101,
-          "heroName": "Yve",
-          "heroSlug": "yve",
-          "winRate": 0.513714,
-          "pickRate": 0.000537,
-          "banRate": 0.000446
+          "heroId": 99,
+          "heroName": "Barats",
+          "heroSlug": "barats",
+          "winRate": 0.519592,
+          "pickRate": 0.005158,
+          "banRate": 0.017902
+        },
+        {
+          "heroId": 90,
+          "heroName": "Silvanna",
+          "heroSlug": "silvanna",
+          "winRate": 0.519491,
+          "pickRate": 0.010105,
+          "banRate": 0.02582
+        },
+        {
+          "heroId": 94,
+          "heroName": "Popol and Kupa",
+          "heroSlug": "popol-and-kupa",
+          "winRate": 0.519291,
+          "pickRate": 0.003411,
+          "banRate": 0.005171
+        },
+        {
+          "heroId": 84,
+          "heroName": "Ling",
+          "heroSlug": "ling",
+          "winRate": 0.518641,
+          "pickRate": 0.007419,
+          "banRate": 0.007562
+        },
+        {
+          "heroId": 128,
+          "heroName": "Kalea",
+          "heroSlug": "kalea",
+          "winRate": 0.518117,
+          "pickRate": 0.006632,
+          "banRate": 0.092853
+        },
+        {
+          "heroId": 3,
+          "heroName": "Saber",
+          "heroSlug": "saber",
+          "winRate": 0.517677,
+          "pickRate": 0.011081,
+          "banRate": 0.298995
+        },
+        {
+          "heroId": 97,
+          "heroName": "Benedetta",
+          "heroSlug": "benedetta",
+          "winRate": 0.51593,
+          "pickRate": 0.004207,
+          "banRate": 0.004561
+        },
+        {
+          "heroId": 117,
+          "heroName": "Fredrinn",
+          "heroSlug": "fredrinn",
+          "winRate": 0.515319,
+          "pickRate": 0.005536,
+          "banRate": 0.018603
         },
         {
           "heroId": 35,
           "heroName": "Hilda",
           "heroSlug": "hilda",
-          "winRate": 0.512952,
-          "pickRate": 0.005672,
-          "banRate": 0.161994
-        },
-        {
-          "heroId": 107,
-          "heroName": "Natan",
-          "heroSlug": "natan",
-          "winRate": 0.51113,
-          "pickRate": 0.003313,
-          "banRate": 0.001413
+          "winRate": 0.51482,
+          "pickRate": 0.005621,
+          "banRate": 0.166632
         },
         {
           "heroId": 80,
           "heroName": "Guinevere",
           "heroSlug": "guinevere",
-          "winRate": 0.510263,
-          "pickRate": 0.009382,
-          "banRate": 0.018772
-        },
-        {
-          "heroId": 24,
-          "heroName": "Natalia",
-          "heroSlug": "natalia",
-          "winRate": 0.510131,
-          "pickRate": 0.003006,
-          "banRate": 0.023024
-        },
-        {
-          "heroId": 114,
-          "heroName": "Melissa",
-          "heroSlug": "melissa",
-          "winRate": 0.509269,
-          "pickRate": 0.004228,
-          "banRate": 0.009285
+          "winRate": 0.513616,
+          "pickRate": 0.010994,
+          "banRate": 0.021614
         },
         {
           "heroId": 127,
           "heroName": "Lukas",
           "heroSlug": "lukas",
-          "winRate": 0.508559,
-          "pickRate": 0.006186,
-          "banRate": 0.140831
+          "winRate": 0.510644,
+          "pickRate": 0.005847,
+          "banRate": 0.110751
         },
         {
-          "heroId": 98,
-          "heroName": "Khaleed",
-          "heroSlug": "khaleed",
-          "winRate": 0.507358,
-          "pickRate": 0.00123,
-          "banRate": 0.00095
+          "heroId": 107,
+          "heroName": "Natan",
+          "heroSlug": "natan",
+          "winRate": 0.510547,
+          "pickRate": 0.003209,
+          "banRate": 0.001422
+        },
+        {
+          "heroId": 114,
+          "heroName": "Melissa",
+          "heroSlug": "melissa",
+          "winRate": 0.509686,
+          "pickRate": 0.003838,
+          "banRate": 0.007984
+        },
+        {
+          "heroId": 24,
+          "heroName": "Natalia",
+          "heroSlug": "natalia",
+          "winRate": 0.509137,
+          "pickRate": 0.003126,
+          "banRate": 0.023839
         },
         {
           "heroId": 25,
           "heroName": "Kagura",
           "heroSlug": "kagura",
-          "winRate": 0.507151,
-          "pickRate": 0.008137,
-          "banRate": 0.014761
+          "winRate": 0.509076,
+          "pickRate": 0.007634,
+          "banRate": 0.014881
         },
         {
-          "heroId": 129,
-          "heroName": "Zetian",
-          "heroSlug": "zetian",
-          "winRate": 0.507081,
-          "pickRate": 0.015387,
-          "banRate": 0.047255
-        },
-        {
-          "heroId": 75,
-          "heroName": "Kadita",
-          "heroSlug": "kadita",
-          "winRate": 0.506368,
-          "pickRate": 0.007919,
-          "banRate": 0.026564
+          "heroId": 101,
+          "heroName": "Yve",
+          "heroSlug": "yve",
+          "winRate": 0.507925,
+          "pickRate": 0.000519,
+          "banRate": 0.000445
         },
         {
           "heroId": 15,
           "heroName": "Eudora",
           "heroSlug": "eudora",
-          "winRate": 0.506129,
-          "pickRate": 0.016584,
-          "banRate": 0.373425
+          "winRate": 0.507054,
+          "pickRate": 0.016493,
+          "banRate": 0.357549
         },
         {
           "heroId": 82,
           "heroName": "Terizla",
           "heroSlug": "terizla",
-          "winRate": 0.505802,
-          "pickRate": 0.003337,
-          "banRate": 0.001898
+          "winRate": 0.506962,
+          "pickRate": 0.003167,
+          "banRate": 0.001854
+        },
+        {
+          "heroId": 75,
+          "heroName": "Kadita",
+          "heroSlug": "kadita",
+          "winRate": 0.506888,
+          "pickRate": 0.008151,
+          "banRate": 0.027647
+        },
+        {
+          "heroId": 129,
+          "heroName": "Zetian",
+          "heroSlug": "zetian",
+          "winRate": 0.506811,
+          "pickRate": 0.015196,
+          "banRate": 0.046762
+        },
+        {
+          "heroId": 98,
+          "heroName": "Khaleed",
+          "heroSlug": "khaleed",
+          "winRate": 0.506029,
+          "pickRate": 0.001205,
+          "banRate": 0.000974
         },
         {
           "heroId": 91,
           "heroName": "Cecilion",
           "heroSlug": "cecilion",
-          "winRate": 0.505336,
-          "pickRate": 0.006891,
-          "banRate": 0.002082
+          "winRate": 0.504525,
+          "pickRate": 0.006737,
+          "banRate": 0.002236
         },
         {
           "heroId": 9,
           "heroName": "Akai",
           "heroSlug": "akai",
-          "winRate": 0.505162,
-          "pickRate": 0.003295,
-          "banRate": 0.010806
-        },
-        {
-          "heroId": 66,
-          "heroName": "Vale",
-          "heroSlug": "vale",
-          "winRate": 0.504775,
-          "pickRate": 0.004873,
-          "banRate": 0.002048
-        },
-        {
-          "heroId": 76,
-          "heroName": "Faramis",
-          "heroSlug": "faramis",
-          "winRate": 0.504326,
-          "pickRate": 0.000882,
-          "banRate": 0.003646
-        },
-        {
-          "heroId": 67,
-          "heroName": "Leomord",
-          "heroSlug": "leomord",
-          "winRate": 0.503677,
-          "pickRate": 0.002294,
-          "banRate": 0.006124
+          "winRate": 0.503976,
+          "pickRate": 0.003306,
+          "banRate": 0.010782
         },
         {
           "heroId": 93,
           "heroName": "Atlas",
           "heroSlug": "atlas",
-          "winRate": 0.502458,
-          "pickRate": 0.00749,
-          "banRate": 0.065098
-        },
-        {
-          "heroId": 122,
-          "heroName": "Nolan",
-          "heroSlug": "nolan",
-          "winRate": 0.501361,
-          "pickRate": 0.017551,
-          "banRate": 0.375847
-        },
-        {
-          "heroId": 133,
-          "heroName": "Hirara",
-          "heroSlug": "hirara",
-          "winRate": 0.501217,
-          "pickRate": 0.006167,
-          "banRate": 0.667327
-        },
-        {
-          "heroId": 31,
-          "heroName": "Moskov",
-          "heroSlug": "moskov",
-          "winRate": 0.500988,
-          "pickRate": 0.009314,
-          "banRate": 0.002842
+          "winRate": 0.502646,
+          "pickRate": 0.00698,
+          "banRate": 0.059282
         },
         {
           "heroId": 46,
           "heroName": "Odette",
           "heroSlug": "odette",
-          "winRate": 0.500819,
-          "pickRate": 0.005495,
-          "banRate": 0.002637
-        },
-        {
-          "heroId": 121,
-          "heroName": "Ixia",
-          "heroSlug": "ixia",
-          "winRate": 0.500464,
-          "pickRate": 0.008344,
-          "banRate": 0.009952
+          "winRate": 0.502559,
+          "pickRate": 0.005538,
+          "banRate": 0.002749
         },
         {
           "heroId": 100,
           "heroName": "Brody",
           "heroSlug": "brody",
-          "winRate": 0.50033,
-          "pickRate": 0.007907,
-          "banRate": 0.012513
+          "winRate": 0.502181,
+          "pickRate": 0.007839,
+          "banRate": 0.012614
         },
         {
-          "heroId": 32,
-          "heroName": "Johnson",
-          "heroSlug": "johnson",
-          "winRate": 0.500245,
-          "pickRate": 0.007507,
-          "banRate": 0.02053
+          "heroId": 66,
+          "heroName": "Vale",
+          "heroSlug": "vale",
+          "winRate": 0.501549,
+          "pickRate": 0.004849,
+          "banRate": 0.002143
         },
         {
-          "heroId": 77,
-          "heroName": "Badang",
-          "heroSlug": "badang",
-          "winRate": 0.499883,
-          "pickRate": 0.0137,
-          "banRate": 0.044154
-        },
-        {
-          "heroId": 69,
-          "heroName": "Hanzo",
-          "heroSlug": "hanzo",
-          "winRate": 0.499598,
-          "pickRate": 0.003586,
-          "banRate": 0.041706
+          "heroId": 121,
+          "heroName": "Ixia",
+          "heroSlug": "ixia",
+          "winRate": 0.501216,
+          "pickRate": 0.008337,
+          "banRate": 0.010266
         },
         {
           "heroId": 4,
           "heroName": "Alice",
           "heroSlug": "alice",
-          "winRate": 0.499247,
-          "pickRate": 0.007103,
-          "banRate": 0.129786
+          "winRate": 0.50108,
+          "pickRate": 0.006855,
+          "banRate": 0.126285
         },
         {
-          "heroId": 13,
-          "heroName": "Clint",
-          "heroSlug": "clint",
-          "winRate": 0.499087,
-          "pickRate": 0.007256,
-          "banRate": 0.00663
+          "heroId": 133,
+          "heroName": "Hirara",
+          "heroSlug": "hirara",
+          "winRate": 0.501075,
+          "pickRate": 0.006258,
+          "banRate": 0.668953
         },
         {
-          "heroId": 105,
-          "heroName": "Beatrix",
-          "heroSlug": "beatrix",
-          "winRate": 0.498385,
-          "pickRate": 0.006942,
-          "banRate": 0.00478
+          "heroId": 122,
+          "heroName": "Nolan",
+          "heroSlug": "nolan",
+          "winRate": 0.500676,
+          "pickRate": 0.01707,
+          "banRate": 0.39222
         },
         {
-          "heroId": 103,
-          "heroName": "Paquito",
-          "heroSlug": "paquito",
-          "winRate": 0.497578,
-          "pickRate": 0.010988,
-          "banRate": 0.090494
+          "heroId": 76,
+          "heroName": "Faramis",
+          "heroSlug": "faramis",
+          "winRate": 0.500537,
+          "pickRate": 0.00083,
+          "banRate": 0.003478
         },
         {
-          "heroId": 55,
-          "heroName": "Angela",
-          "heroSlug": "angela",
-          "winRate": 0.497553,
-          "pickRate": 0.01757,
-          "banRate": 0.136096
+          "heroId": 67,
+          "heroName": "Leomord",
+          "heroSlug": "leomord",
+          "winRate": 0.499863,
+          "pickRate": 0.002154,
+          "banRate": 0.005993
+        },
+        {
+          "heroId": 77,
+          "heroName": "Badang",
+          "heroSlug": "badang",
+          "winRate": 0.499685,
+          "pickRate": 0.01344,
+          "banRate": 0.044033
         },
         {
           "heroId": 118,
           "heroName": "Joy",
           "heroSlug": "joy",
-          "winRate": 0.497483,
-          "pickRate": 0.002953,
-          "banRate": 0.005401
-        },
-        {
-          "heroId": 116,
-          "heroName": "Julian",
-          "heroSlug": "julian",
-          "winRate": 0.497473,
-          "pickRate": 0.007168,
-          "banRate": 0.008197
-        },
-        {
-          "heroId": 83,
-          "heroName": "X.Borg",
-          "heroSlug": "xborg",
-          "winRate": 0.497357,
-          "pickRate": 0.005306,
-          "banRate": 0.019482
-        },
-        {
-          "heroId": 85,
-          "heroName": "Dyrroth",
-          "heroSlug": "dyrroth",
-          "winRate": 0.496907,
-          "pickRate": 0.016041,
-          "banRate": 0.017763
+          "winRate": 0.499571,
+          "pickRate": 0.002742,
+          "banRate": 0.006648
         },
         {
           "heroId": 62,
           "heroName": "Kaja",
           "heroSlug": "kaja",
-          "winRate": 0.496772,
-          "pickRate": 0.006027,
-          "banRate": 0.183382
-        },
-        {
-          "heroId": 1,
-          "heroName": "Miya",
-          "heroSlug": "miya",
-          "winRate": 0.49675,
-          "pickRate": 0.020734,
-          "banRate": 0.037413
-        },
-        {
-          "heroId": 8,
-          "heroName": "Karina",
-          "heroSlug": "karina",
-          "winRate": 0.496552,
-          "pickRate": 0.01,
-          "banRate": 0.088186
+          "winRate": 0.499292,
+          "pickRate": 0.005997,
+          "banRate": 0.169607
         },
         {
           "heroId": 113,
           "heroName": "Yin",
           "heroSlug": "yin",
-          "winRate": 0.496326,
-          "pickRate": 0.005528,
-          "banRate": 0.018368
+          "winRate": 0.498376,
+          "pickRate": 0.005715,
+          "banRate": 0.019287
+        },
+        {
+          "heroId": 105,
+          "heroName": "Beatrix",
+          "heroSlug": "beatrix",
+          "winRate": 0.498369,
+          "pickRate": 0.006978,
+          "banRate": 0.005038
+        },
+        {
+          "heroId": 31,
+          "heroName": "Moskov",
+          "heroSlug": "moskov",
+          "winRate": 0.498318,
+          "pickRate": 0.008963,
+          "banRate": 0.00293
         },
         {
           "heroId": 59,
           "heroName": "Uranus",
           "heroSlug": "uranus",
-          "winRate": 0.496171,
-          "pickRate": 0.002735,
-          "banRate": 0.00325
+          "winRate": 0.498301,
+          "pickRate": 0.002718,
+          "banRate": 0.003336
         },
         {
-          "heroId": 40,
-          "heroName": "Karrie",
-          "heroSlug": "karrie",
-          "winRate": 0.495857,
-          "pickRate": 0.006093,
-          "banRate": 0.009907
+          "heroId": 69,
+          "heroName": "Hanzo",
+          "heroSlug": "hanzo",
+          "winRate": 0.498282,
+          "pickRate": 0.0036,
+          "banRate": 0.040727
         },
         {
-          "heroId": 29,
-          "heroName": "Ruby",
-          "heroSlug": "ruby",
-          "winRate": 0.494671,
-          "pickRate": 0.003225,
-          "banRate": 0.003693
+          "heroId": 55,
+          "heroName": "Angela",
+          "heroSlug": "angela",
+          "winRate": 0.498216,
+          "pickRate": 0.017671,
+          "banRate": 0.137764
+        },
+        {
+          "heroId": 103,
+          "heroName": "Paquito",
+          "heroSlug": "paquito",
+          "winRate": 0.498141,
+          "pickRate": 0.010906,
+          "banRate": 0.08201
+        },
+        {
+          "heroId": 83,
+          "heroName": "X.Borg",
+          "heroSlug": "xborg",
+          "winRate": 0.497231,
+          "pickRate": 0.005134,
+          "banRate": 0.019762
+        },
+        {
+          "heroId": 32,
+          "heroName": "Johnson",
+          "heroSlug": "johnson",
+          "winRate": 0.496406,
+          "pickRate": 0.007745,
+          "banRate": 0.021881
+        },
+        {
+          "heroId": 13,
+          "heroName": "Clint",
+          "heroSlug": "clint",
+          "winRate": 0.496366,
+          "pickRate": 0.00736,
+          "banRate": 0.007067
+        },
+        {
+          "heroId": 116,
+          "heroName": "Julian",
+          "heroSlug": "julian",
+          "winRate": 0.496051,
+          "pickRate": 0.007095,
+          "banRate": 0.00832
+        },
+        {
+          "heroId": 85,
+          "heroName": "Dyrroth",
+          "heroSlug": "dyrroth",
+          "winRate": 0.49604,
+          "pickRate": 0.016496,
+          "banRate": 0.018532
+        },
+        {
+          "heroId": 1,
+          "heroName": "Miya",
+          "heroSlug": "miya",
+          "winRate": 0.496014,
+          "pickRate": 0.020539,
+          "banRate": 0.036789
+        },
+        {
+          "heroId": 8,
+          "heroName": "Karina",
+          "heroSlug": "karina",
+          "winRate": 0.495966,
+          "pickRate": 0.009991,
+          "banRate": 0.099364
         },
         {
           "heroId": 131,
           "heroName": "Sora",
           "heroSlug": "sora",
-          "winRate": 0.494579,
+          "winRate": 0.495551,
           "pickRate": 0.007048,
-          "banRate": 0.049599
+          "banRate": 0.051455
         },
         {
-          "heroId": 18,
-          "heroName": "Layla",
-          "heroSlug": "layla",
-          "winRate": 0.494246,
-          "pickRate": 0.014576,
-          "banRate": 0.015964
-        },
-        {
-          "heroId": 38,
-          "heroName": "Vexana",
-          "heroSlug": "vexana",
-          "winRate": 0.493384,
-          "pickRate": 0.013484,
-          "banRate": 0.011138
+          "heroId": 40,
+          "heroName": "Karrie",
+          "heroSlug": "karrie",
+          "winRate": 0.495305,
+          "pickRate": 0.006176,
+          "banRate": 0.010637
         },
         {
           "heroId": 125,
           "heroName": "Zhuxin",
           "heroSlug": "zhuxin",
-          "winRate": 0.493272,
-          "pickRate": 0.001914,
-          "banRate": 0.0037
+          "winRate": 0.495238,
+          "pickRate": 0.001731,
+          "banRate": 0.0035
+        },
+        {
+          "heroId": 18,
+          "heroName": "Layla",
+          "heroSlug": "layla",
+          "winRate": 0.494445,
+          "pickRate": 0.014237,
+          "banRate": 0.015807
         },
         {
           "heroId": 7,
           "heroName": "Alucard",
           "heroSlug": "alucard",
-          "winRate": 0.493092,
-          "pickRate": 0.004222,
-          "banRate": 0.002903
+          "winRate": 0.494096,
+          "pickRate": 0.004151,
+          "banRate": 0.002931
+        },
+        {
+          "heroId": 38,
+          "heroName": "Vexana",
+          "heroSlug": "vexana",
+          "winRate": 0.492846,
+          "pickRate": 0.013044,
+          "banRate": 0.011005
+        },
+        {
+          "heroId": 29,
+          "heroName": "Ruby",
+          "heroSlug": "ruby",
+          "winRate": 0.492472,
+          "pickRate": 0.003213,
+          "banRate": 0.003884
         },
         {
           "heroId": 109,
           "heroName": "Aamon",
           "heroSlug": "aamon",
-          "winRate": 0.491041,
-          "pickRate": 0.008343,
-          "banRate": 0.034399
+          "winRate": 0.492306,
+          "pickRate": 0.007893,
+          "banRate": 0.034009
         },
         {
           "heroId": 126,
           "heroName": "Suyou",
           "heroSlug": "suyou",
-          "winRate": 0.489795,
-          "pickRate": 0.019083,
-          "banRate": 0.03558
-        },
-        {
-          "heroId": 95,
-          "heroName": "Yu Zhong",
-          "heroSlug": "yu-zhong",
-          "winRate": 0.48905,
-          "pickRate": 0.006766,
-          "banRate": 0.007798
-        },
-        {
-          "heroId": 72,
-          "heroName": "Thamuz",
-          "heroSlug": "thamuz",
-          "winRate": 0.488918,
-          "pickRate": 0.008612,
-          "banRate": 0.01743
-        },
-        {
-          "heroId": 28,
-          "heroName": "Alpha",
-          "heroSlug": "alpha",
-          "winRate": 0.487814,
-          "pickRate": 0.012184,
-          "banRate": 0.007711
-        },
-        {
-          "heroId": 49,
-          "heroName": "Hylos",
-          "heroSlug": "hylos",
-          "winRate": 0.487244,
-          "pickRate": 0.002618,
-          "banRate": 0.002295
-        },
-        {
-          "heroId": 106,
-          "heroName": "Phoveus",
-          "heroSlug": "phoveus",
-          "winRate": 0.487243,
-          "pickRate": 0.002754,
-          "banRate": 0.011199
-        },
-        {
-          "heroId": 123,
-          "heroName": "Cici",
-          "heroSlug": "cici",
-          "winRate": 0.486989,
-          "pickRate": 0.005792,
-          "banRate": 0.012544
-        },
-        {
-          "heroId": 86,
-          "heroName": "Lylia",
-          "heroSlug": "lylia",
-          "winRate": 0.486756,
-          "pickRate": 0.005747,
-          "banRate": 0.004621
-        },
-        {
-          "heroId": 119,
-          "heroName": "Novaria",
-          "heroSlug": "novaria",
-          "winRate": 0.486733,
-          "pickRate": 0.01183,
-          "banRate": 0.038005
+          "winRate": 0.491586,
+          "pickRate": 0.018282,
+          "banRate": 0.040401
         },
         {
           "heroId": 36,
           "heroName": "Aurora",
           "heroSlug": "aurora",
-          "winRate": 0.486191,
-          "pickRate": 0.007086,
-          "banRate": 0.004276
+          "winRate": 0.491301,
+          "pickRate": 0.00741,
+          "banRate": 0.004819
         },
         {
-          "heroId": 56,
-          "heroName": "Gusion",
-          "heroSlug": "gusion",
-          "winRate": 0.486133,
-          "pickRate": 0.012425,
-          "banRate": 0.031358
+          "heroId": 28,
+          "heroName": "Alpha",
+          "heroSlug": "alpha",
+          "winRate": 0.488176,
+          "pickRate": 0.012079,
+          "banRate": 0.008045
         },
         {
-          "heroId": 63,
-          "heroName": "Selena",
-          "heroSlug": "selena",
-          "winRate": 0.486133,
-          "pickRate": 0.011229,
-          "banRate": 0.033095
+          "heroId": 49,
+          "heroName": "Hylos",
+          "heroSlug": "hylos",
+          "winRate": 0.487563,
+          "pickRate": 0.002537,
+          "banRate": 0.002279
         },
         {
-          "heroId": 53,
-          "heroName": "Lesley",
-          "heroSlug": "lesley",
-          "winRate": 0.484858,
-          "pickRate": 0.020987,
-          "banRate": 0.107631
+          "heroId": 86,
+          "heroName": "Lylia",
+          "heroSlug": "lylia",
+          "winRate": 0.487405,
+          "pickRate": 0.005343,
+          "banRate": 0.004842
+        },
+        {
+          "heroId": 72,
+          "heroName": "Thamuz",
+          "heroSlug": "thamuz",
+          "winRate": 0.487295,
+          "pickRate": 0.008361,
+          "banRate": 0.017733
+        },
+        {
+          "heroId": 106,
+          "heroName": "Phoveus",
+          "heroSlug": "phoveus",
+          "winRate": 0.486571,
+          "pickRate": 0.002617,
+          "banRate": 0.0113
+        },
+        {
+          "heroId": 95,
+          "heroName": "Yu Zhong",
+          "heroSlug": "yu-zhong",
+          "winRate": 0.485901,
+          "pickRate": 0.006689,
+          "banRate": 0.0082
+        },
+        {
+          "heroId": 123,
+          "heroName": "Cici",
+          "heroSlug": "cici",
+          "winRate": 0.485572,
+          "pickRate": 0.005405,
+          "banRate": 0.0123
         },
         {
           "heroId": 30,
           "heroName": "Yi Sun-shin",
           "heroSlug": "yi-sun-shin",
-          "winRate": 0.48431,
-          "pickRate": 0.009207,
-          "banRate": 0.01752
+          "winRate": 0.484731,
+          "pickRate": 0.009733,
+          "banRate": 0.017931
         },
         {
-          "heroId": 42,
-          "heroName": "Harley",
-          "heroSlug": "harley",
-          "winRate": 0.482303,
-          "pickRate": 0.007791,
-          "banRate": 0.028212
+          "heroId": 56,
+          "heroName": "Gusion",
+          "heroSlug": "gusion",
+          "winRate": 0.484501,
+          "pickRate": 0.012762,
+          "banRate": 0.032215
         },
         {
-          "heroId": 39,
-          "heroName": "Roger",
-          "heroSlug": "roger",
-          "winRate": 0.481822,
-          "pickRate": 0.002313,
-          "banRate": 0.00095
-        },
-        {
-          "heroId": 61,
-          "heroName": "Chang'e",
-          "heroSlug": "change",
-          "winRate": 0.479865,
-          "pickRate": 0.005475,
-          "banRate": 0.002989
+          "heroId": 119,
+          "heroName": "Novaria",
+          "heroSlug": "novaria",
+          "winRate": 0.483575,
+          "pickRate": 0.012092,
+          "banRate": 0.039437
         },
         {
           "heroId": 65,
           "heroName": "Claude",
           "heroSlug": "claude",
-          "winRate": 0.479203,
-          "pickRate": 0.007706,
-          "banRate": 0.002364
+          "winRate": 0.483548,
+          "pickRate": 0.007647,
+          "banRate": 0.002412
+        },
+        {
+          "heroId": 63,
+          "heroName": "Selena",
+          "heroSlug": "selena",
+          "winRate": 0.483468,
+          "pickRate": 0.011418,
+          "banRate": 0.03092
+        },
+        {
+          "heroId": 53,
+          "heroName": "Lesley",
+          "heroSlug": "lesley",
+          "winRate": 0.482714,
+          "pickRate": 0.021553,
+          "banRate": 0.115455
+        },
+        {
+          "heroId": 42,
+          "heroName": "Harley",
+          "heroSlug": "harley",
+          "winRate": 0.481393,
+          "pickRate": 0.007838,
+          "banRate": 0.027718
+        },
+        {
+          "heroId": 39,
+          "heroName": "Roger",
+          "heroSlug": "roger",
+          "winRate": 0.481324,
+          "pickRate": 0.002336,
+          "banRate": 0.000984
+        },
+        {
+          "heroId": 61,
+          "heroName": "Chang'e",
+          "heroSlug": "change",
+          "winRate": 0.480568,
+          "pickRate": 0.005476,
+          "banRate": 0.003184
         },
         {
           "heroId": 124,
           "heroName": "Chip",
           "heroSlug": "chip",
-          "winRate": 0.479169,
-          "pickRate": 0.000451,
-          "banRate": 0.002443
-        },
-        {
-          "heroId": 54,
-          "heroName": "Jawhead",
-          "heroSlug": "jawhead",
-          "winRate": 0.478682,
-          "pickRate": 0.003531,
-          "banRate": 0.003949
+          "winRate": 0.480429,
+          "pickRate": 0.000453,
+          "banRate": 0.002492
         },
         {
           "heroId": 21,
           "heroName": "Hayabusa",
           "heroSlug": "hayabusa",
-          "winRate": 0.477644,
-          "pickRate": 0.007458,
-          "banRate": 0.014687
+          "winRate": 0.47919,
+          "pickRate": 0.00772,
+          "banRate": 0.014962
+        },
+        {
+          "heroId": 54,
+          "heroName": "Jawhead",
+          "heroSlug": "jawhead",
+          "winRate": 0.476998,
+          "pickRate": 0.003629,
+          "banRate": 0.004158
         },
         {
           "heroId": 73,
           "heroName": "Harith",
           "heroSlug": "harith",
-          "winRate": 0.477393,
-          "pickRate": 0.001912,
-          "banRate": 0.00066
-        },
-        {
-          "heroId": 51,
-          "heroName": "Helcurt",
-          "heroSlug": "helcurt",
-          "winRate": 0.476985,
-          "pickRate": 0.006279,
-          "banRate": 0.048418
+          "winRate": 0.476971,
+          "pickRate": 0.001798,
+          "banRate": 0.000742
         },
         {
           "heroId": 71,
           "heroName": "Kimmy",
           "heroSlug": "kimmy",
-          "winRate": 0.476725,
-          "pickRate": 0.007231,
-          "banRate": 0.005994
+          "winRate": 0.476264,
+          "pickRate": 0.00687,
+          "banRate": 0.005769
         },
         {
           "heroId": 37,
           "heroName": "Lapu-Lapu",
           "heroSlug": "lapu-lapu",
-          "winRate": 0.474915,
-          "pickRate": 0.003436,
-          "banRate": 0.002921
+          "winRate": 0.476136,
+          "pickRate": 0.003525,
+          "banRate": 0.003026
         },
         {
-          "heroId": 120,
-          "heroName": "Arlott",
-          "heroSlug": "arlott",
-          "winRate": 0.474763,
-          "pickRate": 0.005556,
-          "banRate": 0.01129
+          "heroId": 51,
+          "heroName": "Helcurt",
+          "heroSlug": "helcurt",
+          "winRate": 0.475502,
+          "pickRate": 0.006656,
+          "banRate": 0.050022
         },
         {
           "heroId": 58,
           "heroName": "Martis",
           "heroSlug": "martis",
-          "winRate": 0.474208,
-          "pickRate": 0.005602,
-          "banRate": 0.004317
+          "winRate": 0.473612,
+          "pickRate": 0.005546,
+          "banRate": 0.004359
         },
         {
-          "heroId": 5,
-          "heroName": "Nana",
-          "heroSlug": "nana",
-          "winRate": 0.472374,
-          "pickRate": 0.014814,
-          "banRate": 0.033657
-        },
-        {
-          "heroId": 52,
-          "heroName": "Pharsa",
-          "heroSlug": "pharsa",
-          "winRate": 0.472326,
-          "pickRate": 0.002865,
-          "banRate": 0.001791
-        },
-        {
-          "heroId": 89,
-          "heroName": "Wanwan",
-          "heroSlug": "wanwan",
-          "winRate": 0.47194,
-          "pickRate": 0.001507,
-          "banRate": 0.001462
+          "heroId": 120,
+          "heroName": "Arlott",
+          "heroSlug": "arlott",
+          "winRate": 0.472751,
+          "pickRate": 0.005465,
+          "banRate": 0.011434
         },
         {
           "heroId": 81,
           "heroName": "Esmeralda",
           "heroSlug": "esmeralda",
-          "winRate": 0.471733,
-          "pickRate": 0.007936,
-          "banRate": 0.022947
+          "winRate": 0.472175,
+          "pickRate": 0.007714,
+          "banRate": 0.023234
         },
         {
-          "heroId": 96,
-          "heroName": "Luo Yi",
-          "heroSlug": "luo-yi",
-          "winRate": 0.469362,
-          "pickRate": 0.00143,
-          "banRate": 0.000699
+          "heroId": 5,
+          "heroName": "Nana",
+          "heroSlug": "nana",
+          "winRate": 0.471622,
+          "pickRate": 0.014772,
+          "banRate": 0.034498
+        },
+        {
+          "heroId": 52,
+          "heroName": "Pharsa",
+          "heroSlug": "pharsa",
+          "winRate": 0.469932,
+          "pickRate": 0.002785,
+          "banRate": 0.001871
         },
         {
           "heroId": 44,
           "heroName": "Grock",
           "heroSlug": "grock",
-          "winRate": 0.468215,
-          "pickRate": 0.003458,
-          "banRate": 0.007596
+          "winRate": 0.469528,
+          "pickRate": 0.003459,
+          "banRate": 0.007785
+        },
+        {
+          "heroId": 89,
+          "heroName": "Wanwan",
+          "heroSlug": "wanwan",
+          "winRate": 0.468197,
+          "pickRate": 0.00168,
+          "banRate": 0.001627
+        },
+        {
+          "heroId": 96,
+          "heroName": "Luo Yi",
+          "heroSlug": "luo-yi",
+          "winRate": 0.467241,
+          "pickRate": 0.001419,
+          "banRate": 0.000722
         },
         {
           "heroId": 2,
           "heroName": "Balmond",
           "heroSlug": "balmond",
-          "winRate": 0.464453,
-          "pickRate": 0.005888,
-          "banRate": 0.004053
-        },
-        {
-          "heroId": 87,
-          "heroName": "Baxia",
-          "heroSlug": "baxia",
-          "winRate": 0.463789,
-          "pickRate": 0.000516,
-          "banRate": 0.000977
+          "winRate": 0.466576,
+          "pickRate": 0.005896,
+          "banRate": 0.004211
         },
         {
           "heroId": 16,
           "heroName": "Zilong",
           "heroSlug": "zilong",
-          "winRate": 0.463639,
-          "pickRate": 0.007236,
-          "banRate": 0.005464
+          "winRate": 0.462922,
+          "pickRate": 0.007526,
+          "banRate": 0.005865
+        },
+        {
+          "heroId": 87,
+          "heroName": "Baxia",
+          "heroSlug": "baxia",
+          "winRate": 0.460068,
+          "pickRate": 0.000459,
+          "banRate": 0.000982
         },
         {
           "heroId": 6,
           "heroName": "Tigreal",
           "heroSlug": "tigreal",
-          "winRate": 0.456823,
-          "pickRate": 0.020436,
-          "banRate": 0.086545
+          "winRate": 0.456667,
+          "pickRate": 0.020206,
+          "banRate": 0.090123
         },
         {
           "heroId": 41,
           "heroName": "Gatotkaca",
           "heroSlug": "gatotkaca",
-          "winRate": 0.455954,
-          "pickRate": 0.005417,
-          "banRate": 0.003321
+          "winRate": 0.455306,
+          "pickRate": 0.005355,
+          "banRate": 0.003391
         },
         {
           "heroId": 102,
           "heroName": "Mathilda",
           "heroSlug": "mathilda",
-          "winRate": 0.454642,
-          "pickRate": 0.002155,
-          "banRate": 0.00486
+          "winRate": 0.450812,
+          "pickRate": 0.002307,
+          "banRate": 0.009609
         },
         {
           "heroId": 26,
           "heroName": "Chou",
           "heroSlug": "chou",
-          "winRate": 0.447458,
-          "pickRate": 0.010657,
-          "banRate": 0.032172
+          "winRate": 0.445449,
+          "pickRate": 0.01069,
+          "banRate": 0.031412
         },
         {
           "heroId": 110,
           "heroName": "Valentina",
           "heroSlug": "valentina",
-          "winRate": 0.439203,
-          "pickRate": 0.001178,
-          "banRate": 0.000964
+          "winRate": 0.434985,
+          "pickRate": 0.001185,
+          "banRate": 0.000911
         },
         {
           "heroId": 10,
           "heroName": "Franco",
           "heroSlug": "franco",
-          "winRate": 0.436299,
-          "pickRate": 0.011324,
-          "banRate": 0.037631
+          "winRate": 0.434728,
+          "pickRate": 0.011766,
+          "banRate": 0.041222
         },
         {
           "heroId": 79,
           "heroName": "Granger",
           "heroSlug": "granger",
-          "winRate": 0.430439,
-          "pickRate": 0.013895,
-          "banRate": 0.019446
-        },
-        {
-          "heroId": 17,
-          "heroName": "Fanny",
-          "heroSlug": "fanny",
-          "winRate": 0.428446,
-          "pickRate": 0.006619,
-          "banRate": 0.021083
+          "winRate": 0.4332,
+          "pickRate": 0.014247,
+          "banRate": 0.021486
         },
         {
           "heroId": 47,
           "heroName": "Lancelot",
           "heroSlug": "lancelot",
-          "winRate": 0.425782,
-          "pickRate": 0.004738,
-          "banRate": 0.004486
+          "winRate": 0.426199,
+          "pickRate": 0.004848,
+          "banRate": 0.004541
+        },
+        {
+          "heroId": 17,
+          "heroName": "Fanny",
+          "heroSlug": "fanny",
+          "winRate": 0.422915,
+          "pickRate": 0.006859,
+          "banRate": 0.021582
         }
       ]
     }

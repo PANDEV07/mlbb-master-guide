@@ -9623,6 +9623,3213 @@
           }
         ]
       }
+    },
+    {
+      "snapshotDate": "2026-12-13",
+      "fetchedAt": "2026-12-14T08:57:08.723Z",
+      "sourceUpdatedAt": "2026-12-13T19:41:07.360Z",
+      "brackets": {
+        "mythical_glory": [
+          {
+            "heroSlug": "masha",
+            "winRate": 0.593088,
+            "pickRate": 0.005965,
+            "banRate": 0.584407
+          },
+          {
+            "heroSlug": "argus",
+            "winRate": 0.574227,
+            "pickRate": 0.006165,
+            "banRate": 0.009089
+          },
+          {
+            "heroSlug": "marcel",
+            "winRate": 0.565429,
+            "pickRate": 0.003262,
+            "banRate": 0.664346
+          },
+          {
+            "heroSlug": "diggie",
+            "winRate": 0.561397,
+            "pickRate": 0.002684,
+            "banRate": 0.062719
+          },
+          {
+            "heroSlug": "khufra",
+            "winRate": 0.554369,
+            "pickRate": 0.005772,
+            "banRate": 0.051229
+          },
+          {
+            "heroSlug": "bruno",
+            "winRate": 0.548948,
+            "pickRate": 0.012435,
+            "banRate": 0.013985
+          },
+          {
+            "heroSlug": "floryn",
+            "winRate": 0.543463,
+            "pickRate": 0.012943,
+            "banRate": 0.169613
+          },
+          {
+            "heroSlug": "minotaur",
+            "winRate": 0.540907,
+            "pickRate": 0.011662,
+            "banRate": 0.104199
+          },
+          {
+            "heroSlug": "aulus",
+            "winRate": 0.5399,
+            "pickRate": 0.005049,
+            "banRate": 0.06137
+          },
+          {
+            "heroSlug": "lolita",
+            "winRate": 0.537573,
+            "pickRate": 0.000861,
+            "banRate": 0.001675
+          },
+          {
+            "heroSlug": "saber",
+            "winRate": 0.534798,
+            "pickRate": 0.009486,
+            "banRate": 0.207378
+          },
+          {
+            "heroSlug": "irithel",
+            "winRate": 0.534135,
+            "pickRate": 0.004829,
+            "banRate": 0.001569
+          },
+          {
+            "heroSlug": "rafaela",
+            "winRate": 0.533733,
+            "pickRate": 0.007267,
+            "banRate": 0.072825
+          },
+          {
+            "heroSlug": "freya",
+            "winRate": 0.532822,
+            "pickRate": 0.013959,
+            "banRate": 0.193354
+          },
+          {
+            "heroSlug": "valir",
+            "winRate": 0.531692,
+            "pickRate": 0.013155,
+            "banRate": 0.062644
+          },
+          {
+            "heroSlug": "kalea",
+            "winRate": 0.526092,
+            "pickRate": 0.008192,
+            "banRate": 0.144376
+          },
+          {
+            "heroSlug": "aldous",
+            "winRate": 0.526004,
+            "pickRate": 0.004633,
+            "banRate": 0.004343
+          },
+          {
+            "heroSlug": "xavier",
+            "winRate": 0.525933,
+            "pickRate": 0.024238,
+            "banRate": 0.03274
+          },
+          {
+            "heroSlug": "estes",
+            "winRate": 0.525802,
+            "pickRate": 0.005885,
+            "banRate": 0.36462
+          },
+          {
+            "heroSlug": "obsidia",
+            "winRate": 0.525153,
+            "pickRate": 0.021107,
+            "banRate": 0.666215
+          },
+          {
+            "heroSlug": "minsitthar",
+            "winRate": 0.524175,
+            "pickRate": 0.006083,
+            "banRate": 0.03015
+          },
+          {
+            "heroSlug": "sun",
+            "winRate": 0.523324,
+            "pickRate": 0.015,
+            "banRate": 0.614779
+          },
+          {
+            "heroSlug": "edith",
+            "winRate": 0.522305,
+            "pickRate": 0.002371,
+            "banRate": 0.000822
+          },
+          {
+            "heroSlug": "barats",
+            "winRate": 0.521716,
+            "pickRate": 0.005956,
+            "banRate": 0.020918
+          },
+          {
+            "heroSlug": "carmilla",
+            "winRate": 0.52127,
+            "pickRate": 0.015359,
+            "banRate": 0.349303
+          },
+          {
+            "heroSlug": "melissa",
+            "winRate": 0.521205,
+            "pickRate": 0.003488,
+            "banRate": 0.004428
+          },
+          {
+            "heroSlug": "fredrinn",
+            "winRate": 0.521095,
+            "pickRate": 0.006754,
+            "banRate": 0.014594
+          },
+          {
+            "heroSlug": "bane",
+            "winRate": 0.520035,
+            "pickRate": 0.004281,
+            "banRate": 0.001584
+          },
+          {
+            "heroSlug": "lunox",
+            "winRate": 0.519849,
+            "pickRate": 0.009072,
+            "banRate": 0.022616
+          },
+          {
+            "heroSlug": "gord",
+            "winRate": 0.519032,
+            "pickRate": 0.004344,
+            "banRate": 0.001731
+          },
+          {
+            "heroSlug": "zhask",
+            "winRate": 0.51754,
+            "pickRate": 0.002654,
+            "banRate": 0.001682
+          },
+          {
+            "heroSlug": "hanabi",
+            "winRate": 0.516219,
+            "pickRate": 0.017169,
+            "banRate": 0.020227
+          },
+          {
+            "heroSlug": "ling",
+            "winRate": 0.51436,
+            "pickRate": 0.009426,
+            "banRate": 0.007984
+          },
+          {
+            "heroSlug": "cyclops",
+            "winRate": 0.514255,
+            "pickRate": 0.007222,
+            "banRate": 0.004634
+          },
+          {
+            "heroSlug": "lukas",
+            "winRate": 0.514082,
+            "pickRate": 0.007071,
+            "banRate": 0.135578
+          },
+          {
+            "heroSlug": "guinevere",
+            "winRate": 0.513818,
+            "pickRate": 0.013739,
+            "banRate": 0.018867
+          },
+          {
+            "heroSlug": "benedetta",
+            "winRate": 0.512407,
+            "pickRate": 0.004937,
+            "banRate": 0.00354
+          },
+          {
+            "heroSlug": "silvanna",
+            "winRate": 0.511623,
+            "pickRate": 0.006977,
+            "banRate": 0.010122
+          },
+          {
+            "heroSlug": "popol-and-kupa",
+            "winRate": 0.511547,
+            "pickRate": 0.003058,
+            "banRate": 0.004002
+          },
+          {
+            "heroSlug": "odette",
+            "winRate": 0.511516,
+            "pickRate": 0.004491,
+            "banRate": 0.00102
+          },
+          {
+            "heroSlug": "natan",
+            "winRate": 0.51141,
+            "pickRate": 0.003749,
+            "banRate": 0.000931
+          },
+          {
+            "heroSlug": "dyrroth",
+            "winRate": 0.510596,
+            "pickRate": 0.011417,
+            "banRate": 0.011274
+          },
+          {
+            "heroSlug": "kadita",
+            "winRate": 0.510135,
+            "pickRate": 0.009223,
+            "banRate": 0.020597
+          },
+          {
+            "heroSlug": "belerick",
+            "winRate": 0.50786,
+            "pickRate": 0.015504,
+            "banRate": 0.572627
+          },
+          {
+            "heroSlug": "gloo",
+            "winRate": 0.507554,
+            "pickRate": 0.006966,
+            "banRate": 0.313564
+          },
+          {
+            "heroSlug": "eudora",
+            "winRate": 0.507482,
+            "pickRate": 0.015777,
+            "banRate": 0.304269
+          },
+          {
+            "heroSlug": "kagura",
+            "winRate": 0.507014,
+            "pickRate": 0.009517,
+            "banRate": 0.014372
+          },
+          {
+            "heroSlug": "yve",
+            "winRate": 0.506897,
+            "pickRate": 0.000707,
+            "banRate": 0.000301
+          },
+          {
+            "heroSlug": "moskov",
+            "winRate": 0.506817,
+            "pickRate": 0.010192,
+            "banRate": 0.001706
+          },
+          {
+            "heroSlug": "cecilion",
+            "winRate": 0.505861,
+            "pickRate": 0.00711,
+            "banRate": 0.001589
+          },
+          {
+            "heroSlug": "ixia",
+            "winRate": 0.505594,
+            "pickRate": 0.007615,
+            "banRate": 0.005951
+          },
+          {
+            "heroSlug": "faramis",
+            "winRate": 0.50514,
+            "pickRate": 0.001079,
+            "banRate": 0.003743
+          },
+          {
+            "heroSlug": "nolan",
+            "winRate": 0.504577,
+            "pickRate": 0.019368,
+            "banRate": 0.475771
+          },
+          {
+            "heroSlug": "alice",
+            "winRate": 0.503049,
+            "pickRate": 0.007771,
+            "banRate": 0.076088
+          },
+          {
+            "heroSlug": "brody",
+            "winRate": 0.5029,
+            "pickRate": 0.009663,
+            "banRate": 0.010678
+          },
+          {
+            "heroSlug": "joy",
+            "winRate": 0.502893,
+            "pickRate": 0.003721,
+            "banRate": 0.007819
+          },
+          {
+            "heroSlug": "zetian",
+            "winRate": 0.501675,
+            "pickRate": 0.017378,
+            "banRate": 0.035273
+          },
+          {
+            "heroSlug": "miya",
+            "winRate": 0.500791,
+            "pickRate": 0.013864,
+            "banRate": 0.017998
+          },
+          {
+            "heroSlug": "kaja",
+            "winRate": 0.500648,
+            "pickRate": 0.007959,
+            "banRate": 0.24319
+          },
+          {
+            "heroSlug": "paquito",
+            "winRate": 0.500359,
+            "pickRate": 0.012467,
+            "banRate": 0.079058
+          },
+          {
+            "heroSlug": "beatrix",
+            "winRate": 0.500277,
+            "pickRate": 0.008503,
+            "banRate": 0.004497
+          },
+          {
+            "heroSlug": "terizla",
+            "winRate": 0.500179,
+            "pickRate": 0.003044,
+            "banRate": 0.00088
+          },
+          {
+            "heroSlug": "clint",
+            "winRate": 0.499756,
+            "pickRate": 0.008645,
+            "banRate": 0.004524
+          },
+          {
+            "heroSlug": "leomord",
+            "winRate": 0.499698,
+            "pickRate": 0.00252,
+            "banRate": 0.002044
+          },
+          {
+            "heroSlug": "natalia",
+            "winRate": 0.499506,
+            "pickRate": 0.002588,
+            "banRate": 0.014583
+          },
+          {
+            "heroSlug": "hirara",
+            "winRate": 0.499081,
+            "pickRate": 0.007655,
+            "banRate": 0.825151
+          },
+          {
+            "heroSlug": "badang",
+            "winRate": 0.498885,
+            "pickRate": 0.014327,
+            "banRate": 0.056836
+          },
+          {
+            "heroSlug": "akai",
+            "winRate": 0.498796,
+            "pickRate": 0.003293,
+            "banRate": 0.008119
+          },
+          {
+            "heroSlug": "karrie",
+            "winRate": 0.498251,
+            "pickRate": 0.006454,
+            "banRate": 0.007833
+          },
+          {
+            "heroSlug": "zhuxin",
+            "winRate": 0.497872,
+            "pickRate": 0.002426,
+            "banRate": 0.003903
+          },
+          {
+            "heroSlug": "yin",
+            "winRate": 0.497771,
+            "pickRate": 0.003782,
+            "banRate": 0.006333
+          },
+          {
+            "heroSlug": "sora",
+            "winRate": 0.497564,
+            "pickRate": 0.008522,
+            "banRate": 0.035908
+          },
+          {
+            "heroSlug": "khaleed",
+            "winRate": 0.496445,
+            "pickRate": 0.001361,
+            "banRate": 0.000734
+          },
+          {
+            "heroSlug": "alucard",
+            "winRate": 0.496195,
+            "pickRate": 0.003534,
+            "banRate": 0.001417
+          },
+          {
+            "heroSlug": "angela",
+            "winRate": 0.495011,
+            "pickRate": 0.019342,
+            "banRate": 0.116861
+          },
+          {
+            "heroSlug": "hanzo",
+            "winRate": 0.494683,
+            "pickRate": 0.003716,
+            "banRate": 0.031957
+          },
+          {
+            "heroSlug": "karina",
+            "winRate": 0.494576,
+            "pickRate": 0.009236,
+            "banRate": 0.091676
+          },
+          {
+            "heroSlug": "atlas",
+            "winRate": 0.492629,
+            "pickRate": 0.008222,
+            "banRate": 0.059457
+          },
+          {
+            "heroSlug": "hilda",
+            "winRate": 0.492535,
+            "pickRate": 0.00449,
+            "banRate": 0.063704
+          },
+          {
+            "heroSlug": "julian",
+            "winRate": 0.492344,
+            "pickRate": 0.006036,
+            "banRate": 0.003537
+          },
+          {
+            "heroSlug": "aamon",
+            "winRate": 0.492111,
+            "pickRate": 0.006481,
+            "banRate": 0.014454
+          },
+          {
+            "heroSlug": "vale",
+            "winRate": 0.491924,
+            "pickRate": 0.003216,
+            "banRate": 0.000718
+          },
+          {
+            "heroSlug": "aurora",
+            "winRate": 0.491531,
+            "pickRate": 0.005603,
+            "banRate": 0.001776
+          },
+          {
+            "heroSlug": "uranus",
+            "winRate": 0.491258,
+            "pickRate": 0.002811,
+            "banRate": 0.001781
+          },
+          {
+            "heroSlug": "ruby",
+            "winRate": 0.490445,
+            "pickRate": 0.00371,
+            "banRate": 0.001845
+          },
+          {
+            "heroSlug": "suyou",
+            "winRate": 0.490081,
+            "pickRate": 0.022347,
+            "banRate": 0.046649
+          },
+          {
+            "heroSlug": "xborg",
+            "winRate": 0.48938,
+            "pickRate": 0.004932,
+            "banRate": 0.011119
+          },
+          {
+            "heroSlug": "phoveus",
+            "winRate": 0.486913,
+            "pickRate": 0.002944,
+            "banRate": 0.005757
+          },
+          {
+            "heroSlug": "yu-zhong",
+            "winRate": 0.486427,
+            "pickRate": 0.007725,
+            "banRate": 0.003934
+          },
+          {
+            "heroSlug": "vexana",
+            "winRate": 0.486118,
+            "pickRate": 0.009571,
+            "banRate": 0.004195
+          },
+          {
+            "heroSlug": "thamuz",
+            "winRate": 0.485362,
+            "pickRate": 0.005374,
+            "banRate": 0.005416
+          },
+          {
+            "heroSlug": "lesley",
+            "winRate": 0.484971,
+            "pickRate": 0.021819,
+            "banRate": 0.079487
+          },
+          {
+            "heroSlug": "gusion",
+            "winRate": 0.484758,
+            "pickRate": 0.012498,
+            "banRate": 0.020913
+          },
+          {
+            "heroSlug": "harley",
+            "winRate": 0.484404,
+            "pickRate": 0.00646,
+            "banRate": 0.009664
+          },
+          {
+            "heroSlug": "chip",
+            "winRate": 0.483589,
+            "pickRate": 0.000562,
+            "banRate": 0.002344
+          },
+          {
+            "heroSlug": "layla",
+            "winRate": 0.483463,
+            "pickRate": 0.009003,
+            "banRate": 0.006075
+          },
+          {
+            "heroSlug": "yi-sun-shin",
+            "winRate": 0.483401,
+            "pickRate": 0.011617,
+            "banRate": 0.014799
+          },
+          {
+            "heroSlug": "alpha",
+            "winRate": 0.481661,
+            "pickRate": 0.00749,
+            "banRate": 0.002477
+          },
+          {
+            "heroSlug": "claude",
+            "winRate": 0.481446,
+            "pickRate": 0.009094,
+            "banRate": 0.001551
+          },
+          {
+            "heroSlug": "harith",
+            "winRate": 0.481037,
+            "pickRate": 0.002377,
+            "banRate": 0.000699
+          },
+          {
+            "heroSlug": "hayabusa",
+            "winRate": 0.481026,
+            "pickRate": 0.00815,
+            "banRate": 0.006936
+          },
+          {
+            "heroSlug": "selena",
+            "winRate": 0.47967,
+            "pickRate": 0.013006,
+            "banRate": 0.026217
+          },
+          {
+            "heroSlug": "johnson",
+            "winRate": 0.479426,
+            "pickRate": 0.005963,
+            "banRate": 0.009679
+          },
+          {
+            "heroSlug": "cici",
+            "winRate": 0.479344,
+            "pickRate": 0.005451,
+            "banRate": 0.006666
+          },
+          {
+            "heroSlug": "novaria",
+            "winRate": 0.478224,
+            "pickRate": 0.012094,
+            "banRate": 0.024268
+          },
+          {
+            "heroSlug": "martis",
+            "winRate": 0.477532,
+            "pickRate": 0.004241,
+            "banRate": 0.002187
+          },
+          {
+            "heroSlug": "lylia",
+            "winRate": 0.477361,
+            "pickRate": 0.005529,
+            "banRate": 0.002407
+          },
+          {
+            "heroSlug": "kimmy",
+            "winRate": 0.476675,
+            "pickRate": 0.00727,
+            "banRate": 0.004624
+          },
+          {
+            "heroSlug": "arlott",
+            "winRate": 0.475755,
+            "pickRate": 0.006508,
+            "banRate": 0.012856
+          },
+          {
+            "heroSlug": "hylos",
+            "winRate": 0.47393,
+            "pickRate": 0.002394,
+            "banRate": 0.001236
+          },
+          {
+            "heroSlug": "jawhead",
+            "winRate": 0.471498,
+            "pickRate": 0.002749,
+            "banRate": 0.001914
+          },
+          {
+            "heroSlug": "lapu-lapu",
+            "winRate": 0.470778,
+            "pickRate": 0.004134,
+            "banRate": 0.001287
+          },
+          {
+            "heroSlug": "pharsa",
+            "winRate": 0.467306,
+            "pickRate": 0.00223,
+            "banRate": 0.000542
+          },
+          {
+            "heroSlug": "esmeralda",
+            "winRate": 0.466847,
+            "pickRate": 0.008503,
+            "banRate": 0.016087
+          },
+          {
+            "heroSlug": "roger",
+            "winRate": 0.465767,
+            "pickRate": 0.002206,
+            "banRate": 0.000567
+          },
+          {
+            "heroSlug": "wanwan",
+            "winRate": 0.465433,
+            "pickRate": 0.001925,
+            "banRate": 0.001038
+          },
+          {
+            "heroSlug": "helcurt",
+            "winRate": 0.464734,
+            "pickRate": 0.005176,
+            "banRate": 0.031581
+          },
+          {
+            "heroSlug": "change",
+            "winRate": 0.462427,
+            "pickRate": 0.004051,
+            "banRate": 0.001106
+          },
+          {
+            "heroSlug": "luo-yi",
+            "winRate": 0.461208,
+            "pickRate": 0.001336,
+            "banRate": 0.000409
+          },
+          {
+            "heroSlug": "grock",
+            "winRate": 0.460444,
+            "pickRate": 0.00316,
+            "banRate": 0.005766
+          },
+          {
+            "heroSlug": "nana",
+            "winRate": 0.456287,
+            "pickRate": 0.009485,
+            "banRate": 0.011453
+          },
+          {
+            "heroSlug": "balmond",
+            "winRate": 0.455356,
+            "pickRate": 0.003511,
+            "banRate": 0.001848
+          },
+          {
+            "heroSlug": "baxia",
+            "winRate": 0.454024,
+            "pickRate": 0.000485,
+            "banRate": 0.000848
+          },
+          {
+            "heroSlug": "tigreal",
+            "winRate": 0.452503,
+            "pickRate": 0.01759,
+            "banRate": 0.065617
+          },
+          {
+            "heroSlug": "zilong",
+            "winRate": 0.451587,
+            "pickRate": 0.004051,
+            "banRate": 0.003056
+          },
+          {
+            "heroSlug": "mathilda",
+            "winRate": 0.447561,
+            "pickRate": 0.00301,
+            "banRate": 0.012744
+          },
+          {
+            "heroSlug": "chou",
+            "winRate": 0.443139,
+            "pickRate": 0.010307,
+            "banRate": 0.022394
+          },
+          {
+            "heroSlug": "granger",
+            "winRate": 0.442917,
+            "pickRate": 0.015097,
+            "banRate": 0.013768
+          },
+          {
+            "heroSlug": "gatotkaca",
+            "winRate": 0.442031,
+            "pickRate": 0.003231,
+            "banRate": 0.001321
+          },
+          {
+            "heroSlug": "valentina",
+            "winRate": 0.437447,
+            "pickRate": 0.001621,
+            "banRate": 0.00091
+          },
+          {
+            "heroSlug": "franco",
+            "winRate": 0.426422,
+            "pickRate": 0.009206,
+            "banRate": 0.027969
+          },
+          {
+            "heroSlug": "fanny",
+            "winRate": 0.422309,
+            "pickRate": 0.007817,
+            "banRate": 0.017597
+          },
+          {
+            "heroSlug": "lancelot",
+            "winRate": 0.420467,
+            "pickRate": 0.005137,
+            "banRate": 0.001869
+          }
+        ],
+        "mythical_honor": [
+          {
+            "heroSlug": "masha",
+            "winRate": 0.58548,
+            "pickRate": 0.002916,
+            "banRate": 0.162976
+          },
+          {
+            "heroSlug": "marcel",
+            "winRate": 0.57517,
+            "pickRate": 0.002162,
+            "banRate": 0.261974
+          },
+          {
+            "heroSlug": "argus",
+            "winRate": 0.574228,
+            "pickRate": 0.006109,
+            "banRate": 0.013389
+          },
+          {
+            "heroSlug": "lolita",
+            "winRate": 0.564374,
+            "pickRate": 0.000779,
+            "banRate": 0.002194
+          },
+          {
+            "heroSlug": "khufra",
+            "winRate": 0.557535,
+            "pickRate": 0.002349,
+            "banRate": 0.020948
+          },
+          {
+            "heroSlug": "rafaela",
+            "winRate": 0.550985,
+            "pickRate": 0.006738,
+            "banRate": 0.098465
+          },
+          {
+            "heroSlug": "minotaur",
+            "winRate": 0.548889,
+            "pickRate": 0.007442,
+            "banRate": 0.091389
+          },
+          {
+            "heroSlug": "floryn",
+            "winRate": 0.543454,
+            "pickRate": 0.00788,
+            "banRate": 0.174043
+          },
+          {
+            "heroSlug": "irithel",
+            "winRate": 0.542412,
+            "pickRate": 0.004302,
+            "banRate": 0.003825
+          },
+          {
+            "heroSlug": "obsidia",
+            "winRate": 0.541433,
+            "pickRate": 0.017844,
+            "banRate": 0.570598
+          },
+          {
+            "heroSlug": "sun",
+            "winRate": 0.540829,
+            "pickRate": 0.018263,
+            "banRate": 0.524048
+          },
+          {
+            "heroSlug": "gloo",
+            "winRate": 0.539097,
+            "pickRate": 0.006049,
+            "banRate": 0.439342
+          },
+          {
+            "heroSlug": "valir",
+            "winRate": 0.538923,
+            "pickRate": 0.012762,
+            "banRate": 0.079328
+          },
+          {
+            "heroSlug": "edith",
+            "winRate": 0.536895,
+            "pickRate": 0.002644,
+            "banRate": 0.001545
+          },
+          {
+            "heroSlug": "carmilla",
+            "winRate": 0.534946,
+            "pickRate": 0.011473,
+            "banRate": 0.147758
+          },
+          {
+            "heroSlug": "zhask",
+            "winRate": 0.533099,
+            "pickRate": 0.003816,
+            "banRate": 0.005705
+          },
+          {
+            "heroSlug": "diggie",
+            "winRate": 0.531369,
+            "pickRate": 0.001628,
+            "banRate": 0.033792
+          },
+          {
+            "heroSlug": "hanabi",
+            "winRate": 0.531284,
+            "pickRate": 0.029055,
+            "banRate": 0.057091
+          },
+          {
+            "heroSlug": "belerick",
+            "winRate": 0.529471,
+            "pickRate": 0.013769,
+            "banRate": 0.618815
+          },
+          {
+            "heroSlug": "bruno",
+            "winRate": 0.529029,
+            "pickRate": 0.005825,
+            "banRate": 0.004576
+          },
+          {
+            "heroSlug": "ling",
+            "winRate": 0.528249,
+            "pickRate": 0.005953,
+            "banRate": 0.007112
+          },
+          {
+            "heroSlug": "aulus",
+            "winRate": 0.528042,
+            "pickRate": 0.003197,
+            "banRate": 0.041929
+          },
+          {
+            "heroSlug": "cyclops",
+            "winRate": 0.527821,
+            "pickRate": 0.008633,
+            "banRate": 0.008877
+          },
+          {
+            "heroSlug": "aldous",
+            "winRate": 0.527792,
+            "pickRate": 0.007061,
+            "banRate": 0.011547
+          },
+          {
+            "heroSlug": "minsitthar",
+            "winRate": 0.527633,
+            "pickRate": 0.006216,
+            "banRate": 0.043207
+          },
+          {
+            "heroSlug": "estes",
+            "winRate": 0.527356,
+            "pickRate": 0.005648,
+            "banRate": 0.624745
+          },
+          {
+            "heroSlug": "gord",
+            "winRate": 0.526703,
+            "pickRate": 0.006377,
+            "banRate": 0.006509
+          },
+          {
+            "heroSlug": "benedetta",
+            "winRate": 0.522801,
+            "pickRate": 0.00405,
+            "banRate": 0.006768
+          },
+          {
+            "heroSlug": "popol-and-kupa",
+            "winRate": 0.522454,
+            "pickRate": 0.003827,
+            "banRate": 0.006451
+          },
+          {
+            "heroSlug": "bane",
+            "winRate": 0.521979,
+            "pickRate": 0.004473,
+            "banRate": 0.003661
+          },
+          {
+            "heroSlug": "lunox",
+            "winRate": 0.521409,
+            "pickRate": 0.004293,
+            "banRate": 0.017877
+          },
+          {
+            "heroSlug": "silvanna",
+            "winRate": 0.521113,
+            "pickRate": 0.012586,
+            "banRate": 0.036688
+          },
+          {
+            "heroSlug": "khaleed",
+            "winRate": 0.520876,
+            "pickRate": 0.001129,
+            "banRate": 0.001175
+          },
+          {
+            "heroSlug": "hilda",
+            "winRate": 0.518564,
+            "pickRate": 0.007413,
+            "banRate": 0.246256
+          },
+          {
+            "heroSlug": "zetian",
+            "winRate": 0.517998,
+            "pickRate": 0.014602,
+            "banRate": 0.064934
+          },
+          {
+            "heroSlug": "barats",
+            "winRate": 0.517686,
+            "pickRate": 0.00446,
+            "banRate": 0.019663
+          },
+          {
+            "heroSlug": "atlas",
+            "winRate": 0.516919,
+            "pickRate": 0.006988,
+            "banRate": 0.073785
+          },
+          {
+            "heroSlug": "natalia",
+            "winRate": 0.516134,
+            "pickRate": 0.004036,
+            "banRate": 0.037878
+          },
+          {
+            "heroSlug": "natan",
+            "winRate": 0.515432,
+            "pickRate": 0.002707,
+            "banRate": 0.001553
+          },
+          {
+            "heroSlug": "kagura",
+            "winRate": 0.515111,
+            "pickRate": 0.00614,
+            "banRate": 0.020091
+          },
+          {
+            "heroSlug": "terizla",
+            "winRate": 0.514731,
+            "pickRate": 0.003424,
+            "banRate": 0.002358
+          },
+          {
+            "heroSlug": "cecilion",
+            "winRate": 0.512915,
+            "pickRate": 0.006479,
+            "banRate": 0.002798
+          },
+          {
+            "heroSlug": "guinevere",
+            "winRate": 0.512104,
+            "pickRate": 0.00889,
+            "banRate": 0.024176
+          },
+          {
+            "heroSlug": "akai",
+            "winRate": 0.511553,
+            "pickRate": 0.003648,
+            "banRate": 0.016533
+          },
+          {
+            "heroSlug": "melissa",
+            "winRate": 0.510198,
+            "pickRate": 0.004331,
+            "banRate": 0.012034
+          },
+          {
+            "heroSlug": "xavier",
+            "winRate": 0.509801,
+            "pickRate": 0.013764,
+            "banRate": 0.016409
+          },
+          {
+            "heroSlug": "saber",
+            "winRate": 0.509139,
+            "pickRate": 0.011193,
+            "banRate": 0.412834
+          },
+          {
+            "heroSlug": "hirara",
+            "winRate": 0.508114,
+            "pickRate": 0.005518,
+            "banRate": 0.63872
+          },
+          {
+            "heroSlug": "eudora",
+            "winRate": 0.506762,
+            "pickRate": 0.017031,
+            "banRate": 0.481368
+          },
+          {
+            "heroSlug": "dyrroth",
+            "winRate": 0.506558,
+            "pickRate": 0.016782,
+            "banRate": 0.023271
+          },
+          {
+            "heroSlug": "yve",
+            "winRate": 0.505421,
+            "pickRate": 0.000299,
+            "banRate": 0.000469
+          },
+          {
+            "heroSlug": "xborg",
+            "winRate": 0.505224,
+            "pickRate": 0.005761,
+            "banRate": 0.03252
+          },
+          {
+            "heroSlug": "kadita",
+            "winRate": 0.505092,
+            "pickRate": 0.007686,
+            "banRate": 0.038095
+          },
+          {
+            "heroSlug": "lukas",
+            "winRate": 0.504476,
+            "pickRate": 0.004756,
+            "banRate": 0.104161
+          },
+          {
+            "heroSlug": "uranus",
+            "winRate": 0.503261,
+            "pickRate": 0.002814,
+            "banRate": 0.004073
+          },
+          {
+            "heroSlug": "badang",
+            "winRate": 0.503134,
+            "pickRate": 0.012509,
+            "banRate": 0.035275
+          },
+          {
+            "heroSlug": "hanzo",
+            "winRate": 0.502237,
+            "pickRate": 0.003862,
+            "banRate": 0.061175
+          },
+          {
+            "heroSlug": "freya",
+            "winRate": 0.502118,
+            "pickRate": 0.010273,
+            "banRate": 0.122869
+          },
+          {
+            "heroSlug": "vale",
+            "winRate": 0.501013,
+            "pickRate": 0.005863,
+            "banRate": 0.002366
+          },
+          {
+            "heroSlug": "kaja",
+            "winRate": 0.500344,
+            "pickRate": 0.004314,
+            "banRate": 0.105619
+          },
+          {
+            "heroSlug": "brody",
+            "winRate": 0.500338,
+            "pickRate": 0.006882,
+            "banRate": 0.017819
+          },
+          {
+            "heroSlug": "miya",
+            "winRate": 0.499562,
+            "pickRate": 0.022823,
+            "banRate": 0.044999
+          },
+          {
+            "heroSlug": "fredrinn",
+            "winRate": 0.499429,
+            "pickRate": 0.004724,
+            "banRate": 0.019955
+          },
+          {
+            "heroSlug": "angela",
+            "winRate": 0.498905,
+            "pickRate": 0.01726,
+            "banRate": 0.169501
+          },
+          {
+            "heroSlug": "johnson",
+            "winRate": 0.498818,
+            "pickRate": 0.009822,
+            "banRate": 0.031329
+          },
+          {
+            "heroSlug": "kalea",
+            "winRate": 0.498735,
+            "pickRate": 0.00488,
+            "banRate": 0.0269
+          },
+          {
+            "heroSlug": "leomord",
+            "winRate": 0.498612,
+            "pickRate": 0.001987,
+            "banRate": 0.00671
+          },
+          {
+            "heroSlug": "lylia",
+            "winRate": 0.498432,
+            "pickRate": 0.005057,
+            "banRate": 0.006075
+          },
+          {
+            "heroSlug": "clint",
+            "winRate": 0.49821,
+            "pickRate": 0.006564,
+            "banRate": 0.009262
+          },
+          {
+            "heroSlug": "nolan",
+            "winRate": 0.49816,
+            "pickRate": 0.015645,
+            "banRate": 0.350176
+          },
+          {
+            "heroSlug": "odette",
+            "winRate": 0.497048,
+            "pickRate": 0.005817,
+            "banRate": 0.002709
+          },
+          {
+            "heroSlug": "ixia",
+            "winRate": 0.496958,
+            "pickRate": 0.009172,
+            "banRate": 0.013427
+          },
+          {
+            "heroSlug": "paquito",
+            "winRate": 0.496906,
+            "pickRate": 0.009803,
+            "banRate": 0.103683
+          },
+          {
+            "heroSlug": "karrie",
+            "winRate": 0.49656,
+            "pickRate": 0.00614,
+            "banRate": 0.011964
+          },
+          {
+            "heroSlug": "alice",
+            "winRate": 0.496301,
+            "pickRate": 0.006512,
+            "banRate": 0.18658
+          },
+          {
+            "heroSlug": "hylos",
+            "winRate": 0.496053,
+            "pickRate": 0.003009,
+            "banRate": 0.002805
+          },
+          {
+            "heroSlug": "ruby",
+            "winRate": 0.495899,
+            "pickRate": 0.002888,
+            "banRate": 0.005545
+          },
+          {
+            "heroSlug": "karina",
+            "winRate": 0.495577,
+            "pickRate": 0.011267,
+            "banRate": 0.119261
+          },
+          {
+            "heroSlug": "julian",
+            "winRate": 0.495448,
+            "pickRate": 0.008117,
+            "banRate": 0.010728
+          },
+          {
+            "heroSlug": "yin",
+            "winRate": 0.494375,
+            "pickRate": 0.006682,
+            "banRate": 0.020579
+          },
+          {
+            "heroSlug": "vexana",
+            "winRate": 0.493887,
+            "pickRate": 0.0145,
+            "banRate": 0.012236
+          },
+          {
+            "heroSlug": "layla",
+            "winRate": 0.493649,
+            "pickRate": 0.017239,
+            "banRate": 0.016856
+          },
+          {
+            "heroSlug": "moskov",
+            "winRate": 0.493616,
+            "pickRate": 0.007652,
+            "banRate": 0.002829
+          },
+          {
+            "heroSlug": "roger",
+            "winRate": 0.493586,
+            "pickRate": 0.002709,
+            "banRate": 0.001039
+          },
+          {
+            "heroSlug": "sora",
+            "winRate": 0.493569,
+            "pickRate": 0.005992,
+            "banRate": 0.074676
+          },
+          {
+            "heroSlug": "cici",
+            "winRate": 0.493459,
+            "pickRate": 0.005287,
+            "banRate": 0.017298
+          },
+          {
+            "heroSlug": "suyou",
+            "winRate": 0.492611,
+            "pickRate": 0.015649,
+            "banRate": 0.039674
+          },
+          {
+            "heroSlug": "alpha",
+            "winRate": 0.49257,
+            "pickRate": 0.014196,
+            "banRate": 0.00928
+          },
+          {
+            "heroSlug": "aamon",
+            "winRate": 0.492316,
+            "pickRate": 0.009678,
+            "banRate": 0.046319
+          },
+          {
+            "heroSlug": "alucard",
+            "winRate": 0.491946,
+            "pickRate": 0.004914,
+            "banRate": 0.003238
+          },
+          {
+            "heroSlug": "aurora",
+            "winRate": 0.491203,
+            "pickRate": 0.007406,
+            "banRate": 0.005011
+          },
+          {
+            "heroSlug": "faramis",
+            "winRate": 0.491041,
+            "pickRate": 0.000636,
+            "banRate": 0.003888
+          },
+          {
+            "heroSlug": "beatrix",
+            "winRate": 0.490794,
+            "pickRate": 0.006,
+            "banRate": 0.004814
+          },
+          {
+            "heroSlug": "novaria",
+            "winRate": 0.489329,
+            "pickRate": 0.014276,
+            "banRate": 0.063312
+          },
+          {
+            "heroSlug": "selena",
+            "winRate": 0.489317,
+            "pickRate": 0.011339,
+            "banRate": 0.040711
+          },
+          {
+            "heroSlug": "thamuz",
+            "winRate": 0.488279,
+            "pickRate": 0.008682,
+            "banRate": 0.018127
+          },
+          {
+            "heroSlug": "claude",
+            "winRate": 0.488258,
+            "pickRate": 0.006954,
+            "banRate": 0.002943
+          },
+          {
+            "heroSlug": "joy",
+            "winRate": 0.487964,
+            "pickRate": 0.001831,
+            "banRate": 0.006118
+          },
+          {
+            "heroSlug": "yi-sun-shin",
+            "winRate": 0.487523,
+            "pickRate": 0.008534,
+            "banRate": 0.022067
+          },
+          {
+            "heroSlug": "yu-zhong",
+            "winRate": 0.487378,
+            "pickRate": 0.006076,
+            "banRate": 0.010092
+          },
+          {
+            "heroSlug": "gusion",
+            "winRate": 0.484842,
+            "pickRate": 0.014537,
+            "banRate": 0.047526
+          },
+          {
+            "heroSlug": "phoveus",
+            "winRate": 0.483378,
+            "pickRate": 0.002484,
+            "banRate": 0.015773
+          },
+          {
+            "heroSlug": "change",
+            "winRate": 0.482922,
+            "pickRate": 0.006853,
+            "banRate": 0.003533
+          },
+          {
+            "heroSlug": "lapu-lapu",
+            "winRate": 0.482768,
+            "pickRate": 0.003344,
+            "banRate": 0.003746
+          },
+          {
+            "heroSlug": "jawhead",
+            "winRate": 0.48233,
+            "pickRate": 0.004344,
+            "banRate": 0.005679
+          },
+          {
+            "heroSlug": "lesley",
+            "winRate": 0.482015,
+            "pickRate": 0.02303,
+            "banRate": 0.159968
+          },
+          {
+            "heroSlug": "zhuxin",
+            "winRate": 0.480768,
+            "pickRate": 0.000922,
+            "banRate": 0.002938
+          },
+          {
+            "heroSlug": "harley",
+            "winRate": 0.480291,
+            "pickRate": 0.009374,
+            "banRate": 0.033143
+          },
+          {
+            "heroSlug": "hayabusa",
+            "winRate": 0.479769,
+            "pickRate": 0.008192,
+            "banRate": 0.017298
+          },
+          {
+            "heroSlug": "esmeralda",
+            "winRate": 0.479452,
+            "pickRate": 0.007919,
+            "banRate": 0.033264
+          },
+          {
+            "heroSlug": "helcurt",
+            "winRate": 0.478679,
+            "pickRate": 0.008148,
+            "banRate": 0.073529
+          },
+          {
+            "heroSlug": "wanwan",
+            "winRate": 0.478175,
+            "pickRate": 0.001632,
+            "banRate": 0.00212
+          },
+          {
+            "heroSlug": "kimmy",
+            "winRate": 0.475609,
+            "pickRate": 0.006886,
+            "banRate": 0.006909
+          },
+          {
+            "heroSlug": "chip",
+            "winRate": 0.473947,
+            "pickRate": 0.000351,
+            "banRate": 0.00219
+          },
+          {
+            "heroSlug": "martis",
+            "winRate": 0.472264,
+            "pickRate": 0.005591,
+            "banRate": 0.005558
+          },
+          {
+            "heroSlug": "grock",
+            "winRate": 0.470033,
+            "pickRate": 0.004021,
+            "banRate": 0.011711
+          },
+          {
+            "heroSlug": "arlott",
+            "winRate": 0.469429,
+            "pickRate": 0.00495,
+            "banRate": 0.01193
+          },
+          {
+            "heroSlug": "nana",
+            "winRate": 0.468585,
+            "pickRate": 0.017578,
+            "banRate": 0.036924
+          },
+          {
+            "heroSlug": "balmond",
+            "winRate": 0.468108,
+            "pickRate": 0.006654,
+            "banRate": 0.003797
+          },
+          {
+            "heroSlug": "pharsa",
+            "winRate": 0.467109,
+            "pickRate": 0.002819,
+            "banRate": 0.001613
+          },
+          {
+            "heroSlug": "luo-yi",
+            "winRate": 0.466987,
+            "pickRate": 0.00153,
+            "banRate": 0.000929
+          },
+          {
+            "heroSlug": "harith",
+            "winRate": 0.463557,
+            "pickRate": 0.001267,
+            "banRate": 0.000765
+          },
+          {
+            "heroSlug": "zilong",
+            "winRate": 0.461401,
+            "pickRate": 0.007908,
+            "banRate": 0.004881
+          },
+          {
+            "heroSlug": "mathilda",
+            "winRate": 0.458791,
+            "pickRate": 0.001717,
+            "banRate": 0.007422
+          },
+          {
+            "heroSlug": "tigreal",
+            "winRate": 0.45691,
+            "pickRate": 0.024731,
+            "banRate": 0.143859
+          },
+          {
+            "heroSlug": "baxia",
+            "winRate": 0.453157,
+            "pickRate": 0.000425,
+            "banRate": 0.001069
+          },
+          {
+            "heroSlug": "chou",
+            "winRate": 0.44845,
+            "pickRate": 0.011232,
+            "banRate": 0.042096
+          },
+          {
+            "heroSlug": "gatotkaca",
+            "winRate": 0.443574,
+            "pickRate": 0.00584,
+            "banRate": 0.003363
+          },
+          {
+            "heroSlug": "franco",
+            "winRate": 0.436269,
+            "pickRate": 0.012974,
+            "banRate": 0.051511
+          },
+          {
+            "heroSlug": "lancelot",
+            "winRate": 0.431804,
+            "pickRate": 0.004929,
+            "banRate": 0.004468
+          },
+          {
+            "heroSlug": "valentina",
+            "winRate": 0.427215,
+            "pickRate": 0.00078,
+            "banRate": 0.000892
+          },
+          {
+            "heroSlug": "fanny",
+            "winRate": 0.416842,
+            "pickRate": 0.006346,
+            "banRate": 0.020312
+          },
+          {
+            "heroSlug": "granger",
+            "winRate": 0.413594,
+            "pickRate": 0.013302,
+            "banRate": 0.021464
+          }
+        ],
+        "mythic": [
+          {
+            "heroSlug": "argus",
+            "winRate": 0.580654,
+            "pickRate": 0.006312,
+            "banRate": 0.01782
+          },
+          {
+            "heroSlug": "masha",
+            "winRate": 0.576287,
+            "pickRate": 0.001918,
+            "banRate": 0.068312
+          },
+          {
+            "heroSlug": "marcel",
+            "winRate": 0.570415,
+            "pickRate": 0.001519,
+            "banRate": 0.124338
+          },
+          {
+            "heroSlug": "lolita",
+            "winRate": 0.562573,
+            "pickRate": 0.000674,
+            "banRate": 0.002556
+          },
+          {
+            "heroSlug": "sun",
+            "winRate": 0.555844,
+            "pickRate": 0.019334,
+            "banRate": 0.485953
+          },
+          {
+            "heroSlug": "khufra",
+            "winRate": 0.552405,
+            "pickRate": 0.001568,
+            "banRate": 0.006272
+          },
+          {
+            "heroSlug": "minotaur",
+            "winRate": 0.550796,
+            "pickRate": 0.005519,
+            "banRate": 0.09731
+          },
+          {
+            "heroSlug": "rafaela",
+            "winRate": 0.549766,
+            "pickRate": 0.006409,
+            "banRate": 0.097748
+          },
+          {
+            "heroSlug": "gloo",
+            "winRate": 0.548073,
+            "pickRate": 0.00546,
+            "banRate": 0.423478
+          },
+          {
+            "heroSlug": "belerick",
+            "winRate": 0.544496,
+            "pickRate": 0.013671,
+            "banRate": 0.597679
+          },
+          {
+            "heroSlug": "hanabi",
+            "winRate": 0.544329,
+            "pickRate": 0.034139,
+            "banRate": 0.082891
+          },
+          {
+            "heroSlug": "hilda",
+            "winRate": 0.543933,
+            "pickRate": 0.007364,
+            "banRate": 0.388546
+          },
+          {
+            "heroSlug": "carmilla",
+            "winRate": 0.541589,
+            "pickRate": 0.00859,
+            "banRate": 0.0821
+          },
+          {
+            "heroSlug": "valir",
+            "winRate": 0.540064,
+            "pickRate": 0.013667,
+            "banRate": 0.085285
+          },
+          {
+            "heroSlug": "edith",
+            "winRate": 0.538432,
+            "pickRate": 0.002545,
+            "banRate": 0.001903
+          },
+          {
+            "heroSlug": "floryn",
+            "winRate": 0.536689,
+            "pickRate": 0.006712,
+            "banRate": 0.175589
+          },
+          {
+            "heroSlug": "aldous",
+            "winRate": 0.536446,
+            "pickRate": 0.008044,
+            "banRate": 0.015923
+          },
+          {
+            "heroSlug": "obsidia",
+            "winRate": 0.535241,
+            "pickRate": 0.01536,
+            "banRate": 0.482793
+          },
+          {
+            "heroSlug": "irithel",
+            "winRate": 0.5345,
+            "pickRate": 0.003865,
+            "banRate": 0.005603
+          },
+          {
+            "heroSlug": "zhask",
+            "winRate": 0.533979,
+            "pickRate": 0.004295,
+            "banRate": 0.008573
+          },
+          {
+            "heroSlug": "minsitthar",
+            "winRate": 0.53335,
+            "pickRate": 0.006076,
+            "banRate": 0.040185
+          },
+          {
+            "heroSlug": "estes",
+            "winRate": 0.533039,
+            "pickRate": 0.005083,
+            "banRate": 0.699307
+          },
+          {
+            "heroSlug": "silvanna",
+            "winRate": 0.531504,
+            "pickRate": 0.015577,
+            "banRate": 0.059488
+          },
+          {
+            "heroSlug": "cyclops",
+            "winRate": 0.530218,
+            "pickRate": 0.008939,
+            "banRate": 0.011838
+          },
+          {
+            "heroSlug": "popol-and-kupa",
+            "winRate": 0.529646,
+            "pickRate": 0.004121,
+            "banRate": 0.007736
+          },
+          {
+            "heroSlug": "atlas",
+            "winRate": 0.528736,
+            "pickRate": 0.005256,
+            "banRate": 0.065863
+          },
+          {
+            "heroSlug": "gord",
+            "winRate": 0.527955,
+            "pickRate": 0.007298,
+            "banRate": 0.011058
+          },
+          {
+            "heroSlug": "bane",
+            "winRate": 0.527297,
+            "pickRate": 0.004446,
+            "banRate": 0.00617
+          },
+          {
+            "heroSlug": "diggie",
+            "winRate": 0.526707,
+            "pickRate": 0.001409,
+            "banRate": 0.02332
+          },
+          {
+            "heroSlug": "bruno",
+            "winRate": 0.524877,
+            "pickRate": 0.004672,
+            "banRate": 0.004394
+          },
+          {
+            "heroSlug": "ling",
+            "winRate": 0.524615,
+            "pickRate": 0.004517,
+            "banRate": 0.007076
+          },
+          {
+            "heroSlug": "khaleed",
+            "winRate": 0.523604,
+            "pickRate": 0.00099,
+            "banRate": 0.001413
+          },
+          {
+            "heroSlug": "aulus",
+            "winRate": 0.521788,
+            "pickRate": 0.002708,
+            "banRate": 0.029518
+          },
+          {
+            "heroSlug": "lunox",
+            "winRate": 0.521348,
+            "pickRate": 0.002998,
+            "banRate": 0.018922
+          },
+          {
+            "heroSlug": "zetian",
+            "winRate": 0.520015,
+            "pickRate": 0.012017,
+            "banRate": 0.074681
+          },
+          {
+            "heroSlug": "terizla",
+            "winRate": 0.519292,
+            "pickRate": 0.003302,
+            "banRate": 0.003266
+          },
+          {
+            "heroSlug": "barats",
+            "winRate": 0.518849,
+            "pickRate": 0.003993,
+            "banRate": 0.014546
+          },
+          {
+            "heroSlug": "natalia",
+            "winRate": 0.518096,
+            "pickRate": 0.00438,
+            "banRate": 0.048038
+          },
+          {
+            "heroSlug": "benedetta",
+            "winRate": 0.515839,
+            "pickRate": 0.003232,
+            "banRate": 0.006607
+          },
+          {
+            "heroSlug": "uranus",
+            "winRate": 0.513354,
+            "pickRate": 0.002694,
+            "banRate": 0.005653
+          },
+          {
+            "heroSlug": "johnson",
+            "winRate": 0.513169,
+            "pickRate": 0.010898,
+            "banRate": 0.037986
+          },
+          {
+            "heroSlug": "akai",
+            "winRate": 0.513112,
+            "pickRate": 0.003475,
+            "banRate": 0.016371
+          },
+          {
+            "heroSlug": "kagura",
+            "winRate": 0.513105,
+            "pickRate": 0.004755,
+            "banRate": 0.014066
+          },
+          {
+            "heroSlug": "eudora",
+            "winRate": 0.511934,
+            "pickRate": 0.017736,
+            "banRate": 0.485168
+          },
+          {
+            "heroSlug": "hylos",
+            "winRate": 0.509604,
+            "pickRate": 0.002959,
+            "banRate": 0.004187
+          },
+          {
+            "heroSlug": "vale",
+            "winRate": 0.509477,
+            "pickRate": 0.007254,
+            "banRate": 0.003713
+          },
+          {
+            "heroSlug": "natan",
+            "winRate": 0.508725,
+            "pickRate": 0.002271,
+            "banRate": 0.002092
+          },
+          {
+            "heroSlug": "saber",
+            "winRate": 0.508363,
+            "pickRate": 0.012706,
+            "banRate": 0.492212
+          },
+          {
+            "heroSlug": "xborg",
+            "winRate": 0.507057,
+            "pickRate": 0.005714,
+            "banRate": 0.038009
+          },
+          {
+            "heroSlug": "guinevere",
+            "winRate": 0.506935,
+            "pickRate": 0.007304,
+            "banRate": 0.027947
+          },
+          {
+            "heroSlug": "angela",
+            "winRate": 0.504587,
+            "pickRate": 0.015062,
+            "banRate": 0.194303
+          },
+          {
+            "heroSlug": "layla",
+            "winRate": 0.504479,
+            "pickRate": 0.021822,
+            "banRate": 0.028657
+          },
+          {
+            "heroSlug": "yin",
+            "winRate": 0.504129,
+            "pickRate": 0.008461,
+            "banRate": 0.032844
+          },
+          {
+            "heroSlug": "hanzo",
+            "winRate": 0.50301,
+            "pickRate": 0.003563,
+            "banRate": 0.064109
+          },
+          {
+            "heroSlug": "roger",
+            "winRate": 0.502915,
+            "pickRate": 0.002628,
+            "banRate": 0.001596
+          },
+          {
+            "heroSlug": "yve",
+            "winRate": 0.502819,
+            "pickRate": 0.000232,
+            "banRate": 0.000613
+          },
+          {
+            "heroSlug": "badang",
+            "winRate": 0.501676,
+            "pickRate": 0.012062,
+            "banRate": 0.025176
+          },
+          {
+            "heroSlug": "julian",
+            "winRate": 0.5013,
+            "pickRate": 0.008781,
+            "banRate": 0.015736
+          },
+          {
+            "heroSlug": "lukas",
+            "winRate": 0.500236,
+            "pickRate": 0.003986,
+            "banRate": 0.075646
+          },
+          {
+            "heroSlug": "ixia",
+            "winRate": 0.499705,
+            "pickRate": 0.009396,
+            "banRate": 0.019523
+          },
+          {
+            "heroSlug": "kalea",
+            "winRate": 0.499559,
+            "pickRate": 0.004257,
+            "banRate": 0.017174
+          },
+          {
+            "heroSlug": "odette",
+            "winRate": 0.499097,
+            "pickRate": 0.00651,
+            "banRate": 0.004279
+          },
+          {
+            "heroSlug": "miya",
+            "winRate": 0.499092,
+            "pickRate": 0.027767,
+            "banRate": 0.063813
+          },
+          {
+            "heroSlug": "brody",
+            "winRate": 0.49854,
+            "pickRate": 0.005279,
+            "banRate": 0.018457
+          },
+          {
+            "heroSlug": "lylia",
+            "winRate": 0.498497,
+            "pickRate": 0.004866,
+            "banRate": 0.008833
+          },
+          {
+            "heroSlug": "vexana",
+            "winRate": 0.498473,
+            "pickRate": 0.017245,
+            "banRate": 0.02004
+          },
+          {
+            "heroSlug": "hirara",
+            "winRate": 0.497657,
+            "pickRate": 0.004366,
+            "banRate": 0.4671
+          },
+          {
+            "heroSlug": "karina",
+            "winRate": 0.497415,
+            "pickRate": 0.011871,
+            "banRate": 0.120492
+          },
+          {
+            "heroSlug": "fredrinn",
+            "winRate": 0.497069,
+            "pickRate": 0.003844,
+            "banRate": 0.027538
+          },
+          {
+            "heroSlug": "kadita",
+            "winRate": 0.497055,
+            "pickRate": 0.00693,
+            "banRate": 0.042867
+          },
+          {
+            "heroSlug": "alice",
+            "winRate": 0.497044,
+            "pickRate": 0.005751,
+            "banRate": 0.236472
+          },
+          {
+            "heroSlug": "alucard",
+            "winRate": 0.496964,
+            "pickRate": 0.005388,
+            "banRate": 0.004788
+          },
+          {
+            "heroSlug": "change",
+            "winRate": 0.496836,
+            "pickRate": 0.00795,
+            "banRate": 0.006078
+          },
+          {
+            "heroSlug": "leomord",
+            "winRate": 0.496221,
+            "pickRate": 0.001628,
+            "banRate": 0.013076
+          },
+          {
+            "heroSlug": "cici",
+            "winRate": 0.496018,
+            "pickRate": 0.005201,
+            "banRate": 0.023535
+          },
+          {
+            "heroSlug": "ruby",
+            "winRate": 0.495876,
+            "pickRate": 0.002528,
+            "banRate": 0.00854
+          },
+          {
+            "heroSlug": "aamon",
+            "winRate": 0.495525,
+            "pickRate": 0.010546,
+            "banRate": 0.071025
+          },
+          {
+            "heroSlug": "freya",
+            "winRate": 0.495137,
+            "pickRate": 0.010305,
+            "banRate": 0.135656
+          },
+          {
+            "heroSlug": "cecilion",
+            "winRate": 0.494787,
+            "pickRate": 0.005821,
+            "banRate": 0.002832
+          },
+          {
+            "heroSlug": "xavier",
+            "winRate": 0.494126,
+            "pickRate": 0.010954,
+            "banRate": 0.011951
+          },
+          {
+            "heroSlug": "aurora",
+            "winRate": 0.493951,
+            "pickRate": 0.00821,
+            "banRate": 0.007668
+          },
+          {
+            "heroSlug": "thamuz",
+            "winRate": 0.493056,
+            "pickRate": 0.011081,
+            "banRate": 0.033508
+          },
+          {
+            "heroSlug": "suyou",
+            "winRate": 0.492208,
+            "pickRate": 0.012887,
+            "banRate": 0.033051
+          },
+          {
+            "heroSlug": "sora",
+            "winRate": 0.489946,
+            "pickRate": 0.004837,
+            "banRate": 0.087239
+          },
+          {
+            "heroSlug": "novaria",
+            "winRate": 0.489369,
+            "pickRate": 0.013527,
+            "banRate": 0.082009
+          },
+          {
+            "heroSlug": "nolan",
+            "winRate": 0.489319,
+            "pickRate": 0.014468,
+            "banRate": 0.292967
+          },
+          {
+            "heroSlug": "kaja",
+            "winRate": 0.488924,
+            "pickRate": 0.003103,
+            "banRate": 0.059531
+          },
+          {
+            "heroSlug": "lapu-lapu",
+            "winRate": 0.488869,
+            "pickRate": 0.002861,
+            "banRate": 0.006322
+          },
+          {
+            "heroSlug": "beatrix",
+            "winRate": 0.488501,
+            "pickRate": 0.004797,
+            "banRate": 0.006011
+          },
+          {
+            "heroSlug": "paquito",
+            "winRate": 0.488335,
+            "pickRate": 0.009011,
+            "banRate": 0.09687
+          },
+          {
+            "heroSlug": "jawhead",
+            "winRate": 0.488145,
+            "pickRate": 0.005232,
+            "banRate": 0.00878
+          },
+          {
+            "heroSlug": "karrie",
+            "winRate": 0.488048,
+            "pickRate": 0.005822,
+            "banRate": 0.014705
+          },
+          {
+            "heroSlug": "alpha",
+            "winRate": 0.488002,
+            "pickRate": 0.016768,
+            "banRate": 0.012173
+          },
+          {
+            "heroSlug": "melissa",
+            "winRate": 0.487799,
+            "pickRate": 0.003917,
+            "banRate": 0.013116
+          },
+          {
+            "heroSlug": "selena",
+            "winRate": 0.486657,
+            "pickRate": 0.009926,
+            "banRate": 0.044165
+          },
+          {
+            "heroSlug": "clint",
+            "winRate": 0.486641,
+            "pickRate": 0.005534,
+            "banRate": 0.010181
+          },
+          {
+            "heroSlug": "helcurt",
+            "winRate": 0.48654,
+            "pickRate": 0.009469,
+            "banRate": 0.09317
+          },
+          {
+            "heroSlug": "zhuxin",
+            "winRate": 0.482249,
+            "pickRate": 0.000646,
+            "banRate": 0.003019
+          },
+          {
+            "heroSlug": "esmeralda",
+            "winRate": 0.481811,
+            "pickRate": 0.006934,
+            "banRate": 0.03869
+          },
+          {
+            "heroSlug": "gusion",
+            "winRate": 0.4816,
+            "pickRate": 0.014429,
+            "banRate": 0.049119
+          },
+          {
+            "heroSlug": "baxia",
+            "winRate": 0.481059,
+            "pickRate": 0.000431,
+            "banRate": 0.001195
+          },
+          {
+            "heroSlug": "dyrroth",
+            "winRate": 0.480801,
+            "pickRate": 0.018924,
+            "banRate": 0.024223
+          },
+          {
+            "heroSlug": "claude",
+            "winRate": 0.480517,
+            "pickRate": 0.005824,
+            "banRate": 0.004028
+          },
+          {
+            "heroSlug": "phoveus",
+            "winRate": 0.479951,
+            "pickRate": 0.002246,
+            "banRate": 0.023892
+          },
+          {
+            "heroSlug": "yi-sun-shin",
+            "winRate": 0.479851,
+            "pickRate": 0.007356,
+            "banRate": 0.025263
+          },
+          {
+            "heroSlug": "grock",
+            "winRate": 0.479592,
+            "pickRate": 0.004126,
+            "banRate": 0.012148
+          },
+          {
+            "heroSlug": "nana",
+            "winRate": 0.478764,
+            "pickRate": 0.021752,
+            "banRate": 0.061831
+          },
+          {
+            "heroSlug": "harley",
+            "winRate": 0.478556,
+            "pickRate": 0.010864,
+            "banRate": 0.056487
+          },
+          {
+            "heroSlug": "balmond",
+            "winRate": 0.478386,
+            "pickRate": 0.008572,
+            "banRate": 0.006116
+          },
+          {
+            "heroSlug": "moskov",
+            "winRate": 0.477727,
+            "pickRate": 0.007022,
+            "banRate": 0.00394
+          },
+          {
+            "heroSlug": "luo-yi",
+            "winRate": 0.476286,
+            "pickRate": 0.00153,
+            "banRate": 0.001227
+          },
+          {
+            "heroSlug": "wanwan",
+            "winRate": 0.476172,
+            "pickRate": 0.001259,
+            "banRate": 0.002576
+          },
+          {
+            "heroSlug": "lesley",
+            "winRate": 0.475976,
+            "pickRate": 0.022319,
+            "banRate": 0.196725
+          },
+          {
+            "heroSlug": "yu-zhong",
+            "winRate": 0.475551,
+            "pickRate": 0.005258,
+            "banRate": 0.014942
+          },
+          {
+            "heroSlug": "faramis",
+            "winRate": 0.474569,
+            "pickRate": 0.000459,
+            "banRate": 0.003132
+          },
+          {
+            "heroSlug": "hayabusa",
+            "winRate": 0.474147,
+            "pickRate": 0.007583,
+            "banRate": 0.023758
+          },
+          {
+            "heroSlug": "martis",
+            "winRate": 0.473653,
+            "pickRate": 0.006089,
+            "banRate": 0.006549
+          },
+          {
+            "heroSlug": "zilong",
+            "winRate": 0.472386,
+            "pickRate": 0.011223,
+            "banRate": 0.007669
+          },
+          {
+            "heroSlug": "joy",
+            "winRate": 0.470832,
+            "pickRate": 0.001262,
+            "banRate": 0.005017
+          },
+          {
+            "heroSlug": "pharsa",
+            "winRate": 0.470218,
+            "pickRate": 0.003466,
+            "banRate": 0.002983
+          },
+          {
+            "heroSlug": "kimmy",
+            "winRate": 0.470044,
+            "pickRate": 0.006673,
+            "banRate": 0.008494
+          },
+          {
+            "heroSlug": "chip",
+            "winRate": 0.460664,
+            "pickRate": 0.000289,
+            "banRate": 0.002418
+          },
+          {
+            "heroSlug": "arlott",
+            "winRate": 0.458682,
+            "pickRate": 0.004166,
+            "banRate": 0.01008
+          },
+          {
+            "heroSlug": "mathilda",
+            "winRate": 0.456656,
+            "pickRate": 0.001348,
+            "banRate": 0.005042
+          },
+          {
+            "heroSlug": "harith",
+            "winRate": 0.455334,
+            "pickRate": 0.000971,
+            "banRate": 0.000822
+          },
+          {
+            "heroSlug": "tigreal",
+            "winRate": 0.453408,
+            "pickRate": 0.024802,
+            "banRate": 0.142184
+          },
+          {
+            "heroSlug": "gatotkaca",
+            "winRate": 0.453295,
+            "pickRate": 0.00794,
+            "banRate": 0.005815
+          },
+          {
+            "heroSlug": "chou",
+            "winRate": 0.448054,
+            "pickRate": 0.012141,
+            "banRate": 0.048271
+          },
+          {
+            "heroSlug": "franco",
+            "winRate": 0.438327,
+            "pickRate": 0.015197,
+            "banRate": 0.057743
+          },
+          {
+            "heroSlug": "lancelot",
+            "winRate": 0.427412,
+            "pickRate": 0.004666,
+            "banRate": 0.006898
+          },
+          {
+            "heroSlug": "valentina",
+            "winRate": 0.416942,
+            "pickRate": 0.000546,
+            "banRate": 0.000975
+          },
+          {
+            "heroSlug": "fanny",
+            "winRate": 0.416204,
+            "pickRate": 0.005911,
+            "banRate": 0.025037
+          },
+          {
+            "heroSlug": "granger",
+            "winRate": 0.41236,
+            "pickRate": 0.013577,
+            "banRate": 0.034303
+          }
+        ],
+        "all_rank": [
+          {
+            "heroSlug": "masha",
+            "winRate": 0.589424,
+            "pickRate": 0.004387,
+            "banRate": 0.382395
+          },
+          {
+            "heroSlug": "argus",
+            "winRate": 0.572587,
+            "pickRate": 0.006327,
+            "banRate": 0.013515
+          },
+          {
+            "heroSlug": "marcel",
+            "winRate": 0.566633,
+            "pickRate": 0.002572,
+            "banRate": 0.454114
+          },
+          {
+            "heroSlug": "khufra",
+            "winRate": 0.554821,
+            "pickRate": 0.00409,
+            "banRate": 0.035021
+          },
+          {
+            "heroSlug": "diggie",
+            "winRate": 0.551874,
+            "pickRate": 0.002124,
+            "banRate": 0.046276
+          },
+          {
+            "heroSlug": "lolita",
+            "winRate": 0.546834,
+            "pickRate": 0.000776,
+            "banRate": 0.002163
+          },
+          {
+            "heroSlug": "bruno",
+            "winRate": 0.543986,
+            "pickRate": 0.009281,
+            "banRate": 0.010519
+          },
+          {
+            "heroSlug": "floryn",
+            "winRate": 0.543435,
+            "pickRate": 0.010374,
+            "banRate": 0.158035
+          },
+          {
+            "heroSlug": "minotaur",
+            "winRate": 0.542753,
+            "pickRate": 0.009224,
+            "banRate": 0.095288
+          },
+          {
+            "heroSlug": "rafaela",
+            "winRate": 0.538743,
+            "pickRate": 0.006871,
+            "banRate": 0.075857
+          },
+          {
+            "heroSlug": "sun",
+            "winRate": 0.536029,
+            "pickRate": 0.016316,
+            "banRate": 0.547155
+          },
+          {
+            "heroSlug": "valir",
+            "winRate": 0.534866,
+            "pickRate": 0.012999,
+            "banRate": 0.066524
+          },
+          {
+            "heroSlug": "aulus",
+            "winRate": 0.534262,
+            "pickRate": 0.004142,
+            "banRate": 0.048612
+          },
+          {
+            "heroSlug": "irithel",
+            "winRate": 0.533316,
+            "pickRate": 0.00451,
+            "banRate": 0.003154
+          },
+          {
+            "heroSlug": "hanabi",
+            "winRate": 0.530694,
+            "pickRate": 0.024237,
+            "banRate": 0.042397
+          },
+          {
+            "heroSlug": "edith",
+            "winRate": 0.529128,
+            "pickRate": 0.002392,
+            "banRate": 0.001148
+          },
+          {
+            "heroSlug": "obsidia",
+            "winRate": 0.528461,
+            "pickRate": 0.018769,
+            "banRate": 0.576571
+          },
+          {
+            "heroSlug": "aldous",
+            "winRate": 0.528027,
+            "pickRate": 0.005647,
+            "banRate": 0.008338
+          },
+          {
+            "heroSlug": "estes",
+            "winRate": 0.527659,
+            "pickRate": 0.005724,
+            "banRate": 0.479941
+          },
+          {
+            "heroSlug": "minsitthar",
+            "winRate": 0.527576,
+            "pickRate": 0.005971,
+            "banRate": 0.032372
+          },
+          {
+            "heroSlug": "carmilla",
+            "winRate": 0.525977,
+            "pickRate": 0.012582,
+            "banRate": 0.242839
+          },
+          {
+            "heroSlug": "zhask",
+            "winRate": 0.525256,
+            "pickRate": 0.003267,
+            "banRate": 0.004652
+          },
+          {
+            "heroSlug": "gord",
+            "winRate": 0.522783,
+            "pickRate": 0.005507,
+            "banRate": 0.005989
+          },
+          {
+            "heroSlug": "bane",
+            "winRate": 0.522059,
+            "pickRate": 0.004229,
+            "banRate": 0.003843
+          },
+          {
+            "heroSlug": "belerick",
+            "winRate": 0.521819,
+            "pickRate": 0.015165,
+            "banRate": 0.556983
+          },
+          {
+            "heroSlug": "xavier",
+            "winRate": 0.520098,
+            "pickRate": 0.018761,
+            "banRate": 0.024273
+          },
+          {
+            "heroSlug": "lunox",
+            "winRate": 0.52004,
+            "pickRate": 0.006619,
+            "banRate": 0.019974
+          },
+          {
+            "heroSlug": "cyclops",
+            "winRate": 0.520037,
+            "pickRate": 0.007723,
+            "banRate": 0.007261
+          },
+          {
+            "heroSlug": "gloo",
+            "winRate": 0.520013,
+            "pickRate": 0.006286,
+            "banRate": 0.335289
+          },
+          {
+            "heroSlug": "freya",
+            "winRate": 0.519618,
+            "pickRate": 0.012825,
+            "banRate": 0.166823
+          },
+          {
+            "heroSlug": "barats",
+            "winRate": 0.519592,
+            "pickRate": 0.005158,
+            "banRate": 0.017902
+          },
+          {
+            "heroSlug": "silvanna",
+            "winRate": 0.519491,
+            "pickRate": 0.010105,
+            "banRate": 0.02582
+          },
+          {
+            "heroSlug": "popol-and-kupa",
+            "winRate": 0.519291,
+            "pickRate": 0.003411,
+            "banRate": 0.005171
+          },
+          {
+            "heroSlug": "ling",
+            "winRate": 0.518641,
+            "pickRate": 0.007419,
+            "banRate": 0.007562
+          },
+          {
+            "heroSlug": "kalea",
+            "winRate": 0.518117,
+            "pickRate": 0.006632,
+            "banRate": 0.092853
+          },
+          {
+            "heroSlug": "saber",
+            "winRate": 0.517677,
+            "pickRate": 0.011081,
+            "banRate": 0.298995
+          },
+          {
+            "heroSlug": "benedetta",
+            "winRate": 0.51593,
+            "pickRate": 0.004207,
+            "banRate": 0.004561
+          },
+          {
+            "heroSlug": "fredrinn",
+            "winRate": 0.515319,
+            "pickRate": 0.005536,
+            "banRate": 0.018603
+          },
+          {
+            "heroSlug": "hilda",
+            "winRate": 0.51482,
+            "pickRate": 0.005621,
+            "banRate": 0.166632
+          },
+          {
+            "heroSlug": "guinevere",
+            "winRate": 0.513616,
+            "pickRate": 0.010994,
+            "banRate": 0.021614
+          },
+          {
+            "heroSlug": "lukas",
+            "winRate": 0.510644,
+            "pickRate": 0.005847,
+            "banRate": 0.110751
+          },
+          {
+            "heroSlug": "natan",
+            "winRate": 0.510547,
+            "pickRate": 0.003209,
+            "banRate": 0.001422
+          },
+          {
+            "heroSlug": "melissa",
+            "winRate": 0.509686,
+            "pickRate": 0.003838,
+            "banRate": 0.007984
+          },
+          {
+            "heroSlug": "natalia",
+            "winRate": 0.509137,
+            "pickRate": 0.003126,
+            "banRate": 0.023839
+          },
+          {
+            "heroSlug": "kagura",
+            "winRate": 0.509076,
+            "pickRate": 0.007634,
+            "banRate": 0.014881
+          },
+          {
+            "heroSlug": "yve",
+            "winRate": 0.507925,
+            "pickRate": 0.000519,
+            "banRate": 0.000445
+          },
+          {
+            "heroSlug": "eudora",
+            "winRate": 0.507054,
+            "pickRate": 0.016493,
+            "banRate": 0.357549
+          },
+          {
+            "heroSlug": "terizla",
+            "winRate": 0.506962,
+            "pickRate": 0.003167,
+            "banRate": 0.001854
+          },
+          {
+            "heroSlug": "kadita",
+            "winRate": 0.506888,
+            "pickRate": 0.008151,
+            "banRate": 0.027647
+          },
+          {
+            "heroSlug": "zetian",
+            "winRate": 0.506811,
+            "pickRate": 0.015196,
+            "banRate": 0.046762
+          },
+          {
+            "heroSlug": "khaleed",
+            "winRate": 0.506029,
+            "pickRate": 0.001205,
+            "banRate": 0.000974
+          },
+          {
+            "heroSlug": "cecilion",
+            "winRate": 0.504525,
+            "pickRate": 0.006737,
+            "banRate": 0.002236
+          },
+          {
+            "heroSlug": "akai",
+            "winRate": 0.503976,
+            "pickRate": 0.003306,
+            "banRate": 0.010782
+          },
+          {
+            "heroSlug": "atlas",
+            "winRate": 0.502646,
+            "pickRate": 0.00698,
+            "banRate": 0.059282
+          },
+          {
+            "heroSlug": "odette",
+            "winRate": 0.502559,
+            "pickRate": 0.005538,
+            "banRate": 0.002749
+          },
+          {
+            "heroSlug": "brody",
+            "winRate": 0.502181,
+            "pickRate": 0.007839,
+            "banRate": 0.012614
+          },
+          {
+            "heroSlug": "vale",
+            "winRate": 0.501549,
+            "pickRate": 0.004849,
+            "banRate": 0.002143
+          },
+          {
+            "heroSlug": "ixia",
+            "winRate": 0.501216,
+            "pickRate": 0.008337,
+            "banRate": 0.010266
+          },
+          {
+            "heroSlug": "alice",
+            "winRate": 0.50108,
+            "pickRate": 0.006855,
+            "banRate": 0.126285
+          },
+          {
+            "heroSlug": "hirara",
+            "winRate": 0.501075,
+            "pickRate": 0.006258,
+            "banRate": 0.668953
+          },
+          {
+            "heroSlug": "nolan",
+            "winRate": 0.500676,
+            "pickRate": 0.01707,
+            "banRate": 0.39222
+          },
+          {
+            "heroSlug": "faramis",
+            "winRate": 0.500537,
+            "pickRate": 0.00083,
+            "banRate": 0.003478
+          },
+          {
+            "heroSlug": "leomord",
+            "winRate": 0.499863,
+            "pickRate": 0.002154,
+            "banRate": 0.005993
+          },
+          {
+            "heroSlug": "badang",
+            "winRate": 0.499685,
+            "pickRate": 0.01344,
+            "banRate": 0.044033
+          },
+          {
+            "heroSlug": "joy",
+            "winRate": 0.499571,
+            "pickRate": 0.002742,
+            "banRate": 0.006648
+          },
+          {
+            "heroSlug": "kaja",
+            "winRate": 0.499292,
+            "pickRate": 0.005997,
+            "banRate": 0.169607
+          },
+          {
+            "heroSlug": "yin",
+            "winRate": 0.498376,
+            "pickRate": 0.005715,
+            "banRate": 0.019287
+          },
+          {
+            "heroSlug": "beatrix",
+            "winRate": 0.498369,
+            "pickRate": 0.006978,
+            "banRate": 0.005038
+          },
+          {
+            "heroSlug": "moskov",
+            "winRate": 0.498318,
+            "pickRate": 0.008963,
+            "banRate": 0.00293
+          },
+          {
+            "heroSlug": "uranus",
+            "winRate": 0.498301,
+            "pickRate": 0.002718,
+            "banRate": 0.003336
+          },
+          {
+            "heroSlug": "hanzo",
+            "winRate": 0.498282,
+            "pickRate": 0.0036,
+            "banRate": 0.040727
+          },
+          {
+            "heroSlug": "angela",
+            "winRate": 0.498216,
+            "pickRate": 0.017671,
+            "banRate": 0.137764
+          },
+          {
+            "heroSlug": "paquito",
+            "winRate": 0.498141,
+            "pickRate": 0.010906,
+            "banRate": 0.08201
+          },
+          {
+            "heroSlug": "xborg",
+            "winRate": 0.497231,
+            "pickRate": 0.005134,
+            "banRate": 0.019762
+          },
+          {
+            "heroSlug": "johnson",
+            "winRate": 0.496406,
+            "pickRate": 0.007745,
+            "banRate": 0.021881
+          },
+          {
+            "heroSlug": "clint",
+            "winRate": 0.496366,
+            "pickRate": 0.00736,
+            "banRate": 0.007067
+          },
+          {
+            "heroSlug": "julian",
+            "winRate": 0.496051,
+            "pickRate": 0.007095,
+            "banRate": 0.00832
+          },
+          {
+            "heroSlug": "dyrroth",
+            "winRate": 0.49604,
+            "pickRate": 0.016496,
+            "banRate": 0.018532
+          },
+          {
+            "heroSlug": "miya",
+            "winRate": 0.496014,
+            "pickRate": 0.020539,
+            "banRate": 0.036789
+          },
+          {
+            "heroSlug": "karina",
+            "winRate": 0.495966,
+            "pickRate": 0.009991,
+            "banRate": 0.099364
+          },
+          {
+            "heroSlug": "sora",
+            "winRate": 0.495551,
+            "pickRate": 0.007048,
+            "banRate": 0.051455
+          },
+          {
+            "heroSlug": "karrie",
+            "winRate": 0.495305,
+            "pickRate": 0.006176,
+            "banRate": 0.010637
+          },
+          {
+            "heroSlug": "zhuxin",
+            "winRate": 0.495238,
+            "pickRate": 0.001731,
+            "banRate": 0.0035
+          },
+          {
+            "heroSlug": "layla",
+            "winRate": 0.494445,
+            "pickRate": 0.014237,
+            "banRate": 0.015807
+          },
+          {
+            "heroSlug": "alucard",
+            "winRate": 0.494096,
+            "pickRate": 0.004151,
+            "banRate": 0.002931
+          },
+          {
+            "heroSlug": "vexana",
+            "winRate": 0.492846,
+            "pickRate": 0.013044,
+            "banRate": 0.011005
+          },
+          {
+            "heroSlug": "ruby",
+            "winRate": 0.492472,
+            "pickRate": 0.003213,
+            "banRate": 0.003884
+          },
+          {
+            "heroSlug": "aamon",
+            "winRate": 0.492306,
+            "pickRate": 0.007893,
+            "banRate": 0.034009
+          },
+          {
+            "heroSlug": "suyou",
+            "winRate": 0.491586,
+            "pickRate": 0.018282,
+            "banRate": 0.040401
+          },
+          {
+            "heroSlug": "aurora",
+            "winRate": 0.491301,
+            "pickRate": 0.00741,
+            "banRate": 0.004819
+          },
+          {
+            "heroSlug": "alpha",
+            "winRate": 0.488176,
+            "pickRate": 0.012079,
+            "banRate": 0.008045
+          },
+          {
+            "heroSlug": "hylos",
+            "winRate": 0.487563,
+            "pickRate": 0.002537,
+            "banRate": 0.002279
+          },
+          {
+            "heroSlug": "lylia",
+            "winRate": 0.487405,
+            "pickRate": 0.005343,
+            "banRate": 0.004842
+          },
+          {
+            "heroSlug": "thamuz",
+            "winRate": 0.487295,
+            "pickRate": 0.008361,
+            "banRate": 0.017733
+          },
+          {
+            "heroSlug": "phoveus",
+            "winRate": 0.486571,
+            "pickRate": 0.002617,
+            "banRate": 0.0113
+          },
+          {
+            "heroSlug": "yu-zhong",
+            "winRate": 0.485901,
+            "pickRate": 0.006689,
+            "banRate": 0.0082
+          },
+          {
+            "heroSlug": "cici",
+            "winRate": 0.485572,
+            "pickRate": 0.005405,
+            "banRate": 0.0123
+          },
+          {
+            "heroSlug": "yi-sun-shin",
+            "winRate": 0.484731,
+            "pickRate": 0.009733,
+            "banRate": 0.017931
+          },
+          {
+            "heroSlug": "gusion",
+            "winRate": 0.484501,
+            "pickRate": 0.012762,
+            "banRate": 0.032215
+          },
+          {
+            "heroSlug": "novaria",
+            "winRate": 0.483575,
+            "pickRate": 0.012092,
+            "banRate": 0.039437
+          },
+          {
+            "heroSlug": "claude",
+            "winRate": 0.483548,
+            "pickRate": 0.007647,
+            "banRate": 0.002412
+          },
+          {
+            "heroSlug": "selena",
+            "winRate": 0.483468,
+            "pickRate": 0.011418,
+            "banRate": 0.03092
+          },
+          {
+            "heroSlug": "lesley",
+            "winRate": 0.482714,
+            "pickRate": 0.021553,
+            "banRate": 0.115455
+          },
+          {
+            "heroSlug": "harley",
+            "winRate": 0.481393,
+            "pickRate": 0.007838,
+            "banRate": 0.027718
+          },
+          {
+            "heroSlug": "roger",
+            "winRate": 0.481324,
+            "pickRate": 0.002336,
+            "banRate": 0.000984
+          },
+          {
+            "heroSlug": "change",
+            "winRate": 0.480568,
+            "pickRate": 0.005476,
+            "banRate": 0.003184
+          },
+          {
+            "heroSlug": "chip",
+            "winRate": 0.480429,
+            "pickRate": 0.000453,
+            "banRate": 0.002492
+          },
+          {
+            "heroSlug": "hayabusa",
+            "winRate": 0.47919,
+            "pickRate": 0.00772,
+            "banRate": 0.014962
+          },
+          {
+            "heroSlug": "jawhead",
+            "winRate": 0.476998,
+            "pickRate": 0.003629,
+            "banRate": 0.004158
+          },
+          {
+            "heroSlug": "harith",
+            "winRate": 0.476971,
+            "pickRate": 0.001798,
+            "banRate": 0.000742
+          },
+          {
+            "heroSlug": "kimmy",
+            "winRate": 0.476264,
+            "pickRate": 0.00687,
+            "banRate": 0.005769
+          },
+          {
+            "heroSlug": "lapu-lapu",
+            "winRate": 0.476136,
+            "pickRate": 0.003525,
+            "banRate": 0.003026
+          },
+          {
+            "heroSlug": "helcurt",
+            "winRate": 0.475502,
+            "pickRate": 0.006656,
+            "banRate": 0.050022
+          },
+          {
+            "heroSlug": "martis",
+            "winRate": 0.473612,
+            "pickRate": 0.005546,
+            "banRate": 0.004359
+          },
+          {
+            "heroSlug": "arlott",
+            "winRate": 0.472751,
+            "pickRate": 0.005465,
+            "banRate": 0.011434
+          },
+          {
+            "heroSlug": "esmeralda",
+            "winRate": 0.472175,
+            "pickRate": 0.007714,
+            "banRate": 0.023234
+          },
+          {
+            "heroSlug": "nana",
+            "winRate": 0.471622,
+            "pickRate": 0.014772,
+            "banRate": 0.034498
+          },
+          {
+            "heroSlug": "pharsa",
+            "winRate": 0.469932,
+            "pickRate": 0.002785,
+            "banRate": 0.001871
+          },
+          {
+            "heroSlug": "grock",
+            "winRate": 0.469528,
+            "pickRate": 0.003459,
+            "banRate": 0.007785
+          },
+          {
+            "heroSlug": "wanwan",
+            "winRate": 0.468197,
+            "pickRate": 0.00168,
+            "banRate": 0.001627
+          },
+          {
+            "heroSlug": "luo-yi",
+            "winRate": 0.467241,
+            "pickRate": 0.001419,
+            "banRate": 0.000722
+          },
+          {
+            "heroSlug": "balmond",
+            "winRate": 0.466576,
+            "pickRate": 0.005896,
+            "banRate": 0.004211
+          },
+          {
+            "heroSlug": "zilong",
+            "winRate": 0.462922,
+            "pickRate": 0.007526,
+            "banRate": 0.005865
+          },
+          {
+            "heroSlug": "baxia",
+            "winRate": 0.460068,
+            "pickRate": 0.000459,
+            "banRate": 0.000982
+          },
+          {
+            "heroSlug": "tigreal",
+            "winRate": 0.456667,
+            "pickRate": 0.020206,
+            "banRate": 0.090123
+          },
+          {
+            "heroSlug": "gatotkaca",
+            "winRate": 0.455306,
+            "pickRate": 0.005355,
+            "banRate": 0.003391
+          },
+          {
+            "heroSlug": "mathilda",
+            "winRate": 0.450812,
+            "pickRate": 0.002307,
+            "banRate": 0.009609
+          },
+          {
+            "heroSlug": "chou",
+            "winRate": 0.445449,
+            "pickRate": 0.01069,
+            "banRate": 0.031412
+          },
+          {
+            "heroSlug": "valentina",
+            "winRate": 0.434985,
+            "pickRate": 0.001185,
+            "banRate": 0.000911
+          },
+          {
+            "heroSlug": "franco",
+            "winRate": 0.434728,
+            "pickRate": 0.011766,
+            "banRate": 0.041222
+          },
+          {
+            "heroSlug": "granger",
+            "winRate": 0.4332,
+            "pickRate": 0.014247,
+            "banRate": 0.021486
+          },
+          {
+            "heroSlug": "lancelot",
+            "winRate": 0.426199,
+            "pickRate": 0.004848,
+            "banRate": 0.004541
+          },
+          {
+            "heroSlug": "fanny",
+            "winRate": 0.422915,
+            "pickRate": 0.006859,
+            "banRate": 0.021582
+          }
+        ]
+      }
     }
   ]
 }
